@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "title": "Better with Less: Small Proprietary Models Surpass Large Language Models in Financial Transaction Understanding",
+    "short_title": "Better with Less",
+    "authors": [
+      "Wanying Ding",
+      "Savinay Narendra",
+      "Xiran Shi",
+      "Adwait Ratnaparkhi",
+      "Chengrui Yang",
+      "Nikoo Sabzevar",
+      "Ziyan Yin"
+    ],
+    "affiliation": "JPMorgan Chase & Co.",
+    "locations": ["Palo Alto, CA", "New York, NY", "Chicago, IL", "Wilmington, DE"],
+    "arxiv_id": "arXiv:2509.25803v1",
+    "date": "2025-09-30",
+    "venue_year": 2025,
+    "production_scale": {
+      "daily_transactions": 50000000,
+      "merchant_catalog_size": 7800000,
+      "latency_sla_ms": 100,
+      "legacy_rule_merchants": 1000,
+      "legacy_rule_count": 1131
+    }
+  },
+  "table_1_examples": [
+    {
+      "id": "ex_panera",
+      "raw_text": "SQ PANERA BREAD RYGUSIZY6R4",
+      "zip_code": "19971",
+      "merchant_id": "JPMC000",
+      "merchant_name": "Panera Bread",
+      "amount": "$56.30",
+      "category": "Food & Drink",
+      "merchant_type": "Fast Food",
+      "address": "18423 Bryan Dr, Rehoboth Beach, DE 19971",
+      "phone": "(302) 644-4414",
+      "noise_tags": {
+        "aggregator": "SQ",
+        "stem": "PANERA BREAD",
+        "receipt_hash": "RYGUSIZY6R4"
+      },
+      "source": "Figure 1 (p. 2)"
+    },
+    {
+      "id": "ex_hsn",
+      "raw_text": "SQ * HM SP NTW P2FJOC4",
+      "zip_code": "12345",
+      "merchant_id": "JPMC001",
+      "merchant_name": "Home Shopping Network",
+      "amount": "$89.99",
+      "category": "Retail & Shopping",
+      "merchant_type": "Department / TV Retail",
+      "address": "1 HSN Dr, St. Petersburg, FL 12345",
+      "phone": "(800) 284-3900",
+      "noise_tags": {
+        "aggregator": "SQ *",
+        "stem": "HM SP NTW",
+        "receipt_hash": "P2FJOC4"
+      },
+      "source": "Table 1 (p. 3)"
+    },
+    {
+      "id": "ex_msft",
+      "raw_text": "AUTOMA MSFT * CORPO008",
+      "zip_code": "67890",
+      "merchant_id": "JPMC002",
+      "merchant_name": "Microsoft",
+      "amount": "$14.99",
+      "category": "Software & Cloud",
+      "merchant_type": "Technology",
+      "address": "One Microsoft Way, Redmond, WA 67890",
+      "phone": "(800) 642-7676",
+      "noise_tags": {
+        "aggregator": "AUTOMA",
+        "stem": "MSFT *",
+        "receipt_hash": "CORPO008"
+      },
+      "source": "Table 1 (p. 3)"
+    },
+    {
+      "id": "ex_swa",
+      "raw_text": "SWA * EARLYBRD XQQJWQ9V4F4",
+      "zip_code": "13579",
+      "merchant_id": "JPMC003",
+      "merchant_name": "Southwest Air",
+      "amount": "$25.00",
+      "category": "Travel & Airlines",
+      "merchant_type": "Airline",
+      "address": "2702 Love Field Dr, Dallas, TX 13579",
+      "phone": "(800) 435-9792",
+      "noise_tags": {
+        "aggregator": "SWA *",
+        "stem": "EARLYBRD",
+        "receipt_hash": "XQQJWQ9V4F4"
+      },
+      "source": "Table 1 (p. 3)"
+    },
+    {
+      "id": "ex_famexp",
+      "raw_text": "FAM EXP LDGX",
+      "zip_code": "24680",
+      "merchant_id": "JPMC004",
+      "merchant_name": "Family Express",
+      "amount": "$42.15",
+      "category": "Gas & Convenience",
+      "merchant_type": "Convenience Store",
+      "address": "213 S State Rd 49, Valparaiso, IN 24680",
+      "phone": "(219) 462-0144",
+      "noise_tags": {
+        "aggregator": null,
+        "stem": "FAM EXP",
+        "receipt_hash": "LDGX"
+      },
+      "source": "Table 1 (p. 3)"
+    },
+    {
+      "id": "ex_googl",
+      "raw_text": "GOOGL * ADSJL0CZ1DN",
+      "zip_code": "98765",
+      "merchant_id": "JPMC005",
+      "merchant_name": "Google Ads",
+      "amount": "$120.00",
+      "category": "Business Services",
+      "merchant_type": "Digital Advertising",
+      "address": "1600 Amphitheatre Pkwy, Mountain View, CA 98765",
+      "phone": "(866) 246-6453",
+      "noise_tags": {
+        "aggregator": "GOOGL *",
+        "stem": "ADS",
+        "receipt_hash": "JL0CZ1DN"
+      },
+      "source": "Table 1 (p. 3)"
+    }
+  ],
+  "dataset_splits": {
+    "weights": {
+      "rulebased": 0.63,
+      "esd_rd": 0.085,
+      "esd_zs": 0.085,
+      "rawcleansed": 0.20
+    },
+    "splits": [
+      {
+        "id": "rulebased",
+        "label": "Rulebased",
+        "traffic_pct": 63,
+        "weight": 0.63,
+        "train_txns": 773653,
+        "train_merchants": 779,
+        "test_txns": 1311,
+        "seen_in_train": true,
+        "description": "High-volume chains managed by ~1,131 legacy regex rules."
+      },
+      {
+        "id": "esd_rd",
+        "label": "ESD_RD (Seen)",
+        "traffic_pct": 8.5,
+        "weight": 0.085,
+        "train_txns": 574871,
+        "train_merchants": 506135,
+        "test_txns": 40223,
+        "seen_in_train": true,
+        "description": "Enhanced String Distance test transactions for merchants seen in training."
+      },
+      {
+        "id": "esd_zs",
+        "label": "ESD_ZS (Unseen)",
+        "traffic_pct": 8.5,
+        "weight": 0.085,
+        "train_txns": 0,
+        "train_merchants": 0,
+        "test_txns": 10000,
+        "seen_in_train": false,
+        "description": "Zero-shot ESD test transactions for merchants never seen in training."
+      },
+      {
+        "id": "rawcleansed",
+        "label": "Rawcleansed",
+        "traffic_pct": 20,
+        "weight": 0.20,
+        "train_txns": 0,
+        "train_merchants": 0,
+        "test_txns": 2541,
+        "seen_in_train": false,
+        "description": "Unmanaged complex transactions manually labeled as ground truth."
+      }
+    ]
+  },
+  "table_2_speed_cost": [
+    {
+      "id": "llama3_ft",
+      "model": "Llama 3 (8B, Fine-tuned)",
+      "family": "Decoder-Only",
+      "stream": "Fine-tuned LLM",
+      "params_m": 8000,
+      "params_label": "8B",
+      "weighted_acc": 72.89,
+      "ootb_acc": 63.89,
+      "ft_delta": 9.0,
+      "train_machine": "g4dn.12xlarge",
+      "infer_machine": "g4dn.2xlarge",
+      "train_hours_per_1m": 166.0,
+      "train_cost_per_1m": 812.0,
+      "infer_ms": 735.0,
+      "infer_hours_per_1m": 204.17,
+      "infer_cost_per_1m": 191.0,
+      "meets_sla": false
+    },
+    {
+      "id": "flan_t5_ft",
+      "model": "Flan-T5 (220M, Fine-tuned)",
+      "family": "Encoder-Decoder",
+      "stream": "Fine-tuned LLM",
+      "params_m": 220,
+      "params_label": "220M",
+      "weighted_acc": 68.31,
+      "ootb_acc": 55.31,
+      "ft_delta": 13.0,
+      "train_machine": "g4dn.12xlarge",
+      "infer_machine": "g4dn.2xlarge",
+      "train_hours_per_1m": 108.0,
+      "train_cost_per_1m": 528.0,
+      "infer_ms": 284.7,
+      "infer_hours_per_1m": 3.52,
+      "infer_cost_per_1m": 22.56,
+      "meets_sla": false
+    },
+    {
+      "id": "sbert_ootb",
+      "model": "SBERT (all-MiniLM-L6-v2, OOTB)",
+      "family": "Encoder-Only",
+      "stream": "OOTB LLM",
+      "params_m": 22.7,
+      "params_label": "22.7M",
+      "weighted_acc": 54.63,
+      "ootb_acc": 54.63,
+      "ft_delta": -4.0,
+      "train_machine": "g4dn.xlarge",
+      "infer_machine": "g4dn.xlarge",
+      "train_hours_per_1m": 1.7,
+      "train_cost_per_1m": 1.6,
+      "infer_ms": 5.77,
+      "infer_hours_per_1m": 1.6,
+      "infer_cost_per_1m": 1.51,
+      "meets_sla": true
+    },
+    {
+      "id": "prop_decoder",
+      "model": "Proprietary Decoder-Only",
+      "family": "Decoder-Only",
+      "stream": "Proprietary",
+      "params_m": 1.72,
+      "params_label": "1.72M",
+      "weighted_acc": 72.07,
+      "ootb_acc": null,
+      "ft_delta": null,
+      "train_machine": "g4dn.xlarge",
+      "infer_machine": "g4dn.xlarge",
+      "train_hours_per_1m": 0.33,
+      "train_cost_per_1m": 0.24,
+      "infer_ms": 95.02,
+      "infer_hours_per_1m": 26.39,
+      "infer_cost_per_1m": 19.43,
+      "meets_sla": true
+    },
+    {
+      "id": "prop_encdec",
+      "model": "Proprietary Encoder-Decoder",
+      "family": "Encoder-Decoder",
+      "stream": "Proprietary",
+      "params_m": 1.52,
+      "params_label": "1.52M",
+      "weighted_acc": 70.14,
+      "ootb_acc": null,
+      "ft_delta": null,
+      "train_machine": "g4dn.xlarge",
+      "infer_machine": "g4dn.xlarge",
+      "train_hours_per_1m": 0.11,
+      "train_cost_per_1m": 0.08,
+      "infer_ms": 26.5,
+      "infer_hours_per_1m": 7.36,
+      "infer_cost_per_1m": 5.42,
+      "meets_sla": true
+    },
+    {
+      "id": "prop_encoder",
+      "model": "Proprietary Encoder-Only",
+      "family": "Encoder-Only",
+      "stream": "Proprietary",
+      "params_m": 11.3,
+      "params_label": "11.3M (T2) / 11.03M (T3)",
+      "weighted_acc": 60.06,
+      "ootb_acc": null,
+      "ft_delta": null,
+      "train_machine": "g4dn.xlarge",
+      "infer_machine": "g4dn.xlarge",
+      "train_hours_per_1m": 0.46,
+      "train_cost_per_1m": 0.34,
+      "infer_ms": 7.62,
+      "infer_ms_table3": 11.62,
+      "infer_hours_per_1m": 2.11,
+      "infer_cost_per_1m": 1.57,
+      "meets_sla": true,
+      "discrepancy_note": "Table 2 reports 11.3M params & 7.62 ms/txn; Table 3 reports 11.03M params & 11.62 ms/txn."
+    }
+  ],
+  "table_3_proprietary": [
+    {
+      "model": "Decoder-Only",
+      "tokenizer": "BPE",
+      "vocab_size": 500,
+      "embedding_dim": 128,
+      "layers": 8,
+      "params_m": 1.72,
+      "train_iters": 10499,
+      "train_hours": 2.3,
+      "index_time_label": "6.5 mins",
+      "index_time_hours": 0.108,
+      "reindex_on_update": false,
+      "infer_ms": 95.02,
+      "acc_rule": 0.66,
+      "acc_erd": 0.95,
+      "acc_ezs": 0.91,
+      "acc_raw": 0.72,
+      "acc_wt": 0.72
+    },
+    {
+      "model": "Encoder-Decoder",
+      "tokenizer": "BPE",
+      "vocab_size": 500,
+      "embedding_dim": 128,
+      "layers": 8,
+      "params_m": 1.52,
+      "train_iters": 4599,
+      "train_hours": 1.3,
+      "index_time_label": "6.5 mins",
+      "index_time_hours": 0.108,
+      "reindex_on_update": false,
+      "infer_ms": 26.5,
+      "acc_rule": 0.66,
+      "acc_erd": 0.92,
+      "acc_ezs": 0.90,
+      "acc_raw": 0.66,
+      "acc_wt": 0.70
+    },
+    {
+      "model": "Encoder-Only",
+      "tokenizer": "WordPiece",
+      "vocab_size": 1000,
+      "embedding_dim": 512,
+      "layers": 8,
+      "params_m": 11.03,
+      "train_iters": 899,
+      "train_hours": 2.2,
+      "index_time_label": "80 hrs",
+      "index_time_hours": 80.0,
+      "reindex_on_update": true,
+      "infer_ms": 11.62,
+      "acc_rule": 0.56,
+      "acc_erd": 0.87,
+      "acc_ezs": 0.82,
+      "acc_raw": 0.52,
+      "acc_wt": 0.60
+    }
+  ],
+  "table_4_business_metrics": {
+    "before": { "rule": 63, "esd": 17, "raw": 0, "all": 80, "annual_savings_usd": 0 },
+    "after": { "rule": 63, "esd": 17, "raw": 14, "all": 94, "annual_savings_usd": 13200000 }
+  },
+  "figure_3_tokenizer_heatmap": {
+    "vocab_sizes": [100, 200, 500, 1000, 2000, 5000, 10000],
+    "tokenizers": ["BPE", "Unigram", "WordPiece"],
+    "encoder_only": {
+      "BPE":       [0.47, 0.52, 0.53, 0.51, 0.49, 0.47, 0.38],
+      "Unigram":   [0.50, 0.47, 0.41, 0.40, 0.34, 0.29, 0.28],
+      "WordPiece": [0.46, 0.51, 0.50, 0.54, 0.52, 0.51, 0.48]
+    },
+    "decoder_only": {
+      "BPE":       [0.64, 0.68, 0.72, 0.71, 0.71, 0.71, 0.68],
+      "Unigram":   [0.64, 0.67, 0.68, 0.71, 0.69, 0.69, 0.66],
+      "WordPiece": [0.62, 0.56, 0.70, 0.69, 0.71, 0.69, 0.68]
+    },
+    "encoder_decoder": {
+      "BPE":       [0.64, 0.67, 0.70, 0.68, 0.70, 0.67, 0.65],
+      "Unigram":   [0.62, 0.64, 0.68, 0.68, 0.69, 0.69, 0.66],
+      "WordPiece": [0.65, 0.65, 0.65, 0.66, 0.66, 0.64, 0.62]
+    }
+  },
+  "figure_4_scaling": {
+    "width_sweep": [
+      { "dim": 16,   "decoder_only": 0.61, "encoder_decoder": 0.61, "encoder_only": 0.10 },
+      { "dim": 32,   "decoder_only": 0.66, "encoder_decoder": 0.66, "encoder_only": 0.20 },
+      { "dim": 64,   "decoder_only": 0.69, "encoder_decoder": 0.69, "encoder_only": 0.36 },
+      { "dim": 128,  "decoder_only": 0.72, "encoder_decoder": 0.70, "encoder_only": 0.54 },
+      { "dim": 256,  "decoder_only": 0.71, "encoder_decoder": 0.70, "encoder_only": 0.59 },
+      { "dim": 512,  "decoder_only": 0.67, "encoder_decoder": 0.67, "encoder_only": 0.60 },
+      { "dim": 1024, "decoder_only": 0.65, "encoder_decoder": 0.66, "encoder_only": 0.52 }
+    ],
+    "depth_sweep": [
+      { "layers": 2,  "decoder_only": 0.68, "encoder_decoder": 0.68, "encoder_only": 0.50 },
+      { "layers": 4,  "decoder_only": 0.69, "encoder_decoder": 0.69, "encoder_only": 0.56 },
+      { "layers": 6,  "decoder_only": 0.71, "encoder_decoder": 0.68, "encoder_only": 0.56 },
+      { "layers": 8,  "decoder_only": 0.72, "encoder_decoder": 0.70, "encoder_only": 0.60 },
+      { "layers": 10, "decoder_only": 0.70, "encoder_decoder": 0.68, "encoder_only": 0.59 },
+      { "layers": 12, "decoder_only": 0.71, "encoder_decoder": 0.70, "encoder_only": 0.58 },
+      { "layers": 16, "decoder_only": 0.70, "encoder_decoder": 0.69, "encoder_only": 0.56 }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "variants": {
+    "small_llm_zeroshot": {
+      "string_exact_by_split": {
+        "rulebased": 0.2833,
+        "esd_rd": 0.1533,
+        "esd_zs": 0.04,
+        "rawcleansed": 0.0
+      },
+      "snap_acc_by_split": {
+        "rulebased": 0.9533,
+        "esd_rd": 0.8533,
+        "esd_zs": 0.7033,
+        "rawcleansed": 0.51
+      },
+      "dtype": "torch.float16",
+      "device": "mps",
+      "lora": null,
+      "fewshot_examples": null
+    },
+    "small_llm_fewshot": {
+      "string_exact_by_split": {
+        "rulebased": 0.5767,
+        "esd_rd": 0.2933,
+        "esd_zs": 0.0967,
+        "rawcleansed": 0.0
+      },
+      "snap_acc_by_split": {
+        "rulebased": 0.9633,
+        "esd_rd": 0.9167,
+        "esd_zs": 0.8467,
+        "rawcleansed": 0.5833
+      },
+      "dtype": "torch.float16",
+      "device": "mps",
+      "lora": null,
+      "fewshot_examples": [
+        [
+          "FRANKLIN SQUARE LAW GROUP #2264",
+          "19116",
+          "Franklin Square Law Group"
+        ],
+        [
+          "APLPAY ALDI FOOD MARKET #8702",
+          "92131",
+          "Aldi Food Market"
+        ],
+        [
+          "JIFFY LUBE SERVICE #2991",
+          "48239",
+          "Jiffy Lube Service"
+        ],
+        [
+          "ARTISA TRA BS61EFL0M",
+          "97277",
+          "Artisan Transmission"
+        ],
+        [
+          "AMZN MKTP UNI FIEL OPT",
+          "32818",
+          "Union Field Optometry"
+        ],
+        [
+          "AUTOMA IKEA HOME FURNI T4684",
+          "75269",
+          "IKEA Home Furnishings"
+        ]
+      ]
+    },
+    "small_llm_lora": {
+      "string_exact_by_split": {
+        "rulebased": 0.9767,
+        "esd_rd": 0.8367,
+        "esd_zs": 0.65,
+        "rawcleansed": 0.24
+      },
+      "snap_acc_by_split": {
+        "rulebased": 0.9867,
+        "esd_rd": 0.9967,
+        "esd_zs": 0.9433,
+        "rawcleansed": 0.8567
+      },
+      "dtype": "torch.float16",
+      "device": "mps",
+      "lora": {
+        "train_s": 200.0,
+        "steps": 250,
+        "steps_planned": 250,
+        "stopped_early": false,
+        "n_pairs": 4000,
+        "epochs": 1,
+        "trainable_params_m": 8.8,
+        "final_loss": 0.0953
+      },
+      "fewshot_examples": null
+    }
+  }
+}

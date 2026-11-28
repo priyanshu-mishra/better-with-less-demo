@@ -1,0 +1,185 @@
+/* The Programme: design tokens. Colours are RGB channels so Tailwind alpha works.
+   Deck colours are fields; navy is the ink. No gradients except --hatch. */
+
+:root {
+  /* palette (constant) */
+  --navy: 0 45 73;
+  --white: 255 255 255;
+  --field-sage: 216 228 214;
+  --field-cyan: 160 255 255;
+  --field-blue: 0 46 255;
+  --on-blue: 255 255 255;
+  --on-blue-muted: 216 228 214;
+
+  --writer: 254 124 62;
+  --writer-ink: 148 58 11;
+  --translator: 172 132 234;
+  --translator-ink: 91 52 168;
+  --matcher: 192 201 82;
+  --matcher-ink: 90 95 12;
+  --llm: 0 46 255;
+  --llm-ink: 0 46 255;
+  --extension: 160 255 255;
+  --baseline: 185 196 202;
+  --baseline-ink: 79 93 102;
+  --fail: 238 78 104;
+  --fail-ink: 163 36 47;
+
+  /* theme-level semantic values (light by default) */
+  --theme-paper: 255 255 255;
+  --theme-ink: 0 45 73;
+  --theme-muted: 79 93 102;
+  --theme-llm-ink: 0 46 255;
+  --theme-fail-ink: 163 36 47;
+  --theme-caret: 148 58 11;
+
+  /* live semantic values: these are what components read, and what [data-field] rewrites */
+  --paper: var(--theme-paper);
+  --ink: var(--theme-ink);
+  --ink-muted: var(--theme-muted);
+
+  /* act grounds and the strip chip each act uses */
+  --act-0: 255 255 255;
+  --act-1: 255 255 255;
+  --act-2: 216 228 214;
+  --act-3: 0 46 255;
+  --act-4: 160 255 255;
+  --act-5: 255 255 255;
+
+  /* spacing modules (8 px) */
+  --m1: 8px; --m2: 16px; --m3: 24px; --m4: 32px; --m6: 48px; --m8: 64px; --m12: 96px; --m16: 128px;
+  --rule: 2px;
+  --rule-strong: 2px;
+
+  /* motion */
+  --ease: cubic-bezier(.2, 0, 0, 1);
+  --d1: 160ms;
+  --d2: 240ms;
+  --d3: 420ms;
+  --dwipe: 480ms;
+
+  /* type: reader values by default */
+  --t-display: clamp(48px, 6vw, 96px);
+  --t-title: clamp(36px, 4.2vw, 64px);
+  --t-heading: clamp(28px, 2.8vw, 40px);
+  --t-lead: clamp(22px, 1.8vw, 26px);
+  --t-body: 19px;
+  --t-label: 14px;
+  --t-mono: 18px;
+  --lh-display: 1;
+  --lh-title: 1.06;
+  --lh-heading: 1.15;
+  --lh-lead: 1.33;
+  --lh-body: 1.58;
+  --lh-label: 1.43;
+  --lh-mono: 1.45;
+  --t-figure: clamp(40px, 5vw, 72px);
+  --t-figure-lg: clamp(56px, 7vw, 96px);
+
+  color-scheme: light;
+}
+
+/* Presenter stage: fixed 1600 x 900 px, scaled by transform. */
+[data-mode="present"] {
+  --t-display: 96px;
+  --t-title: 64px;
+  --t-heading: 40px;
+  --t-lead: 30px;
+  --t-body: 24px;
+  --t-label: 18px;
+  --t-mono: 22px;
+  --lh-display: 1;
+  --lh-title: 1.0625;
+  --lh-heading: 1.15;
+  --lh-lead: 1.3333;
+  --lh-body: 1.4167;
+  --lh-label: 1.3333;
+  --lh-mono: 1.4545;
+  --t-figure: 72px;
+  --t-figure-lg: 96px;
+  --rule-strong: 3px;
+}
+
+/* Theatre (dark room). Chosen by the presenter, never inferred from the OS. */
+[data-theme="theatre"] {
+  --theme-paper: 0 45 73;
+  --theme-ink: 244 247 245;
+  --theme-muted: 183 199 209;
+  --theme-llm-ink: 140 164 255;
+  --theme-fail-ink: 255 122 142;
+  --theme-caret: 254 124 62;
+  --llm-ink: var(--theme-llm-ink);
+  --fail-ink: var(--theme-fail-ink);
+  --writer-ink: 254 124 62;
+  --translator-ink: 172 132 234;
+  --matcher-ink: 192 201 82;
+  --baseline-ink: 183 199 209;
+  color-scheme: dark;
+}
+
+/* Field overrides: a region of the page whose ground is a deck colour.
+   Inside it, paper/ink/muted rewrite themselves; nested panels reset with data-field="paper". */
+[data-field="paper"] {
+  --llm-fill: var(--llm);
+  --paper: var(--theme-paper);
+  --ink: var(--theme-ink);
+  --ink-muted: var(--theme-muted);
+  /* also undoes the model-ink variants the blue field rewrites (they are only safe on blue) */
+  --llm-ink: var(--theme-llm-ink);
+  --fail-ink: var(--theme-fail-ink);
+  --writer-ink: 148 58 11;
+  --translator-ink: 91 52 168;
+  --matcher-ink: 90 95 12;
+  --baseline-ink: 79 93 102;
+}
+[data-theme="theatre"] [data-field="paper"] {
+  --writer-ink: 254 124 62;
+  --translator-ink: 172 132 234;
+  --matcher-ink: 192 201 82;
+  --baseline-ink: 183 199 209;
+}
+:root:not([data-theme="theatre"]) [data-field="sage"] {
+  --paper: var(--field-sage);
+  --ink: var(--navy);
+  --ink-muted: 79 93 102;
+}
+:root:not([data-theme="theatre"]) [data-field="cyan"] {
+  --paper: var(--field-cyan);
+  --ink: var(--navy);
+  --ink-muted: 79 93 102;
+}
+/* The drenched blue act stays blue in both themes; text on it is white, sage or cyan only. */
+[data-field="blue"] {
+  --llm-fill: var(--on-blue);
+  --paper: var(--field-blue);
+  --ink: var(--on-blue);
+  --ink-muted: var(--on-blue-muted);
+  --llm-ink: var(--on-blue);
+  --fail-ink: var(--field-cyan);
+  --writer-ink: var(--field-cyan);
+  --translator-ink: var(--on-blue-muted);
+  --matcher-ink: var(--on-blue-muted);
+  --baseline-ink: var(--on-blue-muted);
+  --theme-caret: 255 255 255;
+}
+
+/* `color` is inherited as a computed value, so a nested field must re-resolve it from its own --ink;
+   otherwise text inside e.g. a sage highlight on the blue act stays the blue act's white. */
+[data-field] {
+  color: rgb(var(--ink));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d1: 0ms;
+    --d2: 0ms;
+    --d3: 0ms;
+    --dwipe: 0ms;
+  }
+}
+
+/* hatch: the only pattern in the programme. Declared per element so it follows the local --ink. */
+*, *::before, *::after {
+  --hatch: repeating-linear-gradient(45deg, rgb(var(--ink)) 0 1.5px, transparent 1.5px 8px);
+  --hatch-muted: repeating-linear-gradient(45deg, rgb(var(--ink-muted)) 0 1.5px, transparent 1.5px 8px);
+}

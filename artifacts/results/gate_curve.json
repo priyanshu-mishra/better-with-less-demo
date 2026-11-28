@@ -1,0 +1,849 @@
+[
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.2,
+    "coverage": 1.0,
+    "selective_precision": 0.9117,
+    "false_enrichment_rate": 0.0883
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.35,
+    "coverage": 0.9992,
+    "selective_precision": 0.9124,
+    "false_enrichment_rate": 0.0875
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.5,
+    "coverage": 0.995,
+    "selective_precision": 0.9129,
+    "false_enrichment_rate": 0.0867
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.6,
+    "coverage": 0.9892,
+    "selective_precision": 0.9158,
+    "false_enrichment_rate": 0.0833
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.65,
+    "coverage": 0.97,
+    "selective_precision": 0.927,
+    "false_enrichment_rate": 0.0708
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.7,
+    "coverage": 0.945,
+    "selective_precision": 0.9365,
+    "false_enrichment_rate": 0.06
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.75,
+    "coverage": 0.8867,
+    "selective_precision": 0.953,
+    "false_enrichment_rate": 0.0417
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.8,
+    "coverage": 0.8183,
+    "selective_precision": 0.9623,
+    "false_enrichment_rate": 0.0308
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.85,
+    "coverage": 0.7417,
+    "selective_precision": 0.982,
+    "false_enrichment_rate": 0.0133
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.9,
+    "coverage": 0.6942,
+    "selective_precision": 0.988,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.2,
+    "tau_sim": 0.95,
+    "coverage": 0.6483,
+    "selective_precision": 0.9897,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.2,
+    "coverage": 1.0,
+    "selective_precision": 0.9117,
+    "false_enrichment_rate": 0.0883
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.35,
+    "coverage": 0.9992,
+    "selective_precision": 0.9124,
+    "false_enrichment_rate": 0.0875
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.5,
+    "coverage": 0.995,
+    "selective_precision": 0.9129,
+    "false_enrichment_rate": 0.0867
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.6,
+    "coverage": 0.9892,
+    "selective_precision": 0.9158,
+    "false_enrichment_rate": 0.0833
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.65,
+    "coverage": 0.97,
+    "selective_precision": 0.927,
+    "false_enrichment_rate": 0.0708
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.7,
+    "coverage": 0.945,
+    "selective_precision": 0.9365,
+    "false_enrichment_rate": 0.06
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.75,
+    "coverage": 0.8867,
+    "selective_precision": 0.953,
+    "false_enrichment_rate": 0.0417
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.8,
+    "coverage": 0.8183,
+    "selective_precision": 0.9623,
+    "false_enrichment_rate": 0.0308
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.85,
+    "coverage": 0.7417,
+    "selective_precision": 0.982,
+    "false_enrichment_rate": 0.0133
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.9,
+    "coverage": 0.6942,
+    "selective_precision": 0.988,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.35,
+    "tau_sim": 0.95,
+    "coverage": 0.6483,
+    "selective_precision": 0.9897,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.2,
+    "coverage": 0.9983,
+    "selective_precision": 0.9124,
+    "false_enrichment_rate": 0.0875
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.35,
+    "coverage": 0.9975,
+    "selective_precision": 0.9131,
+    "false_enrichment_rate": 0.0867
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.5,
+    "coverage": 0.9933,
+    "selective_precision": 0.9136,
+    "false_enrichment_rate": 0.0858
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.6,
+    "coverage": 0.9875,
+    "selective_precision": 0.9165,
+    "false_enrichment_rate": 0.0825
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.65,
+    "coverage": 0.9692,
+    "selective_precision": 0.9269,
+    "false_enrichment_rate": 0.0708
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.7,
+    "coverage": 0.9442,
+    "selective_precision": 0.9365,
+    "false_enrichment_rate": 0.06
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.75,
+    "coverage": 0.8858,
+    "selective_precision": 0.953,
+    "false_enrichment_rate": 0.0417
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.8,
+    "coverage": 0.8183,
+    "selective_precision": 0.9623,
+    "false_enrichment_rate": 0.0308
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.85,
+    "coverage": 0.7417,
+    "selective_precision": 0.982,
+    "false_enrichment_rate": 0.0133
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.9,
+    "coverage": 0.6942,
+    "selective_precision": 0.988,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.5,
+    "tau_sim": 0.95,
+    "coverage": 0.6483,
+    "selective_precision": 0.9897,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.2,
+    "coverage": 0.9958,
+    "selective_precision": 0.9146,
+    "false_enrichment_rate": 0.085
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.35,
+    "coverage": 0.995,
+    "selective_precision": 0.9154,
+    "false_enrichment_rate": 0.0842
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.5,
+    "coverage": 0.9908,
+    "selective_precision": 0.9159,
+    "false_enrichment_rate": 0.0833
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.6,
+    "coverage": 0.985,
+    "selective_precision": 0.9188,
+    "false_enrichment_rate": 0.08
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.65,
+    "coverage": 0.9683,
+    "selective_precision": 0.9277,
+    "false_enrichment_rate": 0.07
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.7,
+    "coverage": 0.9433,
+    "selective_precision": 0.9373,
+    "false_enrichment_rate": 0.0592
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.75,
+    "coverage": 0.8858,
+    "selective_precision": 0.953,
+    "false_enrichment_rate": 0.0417
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.8,
+    "coverage": 0.8183,
+    "selective_precision": 0.9623,
+    "false_enrichment_rate": 0.0308
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.85,
+    "coverage": 0.7417,
+    "selective_precision": 0.982,
+    "false_enrichment_rate": 0.0133
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.9,
+    "coverage": 0.6942,
+    "selective_precision": 0.988,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.6,
+    "tau_sim": 0.95,
+    "coverage": 0.6483,
+    "selective_precision": 0.9897,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.2,
+    "coverage": 0.9908,
+    "selective_precision": 0.9142,
+    "false_enrichment_rate": 0.085
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.35,
+    "coverage": 0.99,
+    "selective_precision": 0.915,
+    "false_enrichment_rate": 0.0842
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.5,
+    "coverage": 0.9858,
+    "selective_precision": 0.9155,
+    "false_enrichment_rate": 0.0833
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.6,
+    "coverage": 0.98,
+    "selective_precision": 0.9184,
+    "false_enrichment_rate": 0.08
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.65,
+    "coverage": 0.9642,
+    "selective_precision": 0.9274,
+    "false_enrichment_rate": 0.07
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.7,
+    "coverage": 0.9392,
+    "selective_precision": 0.937,
+    "false_enrichment_rate": 0.0592
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.75,
+    "coverage": 0.8842,
+    "selective_precision": 0.9529,
+    "false_enrichment_rate": 0.0417
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.8,
+    "coverage": 0.8167,
+    "selective_precision": 0.9622,
+    "false_enrichment_rate": 0.0308
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.85,
+    "coverage": 0.7408,
+    "selective_precision": 0.982,
+    "false_enrichment_rate": 0.0133
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.9,
+    "coverage": 0.6942,
+    "selective_precision": 0.988,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.65,
+    "tau_sim": 0.95,
+    "coverage": 0.6483,
+    "selective_precision": 0.9897,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.2,
+    "coverage": 0.975,
+    "selective_precision": 0.9197,
+    "false_enrichment_rate": 0.0783
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.35,
+    "coverage": 0.975,
+    "selective_precision": 0.9197,
+    "false_enrichment_rate": 0.0783
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.5,
+    "coverage": 0.9708,
+    "selective_precision": 0.9202,
+    "false_enrichment_rate": 0.0775
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.6,
+    "coverage": 0.965,
+    "selective_precision": 0.9231,
+    "false_enrichment_rate": 0.0742
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.65,
+    "coverage": 0.9508,
+    "selective_precision": 0.9316,
+    "false_enrichment_rate": 0.065
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.7,
+    "coverage": 0.9283,
+    "selective_precision": 0.9408,
+    "false_enrichment_rate": 0.055
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.75,
+    "coverage": 0.8775,
+    "selective_precision": 0.9535,
+    "false_enrichment_rate": 0.0408
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.8,
+    "coverage": 0.8125,
+    "selective_precision": 0.9631,
+    "false_enrichment_rate": 0.03
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.85,
+    "coverage": 0.7392,
+    "selective_precision": 0.982,
+    "false_enrichment_rate": 0.0133
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.9,
+    "coverage": 0.6933,
+    "selective_precision": 0.988,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.7,
+    "tau_sim": 0.95,
+    "coverage": 0.6475,
+    "selective_precision": 0.9897,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.2,
+    "coverage": 0.9383,
+    "selective_precision": 0.9263,
+    "false_enrichment_rate": 0.0692
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.35,
+    "coverage": 0.9383,
+    "selective_precision": 0.9263,
+    "false_enrichment_rate": 0.0692
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.5,
+    "coverage": 0.935,
+    "selective_precision": 0.9269,
+    "false_enrichment_rate": 0.0683
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.6,
+    "coverage": 0.93,
+    "selective_precision": 0.9292,
+    "false_enrichment_rate": 0.0658
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.65,
+    "coverage": 0.9183,
+    "selective_precision": 0.9365,
+    "false_enrichment_rate": 0.0583
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.7,
+    "coverage": 0.9,
+    "selective_precision": 0.9435,
+    "false_enrichment_rate": 0.0508
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.75,
+    "coverage": 0.8575,
+    "selective_precision": 0.9553,
+    "false_enrichment_rate": 0.0383
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.8,
+    "coverage": 0.7958,
+    "selective_precision": 0.9654,
+    "false_enrichment_rate": 0.0275
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.85,
+    "coverage": 0.7325,
+    "selective_precision": 0.9829,
+    "false_enrichment_rate": 0.0125
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.9,
+    "coverage": 0.6908,
+    "selective_precision": 0.9879,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.75,
+    "tau_sim": 0.95,
+    "coverage": 0.6458,
+    "selective_precision": 0.9897,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.2,
+    "coverage": 0.8867,
+    "selective_precision": 0.9352,
+    "false_enrichment_rate": 0.0575
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.35,
+    "coverage": 0.8867,
+    "selective_precision": 0.9352,
+    "false_enrichment_rate": 0.0575
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.5,
+    "coverage": 0.8833,
+    "selective_precision": 0.9358,
+    "false_enrichment_rate": 0.0567
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.6,
+    "coverage": 0.8783,
+    "selective_precision": 0.9383,
+    "false_enrichment_rate": 0.0542
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.65,
+    "coverage": 0.8708,
+    "selective_precision": 0.9445,
+    "false_enrichment_rate": 0.0483
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.7,
+    "coverage": 0.8575,
+    "selective_precision": 0.9485,
+    "false_enrichment_rate": 0.0442
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.75,
+    "coverage": 0.8242,
+    "selective_precision": 0.9585,
+    "false_enrichment_rate": 0.0342
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.8,
+    "coverage": 0.7725,
+    "selective_precision": 0.9666,
+    "false_enrichment_rate": 0.0258
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.85,
+    "coverage": 0.7208,
+    "selective_precision": 0.9827,
+    "false_enrichment_rate": 0.0125
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.9,
+    "coverage": 0.6842,
+    "selective_precision": 0.9878,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.8,
+    "tau_sim": 0.95,
+    "coverage": 0.6433,
+    "selective_precision": 0.9896,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.2,
+    "coverage": 0.8183,
+    "selective_precision": 0.9511,
+    "false_enrichment_rate": 0.04
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.35,
+    "coverage": 0.8183,
+    "selective_precision": 0.9511,
+    "false_enrichment_rate": 0.04
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.5,
+    "coverage": 0.815,
+    "selective_precision": 0.9519,
+    "false_enrichment_rate": 0.0392
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.6,
+    "coverage": 0.8117,
+    "selective_precision": 0.9538,
+    "false_enrichment_rate": 0.0375
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.65,
+    "coverage": 0.8092,
+    "selective_precision": 0.9557,
+    "false_enrichment_rate": 0.0358
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.7,
+    "coverage": 0.8,
+    "selective_precision": 0.9594,
+    "false_enrichment_rate": 0.0325
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.75,
+    "coverage": 0.7817,
+    "selective_precision": 0.9638,
+    "false_enrichment_rate": 0.0283
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.8,
+    "coverage": 0.7417,
+    "selective_precision": 0.9719,
+    "false_enrichment_rate": 0.0208
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.85,
+    "coverage": 0.6992,
+    "selective_precision": 0.9857,
+    "false_enrichment_rate": 0.01
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.9,
+    "coverage": 0.6692,
+    "selective_precision": 0.9888,
+    "false_enrichment_rate": 0.0075
+  },
+  {
+    "tau_conf": 0.85,
+    "tau_sim": 0.95,
+    "coverage": 0.6342,
+    "selective_precision": 0.9908,
+    "false_enrichment_rate": 0.0058
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.2,
+    "coverage": 0.7075,
+    "selective_precision": 0.9694,
+    "false_enrichment_rate": 0.0217
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.35,
+    "coverage": 0.7075,
+    "selective_precision": 0.9694,
+    "false_enrichment_rate": 0.0217
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.5,
+    "coverage": 0.705,
+    "selective_precision": 0.9693,
+    "false_enrichment_rate": 0.0217
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.6,
+    "coverage": 0.7025,
+    "selective_precision": 0.9715,
+    "false_enrichment_rate": 0.02
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.65,
+    "coverage": 0.7017,
+    "selective_precision": 0.9727,
+    "false_enrichment_rate": 0.0192
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.7,
+    "coverage": 0.7,
+    "selective_precision": 0.9726,
+    "false_enrichment_rate": 0.0192
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.75,
+    "coverage": 0.6942,
+    "selective_precision": 0.9772,
+    "false_enrichment_rate": 0.0158
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.8,
+    "coverage": 0.6725,
+    "selective_precision": 0.9827,
+    "false_enrichment_rate": 0.0117
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.85,
+    "coverage": 0.6508,
+    "selective_precision": 0.9872,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.9,
+    "coverage": 0.6333,
+    "selective_precision": 0.9895,
+    "false_enrichment_rate": 0.0067
+  },
+  {
+    "tau_conf": 0.9,
+    "tau_sim": 0.95,
+    "coverage": 0.6067,
+    "selective_precision": 0.9918,
+    "false_enrichment_rate": 0.005
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.2,
+    "coverage": 0.5758,
+    "selective_precision": 0.9841,
+    "false_enrichment_rate": 0.0092
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.35,
+    "coverage": 0.5758,
+    "selective_precision": 0.9841,
+    "false_enrichment_rate": 0.0092
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.5,
+    "coverage": 0.575,
+    "selective_precision": 0.9841,
+    "false_enrichment_rate": 0.0092
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.6,
+    "coverage": 0.5742,
+    "selective_precision": 0.984,
+    "false_enrichment_rate": 0.0092
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.65,
+    "coverage": 0.5742,
+    "selective_precision": 0.984,
+    "false_enrichment_rate": 0.0092
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.7,
+    "coverage": 0.5742,
+    "selective_precision": 0.984,
+    "false_enrichment_rate": 0.0092
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.75,
+    "coverage": 0.5717,
+    "selective_precision": 0.9854,
+    "false_enrichment_rate": 0.0083
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.8,
+    "coverage": 0.565,
+    "selective_precision": 0.9867,
+    "false_enrichment_rate": 0.0075
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.85,
+    "coverage": 0.5567,
+    "selective_precision": 0.9925,
+    "false_enrichment_rate": 0.0042
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.9,
+    "coverage": 0.5458,
+    "selective_precision": 0.9954,
+    "false_enrichment_rate": 0.0025
+  },
+  {
+    "tau_conf": 0.95,
+    "tau_sim": 0.95,
+    "coverage": 0.5325,
+    "selective_precision": 0.9969,
+    "false_enrichment_rate": 0.0017
+  }
+]

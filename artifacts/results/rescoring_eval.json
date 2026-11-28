@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "device": "mps",
+  "rows_per_split": 300,
+  "n_total": 1200,
+  "difficulty": "realistic",
+  "avg_catalog_size": 8.7,
+  "max_catalog_size": 21,
+  "provenance": "EXTENSION"
+ },
+ "methods": [
+  {
+   "id": "greedy_snap",
+   "name": "Greedy + BM25 snap (production)",
+   "acc_rule": 0.9933,
+   "acc_erd": 0.97,
+   "acc_ezs": 0.9033,
+   "acc_raw": 0.78,
+   "weighted_acc": 0.941,
+   "infer_ms_p50": 43.54,
+   "infer_ms_p95": 74.85
+  },
+  {
+   "id": "greedy_trie",
+   "name": "Greedy + Zip-Trie",
+   "acc_rule": 1.0,
+   "acc_erd": 0.9833,
+   "acc_ezs": 0.9167,
+   "acc_raw": 0.89,
+   "weighted_acc": 0.9695,
+   "infer_ms_p50": 55.53,
+   "infer_ms_p95": 80.12
+  },
+  {
+   "id": "rescore",
+   "name": "ZIP-catalog rescoring",
+   "acc_rule": 1.0,
+   "acc_erd": 0.9733,
+   "acc_ezs": 0.9033,
+   "acc_raw": 0.84,
+   "weighted_acc": 0.9575,
+   "infer_ms_p50": 7.22,
+   "infer_ms_p95": 15.51
+  }
+ ],
+ "flips": {
+  "trie_wrong_rescore_right": 26,
+  "trie_right_rescore_wrong": 48,
+  "snap_wrong_rescore_right": 73,
+  "snap_right_rescore_wrong": 52
+ }
+}

@@ -1,0 +1,48 @@
+.monolith-stage {
+  perspective: 900px;
+}
+
+.monolith-rig {
+  transform-style: preserve-3d;
+  transform: rotateX(-24deg) rotateY(-34deg);
+  will-change: transform;
+}
+
+.monolith-cube {
+  position: absolute;
+  transform-style: preserve-3d;
+}
+
+.monolith-face {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  border: 2px solid rgb(var(--ink));
+  backface-visibility: visible;
+}
+
+.monolith-floor {
+  position: absolute;
+  box-sizing: border-box;
+  border: 2px solid rgb(var(--ink-muted));
+  background: rgb(var(--ink) / 0.05);
+  transform: rotateX(90deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .monolith-rig[data-orbit='on'] {
+    animation: monolith-orbit 11s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes monolith-orbit {
+  0% {
+    transform: rotateX(-22deg) rotateY(-44deg);
+  }
+  50% {
+    transform: rotateX(-27deg) rotateY(-28deg);
+  }
+  100% {
+    transform: rotateX(-20deg) rotateY(-18deg);
+  }
+}

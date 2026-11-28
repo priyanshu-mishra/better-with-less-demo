@@ -1,0 +1,2017 @@
+raw,merchant_id,name,zip,split,method,predicted_id,correct,score,latency_ms
+MAPLE CAFE 58DRC,M000,Maple Cafe,10001,seen_test,rule,M000,1,1.0,0.0658
+MAPLE CAFE 58DRC,M000,Maple Cafe,10001,seen_test,char_tfidf,M000,1,0.96596,2.0557
+MAPLE CAFE 58DRC,M000,Maple Cafe,10001,seen_test,char_tfidf_nozip,M000,1,0.96596,1.4701
+MA CA 1ERTJ,M000,Maple Cafe,10001,seen_test,rule,,0,0.0,0.0239
+MA CA 1ERTJ,M000,Maple Cafe,10001,seen_test,char_tfidf,M000,1,0.22477,1.2821
+MA CA 1ERTJ,M000,Maple Cafe,10001,seen_test,char_tfidf_nozip,M042,0,0.29906,0.7949
+POS MPL CF PHT0H,M000,Maple Cafe,10001,seen_test,rule,,0,0.0,0.0167
+POS MPL CF PHT0H,M000,Maple Cafe,10001,seen_test,char_tfidf,M086,0,0.21965,1.0986
+POS MPL CF PHT0H,M000,Maple Cafe,10001,seen_test,char_tfidf_nozip,M002,0,0.23677,0.5994
+TST* MAPLECAFE OYN6Q,M000,Maple Cafe,10001,seen_test,rule,,0,0.0,0.0157
+TST* MAPLECAFE OYN6Q,M000,Maple Cafe,10001,seen_test,char_tfidf,M000,1,0.71431,0.5335
+TST* MAPLECAFE OYN6Q,M000,Maple Cafe,10001,seen_test,char_tfidf_nozip,M000,1,0.71431,0.7191
+TST* MAPLE MARKET 874FR,M001,Maple Market,20002,seen_test,rule,M001,1,1.0,0.0103
+TST* MAPLE MARKET 874FR,M001,Maple Market,20002,seen_test,char_tfidf,M001,1,0.9489,0.8103
+TST* MAPLE MARKET 874FR,M001,Maple Market,20002,seen_test,char_tfidf_nozip,M001,1,0.9489,1.2337
+CARD MA MAR 56FAO,M001,Maple Market,20002,seen_test,rule,,0,0.0,0.0175
+CARD MA MAR 56FAO,M001,Maple Market,20002,seen_test,char_tfidf,M001,1,0.26884,0.6879
+CARD MA MAR 56FAO,M001,Maple Market,20002,seen_test,char_tfidf_nozip,M037,0,0.45586,0.6782
+CARD MPL MRKT KZ02X,M001,Maple Market,20002,seen_test,rule,,0,0.0,0.018
+CARD MPL MRKT KZ02X,M001,Maple Market,20002,seen_test,char_tfidf,M001,1,0.21052,1.2309
+CARD MPL MRKT KZ02X,M001,Maple Market,20002,seen_test,char_tfidf_nozip,M037,0,0.31276,0.5928
+POS MAPLEMARKET FK8UT,M001,Maple Market,20002,seen_test,rule,,0,0.0,0.0155
+POS MAPLEMARKET FK8UT,M001,Maple Market,20002,seen_test,char_tfidf,M001,1,0.80601,1.1526
+POS MAPLEMARKET FK8UT,M001,Maple Market,20002,seen_test,char_tfidf_nozip,M001,1,0.80601,0.9318
+TST* MAPLE PHARMACY A3KX7,M002,Maple Pharmacy,30003,seen_test,rule,M002,1,1.0,0.011
+TST* MAPLE PHARMACY A3KX7,M002,Maple Pharmacy,30003,seen_test,char_tfidf,M002,1,0.96204,1.0026
+TST* MAPLE PHARMACY A3KX7,M002,Maple Pharmacy,30003,seen_test,char_tfidf_nozip,M002,1,0.96204,0.6895
+TST* MA PHAR J60FK,M002,Maple Pharmacy,30003,seen_test,rule,,0,0.0,0.0185
+TST* MA PHAR J60FK,M002,Maple Pharmacy,30003,seen_test,char_tfidf,M002,1,0.34247,0.6286
+TST* MA PHAR J60FK,M002,Maple Pharmacy,30003,seen_test,char_tfidf_nozip,M116,0,0.42441,0.591
+SQ * MPL PHRMCY ZHWJR,M002,Maple Pharmacy,30003,seen_test,rule,,0,0.0,0.0137
+SQ * MPL PHRMCY ZHWJR,M002,Maple Pharmacy,30003,seen_test,char_tfidf,M002,1,0.35171,0.827
+SQ * MPL PHRMCY ZHWJR,M002,Maple Pharmacy,30003,seen_test,char_tfidf_nozip,M002,1,0.35171,0.7811
+POS MAPLEPHARMACY DPJA1,M002,Maple Pharmacy,30003,seen_test,rule,,0,0.0,0.0166
+POS MAPLEPHARMACY DPJA1,M002,Maple Pharmacy,30003,seen_test,char_tfidf,M002,1,0.79943,0.7233
+POS MAPLEPHARMACY DPJA1,M002,Maple Pharmacy,30003,seen_test,char_tfidf_nozip,M002,1,0.79943,0.7796
+TST* MAPLE EXPRESS FPZUE,M003,Maple Express,40004,unseen_test,rule,M003,1,1.0,0.0763
+TST* MAPLE EXPRESS FPZUE,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.94167,1.1532
+TST* MAPLE EXPRESS FPZUE,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.94167,1.0225
+POS MA EXP T4UFE,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.0191
+POS MA EXP T4UFE,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.29544,0.7703
+POS MA EXP T4UFE,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.29544,0.6104
+TST* MPL XPRSS N78BM,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.016
+TST* MPL XPRSS N78BM,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.29317,0.7771
+TST* MPL XPRSS N78BM,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.29317,0.6942
+TST* MAPLEEXPRESS YMU59,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.0168
+TST* MAPLEEXPRESS YMU59,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.74202,0.6582
+TST* MAPLEEXPRESS YMU59,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.74202,0.7419
+CARD MAPLE EXPRESS 7IF2G,M003,Maple Express,40004,unseen_test,rule,M003,1,1.0,0.0103
+CARD MAPLE EXPRESS 7IF2G,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.88909,0.6569
+CARD MAPLE EXPRESS 7IF2G,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.88909,0.5965
+TST* MA EXP A0L72,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.0155
+TST* MA EXP A0L72,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.29603,0.5665
+TST* MA EXP A0L72,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M111,0,0.35989,0.7127
+TST* MPL XPRSS J2D54,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.0166
+TST* MPL XPRSS J2D54,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.29317,0.5597
+TST* MPL XPRSS J2D54,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.29317,0.5075
+TST* MAPLEEXPRESS H7M35,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.0211
+TST* MAPLEEXPRESS H7M35,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.74202,0.8414
+TST* MAPLEEXPRESS H7M35,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.74202,0.8455
+POS MAPLE EXPRESS AGL58,M003,Maple Express,40004,unseen_test,rule,M003,1,1.0,0.0109
+POS MAPLE EXPRESS AGL58,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.97909,0.7596
+POS MAPLE EXPRESS AGL58,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.97909,1.045
+SQ * MA EXP MSY4L,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.018
+SQ * MA EXP MSY4L,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.28233,0.5442
+SQ * MA EXP MSY4L,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.28233,0.5869
+SQ * MPL XPRSS E8G8J,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.0143
+SQ * MPL XPRSS E8G8J,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.3624,0.6769
+SQ * MPL XPRSS E8G8J,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.3624,0.5707
+SQ * MAPLEEXPRESS VM2P9,M003,Maple Express,40004,unseen_test,rule,,0,0.0,0.0147
+SQ * MAPLEEXPRESS VM2P9,M003,Maple Express,40004,unseen_test,char_tfidf,M003,1,0.76284,0.5865
+SQ * MAPLEEXPRESS VM2P9,M003,Maple Express,40004,unseen_test,char_tfidf_nozip,M003,1,0.76284,0.6167
+MAPLE BOOKS NUJZA,M004,Maple Books,50005,unseen_test,rule,M004,1,1.0,0.0072
+MAPLE BOOKS NUJZA,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,1.0,0.5634
+MAPLE BOOKS NUJZA,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M004,1,1.0,0.5915
+POS MA BO Y70HP,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0152
+POS MA BO Y70HP,M004,Maple Books,50005,unseen_test,char_tfidf,M067,0,0.24108,0.4846
+POS MA BO Y70HP,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M070,0,0.26942,0.6188
+CARD MPL BKS WXE6S,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0141
+CARD MPL BKS WXE6S,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,0.18148,0.5423
+CARD MPL BKS WXE6S,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M037,0,0.27447,0.5122
+CARD MAPLEBOOKS LZTGX,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0113
+CARD MAPLEBOOKS LZTGX,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,0.6355,0.5902
+CARD MAPLEBOOKS LZTGX,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M004,1,0.6355,0.8179
+SQ * MAPLE BOOKS Y6WKT,M004,Maple Books,50005,unseen_test,rule,M004,1,1.0,0.1254
+SQ * MAPLE BOOKS Y6WKT,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,0.97609,0.626
+SQ * MAPLE BOOKS Y6WKT,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M004,1,0.97609,0.9647
+CARD MA BO KH2VL,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0163
+CARD MA BO KH2VL,M004,Maple Books,50005,unseen_test,char_tfidf,M067,0,0.17084,0.5771
+CARD MA BO KH2VL,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M037,0,0.38766,0.5583
+TST* MPL BKS PHR62,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0149
+TST* MPL BKS PHR62,M004,Maple Books,50005,unseen_test,char_tfidf,M110,0,0.22616,0.5195
+TST* MPL BKS PHR62,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M110,0,0.22616,0.8116
+TST* MAPLEBOOKS XKXWD,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0162
+TST* MAPLEBOOKS XKXWD,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,0.72256,0.5545
+TST* MAPLEBOOKS XKXWD,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M004,1,0.72256,0.6861
+CARD MAPLE BOOKS YIHAI,M004,Maple Books,50005,unseen_test,rule,M004,1,1.0,0.0076
+CARD MAPLE BOOKS YIHAI,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,0.86855,0.5938
+CARD MAPLE BOOKS YIHAI,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M004,1,0.86855,0.5196
+CARD MA BO W1Q5U,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0139
+CARD MA BO W1Q5U,M004,Maple Books,50005,unseen_test,char_tfidf,M067,0,0.17084,0.5087
+CARD MA BO W1Q5U,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M037,0,0.38766,0.6796
+SQ * MPL BKS RIXA1,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0167
+SQ * MPL BKS RIXA1,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,0.24761,0.6351
+SQ * MPL BKS RIXA1,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M004,1,0.24761,0.545
+MAPLEBOOKS 2H2ZQ,M004,Maple Books,50005,unseen_test,rule,,0,0.0,0.0184
+MAPLEBOOKS 2H2ZQ,M004,Maple Books,50005,unseen_test,char_tfidf,M004,1,0.77883,0.6258
+MAPLEBOOKS 2H2ZQ,M004,Maple Books,50005,unseen_test,char_tfidf_nozip,M004,1,0.77883,0.5534
+MAPLE TRAVEL KO64T,M005,Maple Travel,60006,seen_test,rule,M005,1,1.0,0.0085
+MAPLE TRAVEL KO64T,M005,Maple Travel,60006,seen_test,char_tfidf,M005,1,1.0,0.4822
+MAPLE TRAVEL KO64T,M005,Maple Travel,60006,seen_test,char_tfidf_nozip,M005,1,1.0,0.9018
+CARD MA TRA 26RJR,M005,Maple Travel,60006,seen_test,rule,,0,0.0,0.0167
+CARD MA TRA 26RJR,M005,Maple Travel,60006,seen_test,char_tfidf,M005,1,0.2249,1.0317
+CARD MA TRA 26RJR,M005,Maple Travel,60006,seen_test,char_tfidf_nozip,M037,0,0.37668,0.6664
+TST* MPL TRVL MYOFQ,M005,Maple Travel,60006,seen_test,rule,,0,0.0,0.0157
+TST* MPL TRVL MYOFQ,M005,Maple Travel,60006,seen_test,char_tfidf,M005,1,0.22334,0.8281
+TST* MPL TRVL MYOFQ,M005,Maple Travel,60006,seen_test,char_tfidf_nozip,M005,1,0.22334,0.5587
+SQ * MAPLETRAVEL 9T6VX,M005,Maple Travel,60006,seen_test,rule,,0,0.0,0.0159
+SQ * MAPLETRAVEL 9T6VX,M005,Maple Travel,60006,seen_test,char_tfidf,M005,1,0.73259,0.6517
+SQ * MAPLETRAVEL 9T6VX,M005,Maple Travel,60006,seen_test,char_tfidf_nozip,M005,1,0.73259,0.5718
+HARBOR CAFE D14VE,M006,Harbor Cafe,20002,seen_test,rule,M006,1,1.0,0.0097
+HARBOR CAFE D14VE,M006,Harbor Cafe,20002,seen_test,char_tfidf,M006,1,0.97946,0.5636
+HARBOR CAFE D14VE,M006,Harbor Cafe,20002,seen_test,char_tfidf_nozip,M006,1,0.97946,0.6485
+POS HAR CA 2MPNS,M006,Harbor Cafe,20002,seen_test,rule,,0,0.0,0.0162
+POS HAR CA 2MPNS,M006,Harbor Cafe,20002,seen_test,char_tfidf,M006,1,0.41978,0.6468
+POS HAR CA 2MPNS,M006,Harbor Cafe,20002,seen_test,char_tfidf_nozip,M114,0,0.55259,0.5762
+CARD HRBR CF APRPN,M006,Harbor Cafe,20002,seen_test,rule,,0,0.0,0.0129
+CARD HRBR CF APRPN,M006,Harbor Cafe,20002,seen_test,char_tfidf,M006,1,0.28487,0.5778
+CARD HRBR CF APRPN,M006,Harbor Cafe,20002,seen_test,char_tfidf_nozip,M006,1,0.28487,0.5253
+HARBORCAFE ZP08J,M006,Harbor Cafe,20002,seen_test,rule,,0,0.0,0.0134
+HARBORCAFE ZP08J,M006,Harbor Cafe,20002,seen_test,char_tfidf,M006,1,0.71032,0.5533
+HARBORCAFE ZP08J,M006,Harbor Cafe,20002,seen_test,char_tfidf_nozip,M006,1,0.71032,0.5612
+TST* HARBOR MARKET IZL08,M007,Harbor Market,30003,seen_test,rule,M007,1,1.0,0.0091
+TST* HARBOR MARKET IZL08,M007,Harbor Market,30003,seen_test,char_tfidf,M007,1,0.96395,0.5828
+TST* HARBOR MARKET IZL08,M007,Harbor Market,30003,seen_test,char_tfidf_nozip,M007,1,0.96395,1.0864
+HAR MAR G0JV1,M007,Harbor Market,30003,seen_test,rule,,0,0.0,0.017
+HAR MAR G0JV1,M007,Harbor Market,30003,seen_test,char_tfidf,M007,1,0.41607,0.9086
+HAR MAR G0JV1,M007,Harbor Market,30003,seen_test,char_tfidf_nozip,M115,0,0.5596,0.7877
+SQ * HRBR MRKT KDGIG,M007,Harbor Market,30003,seen_test,rule,,0,0.0,0.017
+SQ * HRBR MRKT KDGIG,M007,Harbor Market,30003,seen_test,char_tfidf,M007,1,0.26871,0.5696
+SQ * HRBR MRKT KDGIG,M007,Harbor Market,30003,seen_test,char_tfidf_nozip,M085,0,0.30351,0.6825
+TST* HARBORMARKET ZEBBK,M007,Harbor Market,30003,seen_test,rule,,0,0.0,0.0152
+TST* HARBORMARKET ZEBBK,M007,Harbor Market,30003,seen_test,char_tfidf,M007,1,0.7462,0.5798
+TST* HARBORMARKET ZEBBK,M007,Harbor Market,30003,seen_test,char_tfidf_nozip,M007,1,0.7462,0.6062
+HARBOR PHARMACY ZQY72,M008,Harbor Pharmacy,40004,seen_test,rule,M008,1,1.0,0.0105
+HARBOR PHARMACY ZQY72,M008,Harbor Pharmacy,40004,seen_test,char_tfidf,M008,1,1.0,1.1774
+HARBOR PHARMACY ZQY72,M008,Harbor Pharmacy,40004,seen_test,char_tfidf_nozip,M008,1,1.0,0.6278
+POS HAR PHAR X7PTX,M008,Harbor Pharmacy,40004,seen_test,rule,,0,0.0,0.0157
+POS HAR PHAR X7PTX,M008,Harbor Pharmacy,40004,seen_test,char_tfidf,M008,1,0.49967,0.6489
+POS HAR PHAR X7PTX,M008,Harbor Pharmacy,40004,seen_test,char_tfidf_nozip,M116,0,0.59267,0.7232
+HRBR PHRMCY 3CFL0,M008,Harbor Pharmacy,40004,seen_test,rule,,0,0.0,0.0158
+HRBR PHRMCY 3CFL0,M008,Harbor Pharmacy,40004,seen_test,char_tfidf,M008,1,0.41793,0.5492
+HRBR PHRMCY 3CFL0,M008,Harbor Pharmacy,40004,seen_test,char_tfidf_nozip,M008,1,0.41793,0.6949
+POS HARBORPHARMACY 7PQKO,M008,Harbor Pharmacy,40004,seen_test,rule,,0,0.0,0.0148
+POS HARBORPHARMACY 7PQKO,M008,Harbor Pharmacy,40004,seen_test,char_tfidf,M008,1,0.84797,0.665
+POS HARBORPHARMACY 7PQKO,M008,Harbor Pharmacy,40004,seen_test,char_tfidf_nozip,M008,1,0.84797,0.5793
+HARBOR EXPRESS N1W1H,M009,Harbor Express,50005,seen_test,rule,M009,1,1.0,0.0091
+HARBOR EXPRESS N1W1H,M009,Harbor Express,50005,seen_test,char_tfidf,M009,1,1.0,0.7586
+HARBOR EXPRESS N1W1H,M009,Harbor Express,50005,seen_test,char_tfidf_nozip,M009,1,1.0,0.7876
+HAR EXP EK5RB,M009,Harbor Express,50005,seen_test,rule,,0,0.0,0.0162
+HAR EXP EK5RB,M009,Harbor Express,50005,seen_test,char_tfidf,M009,1,0.4758,0.5797
+HAR EXP EK5RB,M009,Harbor Express,50005,seen_test,char_tfidf_nozip,M117,0,0.53,0.6174
+TST* HRBR XPRSS 2ZLAO,M009,Harbor Express,50005,seen_test,rule,,0,0.0,0.015
+TST* HRBR XPRSS 2ZLAO,M009,Harbor Express,50005,seen_test,char_tfidf,M009,1,0.27839,0.5434
+TST* HRBR XPRSS 2ZLAO,M009,Harbor Express,50005,seen_test,char_tfidf_nozip,M009,1,0.27839,0.6232
+CARD HARBOREXPRESS 96QE3,M009,Harbor Express,50005,seen_test,rule,,0,0.0,0.0152
+CARD HARBOREXPRESS 96QE3,M009,Harbor Express,50005,seen_test,char_tfidf,M009,1,0.78031,0.5945
+CARD HARBOREXPRESS 96QE3,M009,Harbor Express,50005,seen_test,char_tfidf_nozip,M009,1,0.78031,0.5139
+SQ * HARBOR BOOKS E8LD4,M010,Harbor Books,60006,seen_test,rule,M010,1,1.0,0.0087
+SQ * HARBOR BOOKS E8LD4,M010,Harbor Books,60006,seen_test,char_tfidf,M010,1,0.96703,0.5711
+SQ * HARBOR BOOKS E8LD4,M010,Harbor Books,60006,seen_test,char_tfidf_nozip,M010,1,0.96703,0.606
+TST* HAR BO SQ0OX,M010,Harbor Books,60006,seen_test,rule,,0,0.0,0.015
+TST* HAR BO SQ0OX,M010,Harbor Books,60006,seen_test,char_tfidf,M010,1,0.37764,0.497
+TST* HAR BO SQ0OX,M010,Harbor Books,60006,seen_test,char_tfidf_nozip,M118,0,0.46606,0.6671
+SQ * HRBR BKS C2JWO,M010,Harbor Books,60006,seen_test,rule,,0,0.0,0.0149
+SQ * HRBR BKS C2JWO,M010,Harbor Books,60006,seen_test,char_tfidf,M010,1,0.30587,0.5255
+SQ * HRBR BKS C2JWO,M010,Harbor Books,60006,seen_test,char_tfidf_nozip,M010,1,0.30587,0.5696
+CARD HARBORBOOKS 444NL,M010,Harbor Books,60006,seen_test,rule,,0,0.0,0.014
+CARD HARBORBOOKS 444NL,M010,Harbor Books,60006,seen_test,char_tfidf,M010,1,0.74451,0.5528
+CARD HARBORBOOKS 444NL,M010,Harbor Books,60006,seen_test,char_tfidf_nozip,M010,1,0.74451,0.6731
+TST* HARBOR TRAVEL 5BCW7,M011,Harbor Travel,70007,unseen_test,rule,M011,1,1.0,0.01
+TST* HARBOR TRAVEL 5BCW7,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.97831,1.0099
+TST* HARBOR TRAVEL 5BCW7,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,0.97831,0.8139
+CARD HAR TRA 0PDW5,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0947
+CARD HAR TRA 0PDW5,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.4274,0.6839
+CARD HAR TRA 0PDW5,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M119,0,0.52985,1.0904
+POS HRBR TRVL FKBLC,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0152
+POS HRBR TRVL FKBLC,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.37272,0.8366
+POS HRBR TRVL FKBLC,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,0.37272,0.7751
+TST* HARBORTRAVEL NFTU2,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0189
+TST* HARBORTRAVEL NFTU2,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.73972,0.7634
+TST* HARBORTRAVEL NFTU2,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,0.73972,1.3836
+HARBOR TRAVEL GVNYR,M011,Harbor Travel,70007,unseen_test,rule,M011,1,1.0,0.0097
+HARBOR TRAVEL GVNYR,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,1.0,0.6024
+HARBOR TRAVEL GVNYR,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,1.0,0.7837
+CARD HAR TRA FQJJA,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0149
+CARD HAR TRA FQJJA,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.4274,0.8571
+CARD HAR TRA FQJJA,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M119,0,0.52985,0.7393
+HRBR TRVL 6YFPM,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0169
+HRBR TRVL 6YFPM,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.40529,0.8286
+HRBR TRVL 6YFPM,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,0.40529,0.5473
+CARD HARBORTRAVEL K8YQK,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0143
+CARD HARBORTRAVEL K8YQK,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.72708,0.7619
+CARD HARBORTRAVEL K8YQK,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,0.72708,0.8102
+POS HARBOR TRAVEL 4DNMK,M011,Harbor Travel,70007,unseen_test,rule,M011,1,1.0,0.011
+POS HARBOR TRAVEL 4DNMK,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,1.0,0.7949
+POS HARBOR TRAVEL 4DNMK,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,1.0,0.6323
+SQ * HAR TRA A3OA5,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0163
+SQ * HAR TRA A3OA5,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.43766,0.6372
+SQ * HAR TRA A3OA5,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M119,0,0.54573,0.6838
+TST* HRBR TRVL 60361,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0182
+TST* HRBR TRVL 60361,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.37272,0.9191
+TST* HRBR TRVL 60361,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,0.37272,1.1363
+TST* HARBORTRAVEL VMWWY,M011,Harbor Travel,70007,unseen_test,rule,,0,0.0,0.0172
+TST* HARBORTRAVEL VMWWY,M011,Harbor Travel,70007,unseen_test,char_tfidf,M011,1,0.73972,2.5675
+TST* HARBORTRAVEL VMWWY,M011,Harbor Travel,70007,unseen_test,char_tfidf_nozip,M011,1,0.73972,1.8756
+CARD SUMMIT CAFE HC36K,M012,Summit Cafe,30003,seen_test,rule,M012,1,1.0,0.0115
+CARD SUMMIT CAFE HC36K,M012,Summit Cafe,30003,seen_test,char_tfidf,M012,1,0.95929,1.9669
+CARD SUMMIT CAFE HC36K,M012,Summit Cafe,30003,seen_test,char_tfidf_nozip,M012,1,0.95929,1.4576
+TST* SUM CA EBB9E,M012,Summit Cafe,30003,seen_test,rule,,0,0.0,0.0469
+TST* SUM CA EBB9E,M012,Summit Cafe,30003,seen_test,char_tfidf,M012,1,0.37607,0.6921
+TST* SUM CA EBB9E,M012,Summit Cafe,30003,seen_test,char_tfidf_nozip,M012,1,0.37607,0.5853
+SMMT CF 5EQY0,M012,Summit Cafe,30003,seen_test,rule,,0,0.0,0.0151
+SMMT CF 5EQY0,M012,Summit Cafe,30003,seen_test,char_tfidf,M012,1,0.39255,0.5717
+SMMT CF 5EQY0,M012,Summit Cafe,30003,seen_test,char_tfidf_nozip,M012,1,0.39255,0.5084
+CARD SUMMITCAFE P0FOD,M012,Summit Cafe,30003,seen_test,rule,,0,0.0,0.013
+CARD SUMMITCAFE P0FOD,M012,Summit Cafe,30003,seen_test,char_tfidf,M012,1,0.71105,0.5629
+CARD SUMMITCAFE P0FOD,M012,Summit Cafe,30003,seen_test,char_tfidf_nozip,M012,1,0.71105,0.577
+CARD SUMMIT MARKET W7KYH,M013,Summit Market,40004,unseen_test,rule,M013,1,1.0,0.0102
+CARD SUMMIT MARKET W7KYH,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.96011,0.5751
+CARD SUMMIT MARKET W7KYH,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.96011,0.7557
+POS SUM MAR 84DYT,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.016
+POS SUM MAR 84DYT,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.4198,0.5073
+POS SUM MAR 84DYT,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.4198,0.5547
+SQ * SMMT MRKT CJ883,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.014
+SQ * SMMT MRKT CJ883,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.33116,0.5302
+SQ * SMMT MRKT CJ883,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.33116,0.6618
+TST* SUMMITMARKET XXVA2,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.0153
+TST* SUMMITMARKET XXVA2,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.80759,0.8127
+TST* SUMMITMARKET XXVA2,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.80759,0.899
+SUMMIT MARKET 92H3T,M013,Summit Market,40004,unseen_test,rule,M013,1,1.0,0.0119
+SUMMIT MARKET 92H3T,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.98794,0.5632
+SUMMIT MARKET 92H3T,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.98794,0.7803
+SQ * SUM MAR H5LF6,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.0167
+SQ * SUM MAR H5LF6,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.4198,0.8183
+SQ * SUM MAR H5LF6,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.4198,0.7221
+SQ * SMMT MRKT J99T2,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.0175
+SQ * SMMT MRKT J99T2,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.3799,0.7379
+SQ * SMMT MRKT J99T2,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.3799,0.8712
+POS SUMMITMARKET XAA2I,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.0177
+POS SUMMITMARKET XAA2I,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.82945,0.8862
+POS SUMMITMARKET XAA2I,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.82945,0.9118
+SQ * SUMMIT MARKET AJEPE,M013,Summit Market,40004,unseen_test,rule,M013,1,1.0,0.0118
+SQ * SUMMIT MARKET AJEPE,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.98794,0.6799
+SQ * SUMMIT MARKET AJEPE,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.98794,4.8179
+SUM MAR R2SDS,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.0174
+SUM MAR R2SDS,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.4198,1.5125
+SUM MAR R2SDS,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.4198,0.8547
+SQ * SMMT MRKT B25SQ,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.0182
+SQ * SMMT MRKT B25SQ,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.33116,0.7776
+SQ * SMMT MRKT B25SQ,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.33116,1.2013
+CARD SUMMITMARKET CROYR,M013,Summit Market,40004,unseen_test,rule,,0,0.0,0.016
+CARD SUMMITMARKET CROYR,M013,Summit Market,40004,unseen_test,char_tfidf,M013,1,0.7409,0.9521
+CARD SUMMITMARKET CROYR,M013,Summit Market,40004,unseen_test,char_tfidf_nozip,M013,1,0.7409,0.6665
+SUMMIT PHARMACY CCVCJ,M014,Summit Pharmacy,50005,unseen_test,rule,M014,1,1.0,0.0089
+SUMMIT PHARMACY CCVCJ,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.99145,0.5714
+SUMMIT PHARMACY CCVCJ,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.99145,0.5933
+SUM PHAR TL9TQ,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0153
+SUM PHAR TL9TQ,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.39421,0.732
+SUM PHAR TL9TQ,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.39421,0.6627
+SMMT PHRMCY P2EX5,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0168
+SMMT PHRMCY P2EX5,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.46835,0.7239
+SMMT PHRMCY P2EX5,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.46835,0.5758
+CARD SUMMITPHARMACY ZHQIM,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0135
+CARD SUMMITPHARMACY ZHQIM,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.80162,0.5559
+CARD SUMMITPHARMACY ZHQIM,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.80162,0.6173
+TST* SUMMIT PHARMACY O0LLJ,M014,Summit Pharmacy,50005,unseen_test,rule,M014,1,1.0,0.0097
+TST* SUMMIT PHARMACY O0LLJ,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.96771,1.2303
+TST* SUMMIT PHARMACY O0LLJ,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.96771,0.7241
+POS SUM PHAR YRDDP,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0143
+POS SUM PHAR YRDDP,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.46082,0.9579
+POS SUM PHAR YRDDP,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.46082,0.7275
+SQ * SMMT PHRMCY 3UVUL,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0163
+SQ * SMMT PHRMCY 3UVUL,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.49539,0.7669
+SQ * SMMT PHRMCY 3UVUL,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.49539,0.6222
+SQ * SUMMITPHARMACY O57P6,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0172
+SQ * SUMMITPHARMACY O57P6,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.8341,0.5852
+SQ * SUMMITPHARMACY O57P6,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.8341,0.5162
+CARD SUMMIT PHARMACY 8VMUH,M014,Summit Pharmacy,50005,unseen_test,rule,M014,1,1.0,0.0082
+CARD SUMMIT PHARMACY 8VMUH,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.97224,1.1202
+CARD SUMMIT PHARMACY 8VMUH,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.97224,2.566
+SUM PHAR ID4N1,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0174
+SUM PHAR ID4N1,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.43501,0.5922
+SUM PHAR ID4N1,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.43501,0.8612
+SMMT PHRMCY IPU1W,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0157
+SMMT PHRMCY IPU1W,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.49539,0.6752
+SMMT PHRMCY IPU1W,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.49539,0.669
+POS SUMMITPHARMACY A73JG,M014,Summit Pharmacy,50005,unseen_test,rule,,0,0.0,0.0173
+POS SUMMITPHARMACY A73JG,M014,Summit Pharmacy,50005,unseen_test,char_tfidf,M014,1,0.8341,0.5082
+POS SUMMITPHARMACY A73JG,M014,Summit Pharmacy,50005,unseen_test,char_tfidf_nozip,M014,1,0.8341,0.7536
+POS SUMMIT EXPRESS GNZS4,M015,Summit Express,60006,seen_test,rule,M015,1,1.0,0.0113
+POS SUMMIT EXPRESS GNZS4,M015,Summit Express,60006,seen_test,char_tfidf,M015,1,1.0,0.9083
+POS SUMMIT EXPRESS GNZS4,M015,Summit Express,60006,seen_test,char_tfidf_nozip,M015,1,1.0,0.6674
+POS SUM EXP C5BA7,M015,Summit Express,60006,seen_test,rule,,0,0.0,0.5235
+POS SUM EXP C5BA7,M015,Summit Express,60006,seen_test,char_tfidf,M015,1,0.41233,0.755
+POS SUM EXP C5BA7,M015,Summit Express,60006,seen_test,char_tfidf_nozip,M015,1,0.41233,0.5348
+SQ * SMMT XPRSS UUZPE,M015,Summit Express,60006,seen_test,rule,,0,0.0,0.0151
+SQ * SMMT XPRSS UUZPE,M015,Summit Express,60006,seen_test,char_tfidf,M015,1,0.36225,0.9627
+SQ * SMMT XPRSS UUZPE,M015,Summit Express,60006,seen_test,char_tfidf_nozip,M015,1,0.36225,3.7801
+POS SUMMITEXPRESS 8G8QY,M015,Summit Express,60006,seen_test,rule,,0,0.0,0.0181
+POS SUMMITEXPRESS 8G8QY,M015,Summit Express,60006,seen_test,char_tfidf,M015,1,0.82816,1.2038
+POS SUMMITEXPRESS 8G8QY,M015,Summit Express,60006,seen_test,char_tfidf_nozip,M015,1,0.82816,3.0481
+CARD SUMMIT BOOKS C54WS,M016,Summit Books,70007,seen_test,rule,M016,1,1.0,0.0133
+CARD SUMMIT BOOKS C54WS,M016,Summit Books,70007,seen_test,char_tfidf,M016,1,0.95865,0.8758
+CARD SUMMIT BOOKS C54WS,M016,Summit Books,70007,seen_test,char_tfidf_nozip,M016,1,0.95865,1.131
+SUM BO U80B6,M016,Summit Books,70007,seen_test,rule,,0,0.0,0.0166
+SUM BO U80B6,M016,Summit Books,70007,seen_test,char_tfidf,M016,1,0.37785,0.7388
+SUM BO U80B6,M016,Summit Books,70007,seen_test,char_tfidf_nozip,M016,1,0.37785,1.5385
+SQ * SMMT BKS XLRFC,M016,Summit Books,70007,seen_test,rule,,0,0.0,0.02
+SQ * SMMT BKS XLRFC,M016,Summit Books,70007,seen_test,char_tfidf,M016,1,0.40661,0.5559
+SQ * SMMT BKS XLRFC,M016,Summit Books,70007,seen_test,char_tfidf_nozip,M016,1,0.40661,1.2169
+SQ * SUMMITBOOKS 349DX,M016,Summit Books,70007,seen_test,rule,,0,0.0,0.0185
+SQ * SUMMITBOOKS 349DX,M016,Summit Books,70007,seen_test,char_tfidf,M016,1,0.80504,0.5337
+SQ * SUMMITBOOKS 349DX,M016,Summit Books,70007,seen_test,char_tfidf_nozip,M016,1,0.80504,1.6499
+POS SUMMIT TRAVEL IPPSF,M017,Summit Travel,80008,unseen_test,rule,M017,1,1.0,0.0101
+POS SUMMIT TRAVEL IPPSF,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,1.0,1.0325
+POS SUMMIT TRAVEL IPPSF,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,1.0,1.1439
+POS SUM TRA 7N1YB,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0162
+POS SUM TRA 7N1YB,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.47191,0.6958
+POS SUM TRA 7N1YB,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.47191,0.698
+SMMT TRVL CDYK0,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0162
+SMMT TRVL CDYK0,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.45904,0.5472
+SMMT TRVL CDYK0,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.45904,0.7224
+CARD SUMMITTRAVEL 5MUFM,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0149
+CARD SUMMITTRAVEL 5MUFM,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.77945,0.9082
+CARD SUMMITTRAVEL 5MUFM,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.77945,0.6545
+POS SUMMIT TRAVEL EZDUX,M017,Summit Travel,80008,unseen_test,rule,M017,1,1.0,0.0091
+POS SUMMIT TRAVEL EZDUX,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.99064,0.9418
+POS SUMMIT TRAVEL EZDUX,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.99064,0.8771
+SUM TRA 3Y30Y,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0173
+SUM TRA 3Y30Y,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.47191,0.864
+SUM TRA 3Y30Y,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.47191,1.2846
+TST* SMMT TRVL DYSAL,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0486
+TST* SMMT TRVL DYSAL,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.44303,0.9565
+TST* SMMT TRVL DYSAL,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.44303,0.7864
+POS SUMMITTRAVEL M1G9F,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0177
+POS SUMMITTRAVEL M1G9F,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.80493,1.4039
+POS SUMMITTRAVEL M1G9F,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.80493,1.1057
+SQ * SUMMIT TRAVEL 4D145,M017,Summit Travel,80008,unseen_test,rule,M017,1,1.0,0.0128
+SQ * SUMMIT TRAVEL 4D145,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,1.0,1.1319
+SQ * SUMMIT TRAVEL 4D145,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,1.0,0.8233
+TST* SUM TRA X5WVF,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0176
+TST* SUM TRA X5WVF,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.43684,1.0285
+TST* SUM TRA X5WVF,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.43684,0.9074
+CARD SMMT TRVL 313FP,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0177
+CARD SMMT TRVL 313FP,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.42183,0.93
+CARD SMMT TRVL 313FP,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.42183,0.621
+CARD SUMMITTRAVEL NZ8V1,M017,Summit Travel,80008,unseen_test,rule,,0,0.0,0.0158
+CARD SUMMITTRAVEL NZ8V1,M017,Summit Travel,80008,unseen_test,char_tfidf,M017,1,0.77945,0.7065
+CARD SUMMITTRAVEL NZ8V1,M017,Summit Travel,80008,unseen_test,char_tfidf_nozip,M017,1,0.77945,0.6967
+CARD CEDAR CAFE B7R31,M018,Cedar Cafe,40004,seen_test,rule,M018,1,1.0,0.0124
+CARD CEDAR CAFE B7R31,M018,Cedar Cafe,40004,seen_test,char_tfidf,M018,1,0.88054,0.5366
+CARD CEDAR CAFE B7R31,M018,Cedar Cafe,40004,seen_test,char_tfidf_nozip,M018,1,0.88054,0.7977
+CE CA QACJ4,M018,Cedar Cafe,40004,seen_test,rule,,0,0.0,0.5016
+CE CA QACJ4,M018,Cedar Cafe,40004,seen_test,char_tfidf,M018,1,0.24437,0.9222
+CE CA QACJ4,M018,Cedar Cafe,40004,seen_test,char_tfidf_nozip,M060,0,0.44465,0.8884
+SQ * CDR CF 7VP1I,M018,Cedar Cafe,40004,seen_test,rule,,0,0.0,0.0183
+SQ * CDR CF 7VP1I,M018,Cedar Cafe,40004,seen_test,char_tfidf,M114,0,0.30078,0.5388
+SQ * CDR CF 7VP1I,M018,Cedar Cafe,40004,seen_test,char_tfidf_nozip,M030,0,0.31154,2.2293
+CARD CEDARCAFE BP2QD,M018,Cedar Cafe,40004,seen_test,rule,,0,0.0,0.0166
+CARD CEDARCAFE BP2QD,M018,Cedar Cafe,40004,seen_test,char_tfidf,M018,1,0.65616,0.901
+CARD CEDARCAFE BP2QD,M018,Cedar Cafe,40004,seen_test,char_tfidf_nozip,M018,1,0.65616,1.3569
+CARD CEDAR MARKET 5LLO3,M019,Cedar Market,50005,seen_test,rule,M019,1,1.0,0.0146
+CARD CEDAR MARKET 5LLO3,M019,Cedar Market,50005,seen_test,char_tfidf,M019,1,0.86147,0.7859
+CARD CEDAR MARKET 5LLO3,M019,Cedar Market,50005,seen_test,char_tfidf_nozip,M019,1,0.86147,0.782
+POS CE MAR J1GM2,M019,Cedar Market,50005,seen_test,rule,,0,0.0,0.0171
+POS CE MAR J1GM2,M019,Cedar Market,50005,seen_test,char_tfidf,M019,1,0.36978,0.6408
+POS CE MAR J1GM2,M019,Cedar Market,50005,seen_test,char_tfidf_nozip,M061,0,0.43963,0.7411
+CARD CDR MRKT J2POP,M019,Cedar Market,50005,seen_test,rule,,0,0.0,0.0172
+CARD CDR MRKT J2POP,M019,Cedar Market,50005,seen_test,char_tfidf,M115,0,0.22983,0.595
+CARD CDR MRKT J2POP,M019,Cedar Market,50005,seen_test,char_tfidf_nozip,M036,0,0.28796,0.9865
+POS CEDARMARKET MGYN2,M019,Cedar Market,50005,seen_test,rule,,0,0.0,0.0175
+POS CEDARMARKET MGYN2,M019,Cedar Market,50005,seen_test,char_tfidf,M019,1,0.72347,0.6535
+POS CEDARMARKET MGYN2,M019,Cedar Market,50005,seen_test,char_tfidf_nozip,M019,1,0.72347,0.6952
+CEDAR PHARMACY IE0RN,M020,Cedar Pharmacy,60006,seen_test,rule,M020,1,1.0,0.0116
+CEDAR PHARMACY IE0RN,M020,Cedar Pharmacy,60006,seen_test,char_tfidf,M020,1,1.0,0.7714
+CEDAR PHARMACY IE0RN,M020,Cedar Pharmacy,60006,seen_test,char_tfidf_nozip,M020,1,1.0,0.7101
+CARD CE PHAR E1ZHW,M020,Cedar Pharmacy,60006,seen_test,rule,,0,0.0,0.0192
+CARD CE PHAR E1ZHW,M020,Cedar Pharmacy,60006,seen_test,char_tfidf,M020,1,0.34355,0.6614
+CARD CE PHAR E1ZHW,M020,Cedar Pharmacy,60006,seen_test,char_tfidf_nozip,M062,0,0.38041,0.5633
+SQ * CDR PHRMCY HECGZ,M020,Cedar Pharmacy,60006,seen_test,rule,,0,0.0,0.0145
+SQ * CDR PHRMCY HECGZ,M020,Cedar Pharmacy,60006,seen_test,char_tfidf,M116,0,0.42939,0.7648
+SQ * CDR PHRMCY HECGZ,M020,Cedar Pharmacy,60006,seen_test,char_tfidf_nozip,M032,0,0.44524,1.098
+CEDARPHARMACY 389YZ,M020,Cedar Pharmacy,60006,seen_test,rule,,0,0.0,0.0194
+CEDARPHARMACY 389YZ,M020,Cedar Pharmacy,60006,seen_test,char_tfidf,M020,1,0.84213,2.2447
+CEDARPHARMACY 389YZ,M020,Cedar Pharmacy,60006,seen_test,char_tfidf_nozip,M020,1,0.84213,0.6311
+TST* CEDAR EXPRESS 64JWT,M021,Cedar Express,70007,seen_test,rule,M021,1,1.0,0.012
+TST* CEDAR EXPRESS 64JWT,M021,Cedar Express,70007,seen_test,char_tfidf,M021,1,0.96851,3.4764
+TST* CEDAR EXPRESS 64JWT,M021,Cedar Express,70007,seen_test,char_tfidf_nozip,M021,1,0.96851,0.9806
+CE EXP WWDXV,M021,Cedar Express,70007,seen_test,rule,,0,0.0,0.0141
+CE EXP WWDXV,M021,Cedar Express,70007,seen_test,char_tfidf,M021,1,0.32417,1.1429
+CE EXP WWDXV,M021,Cedar Express,70007,seen_test,char_tfidf_nozip,M063,0,0.49108,0.9977
+CDR XPRSS FXZV4,M021,Cedar Express,70007,seen_test,rule,,0,0.0,0.0161
+CDR XPRSS FXZV4,M021,Cedar Express,70007,seen_test,char_tfidf,M117,0,0.32377,4.5009
+CDR XPRSS FXZV4,M021,Cedar Express,70007,seen_test,char_tfidf_nozip,M033,0,0.33292,2.0004
+POS CEDAREXPRESS B5C81,M021,Cedar Express,70007,seen_test,rule,,0,0.0,0.0192
+POS CEDAREXPRESS B5C81,M021,Cedar Express,70007,seen_test,char_tfidf,M021,1,0.79787,0.6021
+POS CEDAREXPRESS B5C81,M021,Cedar Express,70007,seen_test,char_tfidf_nozip,M021,1,0.79787,4.7049
+POS CEDAR BOOKS A8S8H,M022,Cedar Books,80008,seen_test,rule,M022,1,1.0,0.1101
+POS CEDAR BOOKS A8S8H,M022,Cedar Books,80008,seen_test,char_tfidf,M022,1,0.98734,0.7777
+POS CEDAR BOOKS A8S8H,M022,Cedar Books,80008,seen_test,char_tfidf_nozip,M022,1,0.98734,0.5862
+POS CE BO BKV4Y,M022,Cedar Books,80008,seen_test,rule,,0,0.0,0.0144
+POS CE BO BKV4Y,M022,Cedar Books,80008,seen_test,char_tfidf,M070,0,0.31599,2.9178
+POS CE BO BKV4Y,M022,Cedar Books,80008,seen_test,char_tfidf_nozip,M064,0,0.3574,1.0997
+CARD CDR BKS T4P50,M022,Cedar Books,80008,seen_test,rule,,0,0.0,0.0176
+CARD CDR BKS T4P50,M022,Cedar Books,80008,seen_test,char_tfidf,M118,0,0.22213,0.927
+CARD CDR BKS T4P50,M022,Cedar Books,80008,seen_test,char_tfidf_nozip,M036,0,0.29199,0.6141
+SQ * CEDARBOOKS NOUHT,M022,Cedar Books,80008,seen_test,rule,,0,0.0,0.0154
+SQ * CEDARBOOKS NOUHT,M022,Cedar Books,80008,seen_test,char_tfidf,M022,1,0.65792,1.1197
+SQ * CEDARBOOKS NOUHT,M022,Cedar Books,80008,seen_test,char_tfidf_nozip,M022,1,0.65792,2.796
+CARD CEDAR TRAVEL ZVGWW,M023,Cedar Travel,10001,seen_test,rule,M023,1,1.0,0.01
+CARD CEDAR TRAVEL ZVGWW,M023,Cedar Travel,10001,seen_test,char_tfidf,M023,1,0.91869,1.061
+CARD CEDAR TRAVEL ZVGWW,M023,Cedar Travel,10001,seen_test,char_tfidf_nozip,M023,1,0.91869,0.6483
+SQ * CE TRA FYB8D,M023,Cedar Travel,10001,seen_test,rule,,0,0.0,0.0168
+SQ * CE TRA FYB8D,M023,Cedar Travel,10001,seen_test,char_tfidf,M023,1,0.3204,0.5276
+SQ * CE TRA FYB8D,M023,Cedar Travel,10001,seen_test,char_tfidf_nozip,M065,0,0.49011,3.0049
+CDR TRVL PPOHS,M023,Cedar Travel,10001,seen_test,rule,,0,0.0,0.017
+CDR TRVL PPOHS,M023,Cedar Travel,10001,seen_test,char_tfidf,M119,0,0.3991,0.726
+CDR TRVL PPOHS,M023,Cedar Travel,10001,seen_test,char_tfidf_nozip,M035,0,0.40368,2.0254
+TST* CEDARTRAVEL 750CE,M023,Cedar Travel,10001,seen_test,rule,,0,0.0,0.7055
+TST* CEDARTRAVEL 750CE,M023,Cedar Travel,10001,seen_test,char_tfidf,M023,1,0.74203,1.0247
+TST* CEDARTRAVEL 750CE,M023,Cedar Travel,10001,seen_test,char_tfidf_nozip,M023,1,0.74203,1.8197
+TST* WILLOW CAFE WVIYT,M024,Willow Cafe,50005,seen_test,rule,M024,1,1.0,0.0128
+TST* WILLOW CAFE WVIYT,M024,Willow Cafe,50005,seen_test,char_tfidf,M024,1,0.97178,1.5149
+TST* WILLOW CAFE WVIYT,M024,Willow Cafe,50005,seen_test,char_tfidf_nozip,M024,1,0.97178,2.1234
+SQ * WIL CA BOZD1,M024,Willow Cafe,50005,seen_test,rule,,0,0.0,0.0171
+SQ * WIL CA BOZD1,M024,Willow Cafe,50005,seen_test,char_tfidf,M024,1,0.35821,1.3025
+SQ * WIL CA BOZD1,M024,Willow Cafe,50005,seen_test,char_tfidf_nozip,M024,1,0.35821,1.0554
+CARD WLLW CF 89FX5,M024,Willow Cafe,50005,seen_test,rule,,0,0.0,0.017
+CARD WLLW CF 89FX5,M024,Willow Cafe,50005,seen_test,char_tfidf,M024,1,0.39343,0.5492
+CARD WLLW CF 89FX5,M024,Willow Cafe,50005,seen_test,char_tfidf_nozip,M024,1,0.39343,0.8441
+SQ * WILLOWCAFE RH8LX,M024,Willow Cafe,50005,seen_test,rule,,0,0.0,0.0169
+SQ * WILLOWCAFE RH8LX,M024,Willow Cafe,50005,seen_test,char_tfidf,M024,1,0.76378,0.6409
+SQ * WILLOWCAFE RH8LX,M024,Willow Cafe,50005,seen_test,char_tfidf_nozip,M024,1,0.76378,0.8179
+POS WILLOW MARKET R7ANQ,M025,Willow Market,60006,seen_test,rule,M025,1,1.0,0.0126
+POS WILLOW MARKET R7ANQ,M025,Willow Market,60006,seen_test,char_tfidf,M025,1,0.96989,0.7031
+POS WILLOW MARKET R7ANQ,M025,Willow Market,60006,seen_test,char_tfidf_nozip,M025,1,0.96989,0.6172
+TST* WIL MAR 8K0AX,M025,Willow Market,60006,seen_test,rule,,0,0.0,0.0164
+TST* WIL MAR 8K0AX,M025,Willow Market,60006,seen_test,char_tfidf,M025,1,0.37385,0.9241
+TST* WIL MAR 8K0AX,M025,Willow Market,60006,seen_test,char_tfidf_nozip,M025,1,0.37385,1.4579
+POS WLLW MRKT CELOS,M025,Willow Market,60006,seen_test,rule,,0,0.0,0.0486
+POS WLLW MRKT CELOS,M025,Willow Market,60006,seen_test,char_tfidf,M025,1,0.35159,0.8116
+POS WLLW MRKT CELOS,M025,Willow Market,60006,seen_test,char_tfidf_nozip,M025,1,0.35159,1.0264
+TST* WILLOWMARKET YW7NH,M025,Willow Market,60006,seen_test,rule,,0,0.0,0.0171
+TST* WILLOWMARKET YW7NH,M025,Willow Market,60006,seen_test,char_tfidf,M025,1,0.76156,0.8847
+TST* WILLOWMARKET YW7NH,M025,Willow Market,60006,seen_test,char_tfidf_nozip,M025,1,0.76156,0.666
+TST* WILLOW PHARMACY 7C7BO,M026,Willow Pharmacy,70007,seen_test,rule,M026,1,1.0,0.0121
+TST* WILLOW PHARMACY 7C7BO,M026,Willow Pharmacy,70007,seen_test,char_tfidf,M026,1,0.97693,0.546
+TST* WILLOW PHARMACY 7C7BO,M026,Willow Pharmacy,70007,seen_test,char_tfidf_nozip,M026,1,0.97693,0.6984
+CARD WIL PHAR 19XP9,M026,Willow Pharmacy,70007,seen_test,rule,,0,0.0,0.0162
+CARD WIL PHAR 19XP9,M026,Willow Pharmacy,70007,seen_test,char_tfidf,M026,1,0.3976,0.6248
+CARD WIL PHAR 19XP9,M026,Willow Pharmacy,70007,seen_test,char_tfidf_nozip,M026,1,0.3976,0.7795
+WLLW PHRMCY Q7NC8,M026,Willow Pharmacy,70007,seen_test,rule,,0,0.0,0.0573
+WLLW PHRMCY Q7NC8,M026,Willow Pharmacy,70007,seen_test,char_tfidf,M026,1,0.51841,0.7411
+WLLW PHRMCY Q7NC8,M026,Willow Pharmacy,70007,seen_test,char_tfidf_nozip,M026,1,0.51841,0.6247
+TST* WILLOWPHARMACY E4E9O,M026,Willow Pharmacy,70007,seen_test,rule,,0,0.0,0.0162
+TST* WILLOWPHARMACY E4E9O,M026,Willow Pharmacy,70007,seen_test,char_tfidf,M026,1,0.79159,0.5703
+TST* WILLOWPHARMACY E4E9O,M026,Willow Pharmacy,70007,seen_test,char_tfidf_nozip,M026,1,0.79159,0.8193
+WILLOW EXPRESS 0IAAK,M027,Willow Express,80008,unseen_test,rule,M027,1,1.0,0.0118
+WILLOW EXPRESS 0IAAK,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.98324,0.9257
+WILLOW EXPRESS 0IAAK,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.98324,1.2698
+TST* WIL EXP PNIQF,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0163
+TST* WIL EXP PNIQF,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.39641,0.6266
+TST* WIL EXP PNIQF,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.39641,0.8619
+SQ * WLLW XPRSS 70E3P,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0184
+SQ * WLLW XPRSS 70E3P,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.37279,0.5745
+SQ * WLLW XPRSS 70E3P,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.37279,0.7779
+SQ * WILLOWEXPRESS ICVQY,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0164
+SQ * WILLOWEXPRESS ICVQY,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.81428,0.6823
+SQ * WILLOWEXPRESS ICVQY,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.81428,1.1372
+SQ * WILLOW EXPRESS IBPT1,M027,Willow Express,80008,unseen_test,rule,M027,1,1.0,0.0133
+SQ * WILLOW EXPRESS IBPT1,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,1.0,1.4584
+SQ * WILLOW EXPRESS IBPT1,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,1.0,0.7595
+WIL EXP F9I6U,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0161
+WIL EXP F9I6U,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.4453,0.5448
+WIL EXP F9I6U,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.4453,0.8285
+WLLW XPRSS VYLKF,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0138
+WLLW XPRSS VYLKF,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.37279,0.6817
+WLLW XPRSS VYLKF,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.37279,0.5657
+TST* WILLOWEXPRESS HKC85,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.1193
+TST* WILLOWEXPRESS HKC85,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.79396,0.557
+TST* WILLOWEXPRESS HKC85,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.79396,0.5946
+CARD WILLOW EXPRESS WPR97,M027,Willow Express,80008,unseen_test,rule,M027,1,1.0,0.0105
+CARD WILLOW EXPRESS WPR97,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.96481,0.5848
+CARD WILLOW EXPRESS WPR97,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.96481,0.5426
+WIL EXP 2LOFN,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0124
+WIL EXP 2LOFN,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.48236,0.4939
+WIL EXP 2LOFN,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.48236,0.5769
+SQ * WLLW XPRSS R4KZ3,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0134
+SQ * WLLW XPRSS R4KZ3,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.37279,0.6423
+SQ * WLLW XPRSS R4KZ3,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.37279,0.6593
+TST* WILLOWEXPRESS U8UEI,M027,Willow Express,80008,unseen_test,rule,,0,0.0,0.0154
+TST* WILLOWEXPRESS U8UEI,M027,Willow Express,80008,unseen_test,char_tfidf,M027,1,0.77509,0.6132
+TST* WILLOWEXPRESS U8UEI,M027,Willow Express,80008,unseen_test,char_tfidf_nozip,M027,1,0.77509,0.7405
+TST* WILLOW BOOKS LCQNT,M028,Willow Books,10001,unseen_test,rule,M028,1,1.0,0.0123
+TST* WILLOW BOOKS LCQNT,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.98133,1.0223
+TST* WILLOW BOOKS LCQNT,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.98133,0.7587
+WIL BO BNVBC,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0141
+WIL BO BNVBC,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.31498,0.5642
+WIL BO BNVBC,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M070,0,0.34495,0.7014
+SQ * WLLW BKS 0UR5L,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0159
+SQ * WLLW BKS 0UR5L,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.38963,0.6749
+SQ * WLLW BKS 0UR5L,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.38963,0.7121
+TST* WILLOWBOOKS HG001,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0165
+TST* WILLOWBOOKS HG001,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.76628,0.7504
+TST* WILLOWBOOKS HG001,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.76628,0.7518
+POS WILLOW BOOKS ZZOIL,M028,Willow Books,10001,unseen_test,rule,M028,1,1.0,0.0099
+POS WILLOW BOOKS ZZOIL,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.98775,0.5211
+POS WILLOW BOOKS ZZOIL,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.98775,0.7269
+CARD WIL BO NTMJS,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0131
+CARD WIL BO NTMJS,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.31054,0.725
+CARD WIL BO NTMJS,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.31054,1.5707
+TST* WLLW BKS Q201L,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0177
+TST* WLLW BKS Q201L,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.38963,0.8684
+TST* WLLW BKS Q201L,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.38963,0.7887
+POS WILLOWBOOKS NOUHF,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0143
+POS WILLOWBOOKS NOUHF,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.76628,0.582
+POS WILLOWBOOKS NOUHF,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.76628,0.5416
+TST* WILLOW BOOKS TVZKH,M028,Willow Books,10001,unseen_test,rule,M028,1,1.0,0.0099
+TST* WILLOW BOOKS TVZKH,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.97218,0.665
+TST* WILLOW BOOKS TVZKH,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.97218,0.6645
+POS WIL BO N4RXY,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0162
+POS WIL BO N4RXY,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.35898,0.5208
+POS WIL BO N4RXY,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.35898,0.5779
+POS WLLW BKS 1R00Q,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0151
+POS WLLW BKS 1R00Q,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.42847,0.6929
+POS WLLW BKS 1R00Q,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.42847,0.6184
+SQ * WILLOWBOOKS GZR7T,M028,Willow Books,10001,unseen_test,rule,,0,0.0,0.0155
+SQ * WILLOWBOOKS GZR7T,M028,Willow Books,10001,unseen_test,char_tfidf,M028,1,0.78954,0.5216
+SQ * WILLOWBOOKS GZR7T,M028,Willow Books,10001,unseen_test,char_tfidf_nozip,M028,1,0.78954,0.5383
+SQ * WILLOW TRAVEL S4C3B,M029,Willow Travel,20002,unseen_test,rule,M029,1,1.0,0.0104
+SQ * WILLOW TRAVEL S4C3B,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,1.0,0.5296
+SQ * WILLOW TRAVEL S4C3B,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,1.0,0.4928
+WIL TRA O4IZA,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0123
+WIL TRA O4IZA,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.45559,0.6768
+WIL TRA O4IZA,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.45559,0.5306
+CARD WLLW TRVL QCW76,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0152
+CARD WLLW TRVL QCW76,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.45107,0.5626
+CARD WLLW TRVL QCW76,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.45107,0.8274
+WILLOWTRAVEL ATOAZ,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0144
+WILLOWTRAVEL ATOAZ,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.75966,0.7784
+WILLOWTRAVEL ATOAZ,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.75966,0.897
+TST* WILLOW TRAVEL 9A3Y3,M029,Willow Travel,20002,unseen_test,rule,M029,1,1.0,0.0136
+TST* WILLOW TRAVEL 9A3Y3,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.98225,0.804
+TST* WILLOW TRAVEL 9A3Y3,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.98225,0.7563
+POS WIL TRA DDFGS,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0149
+POS WIL TRA DDFGS,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.45559,1.9054
+POS WIL TRA DDFGS,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.45559,0.7925
+TST* WLLW TRVL JONOU,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0197
+TST* WLLW TRVL JONOU,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.42149,0.5476
+TST* WLLW TRVL JONOU,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.42149,2.116
+SQ * WILLOWTRAVEL K3C9X,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0185
+SQ * WILLOWTRAVEL K3C9X,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.80161,0.6149
+SQ * WILLOWTRAVEL K3C9X,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.80161,1.0444
+TST* WILLOW TRAVEL DNTCA,M029,Willow Travel,20002,unseen_test,rule,M029,1,1.0,0.0123
+TST* WILLOW TRAVEL DNTCA,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.97354,1.5058
+TST* WILLOW TRAVEL DNTCA,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.97354,0.65
+SQ * WIL TRA C4XL9,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0184
+SQ * WIL TRA C4XL9,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.43643,0.7703
+SQ * WIL TRA C4XL9,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.43643,1.2591
+WLLW TRVL 67I6Y,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.9767
+WLLW TRVL 67I6Y,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.50411,1.7465
+WLLW TRVL 67I6Y,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.50411,1.1143
+WILLOWTRAVEL RBC76,M029,Willow Travel,20002,unseen_test,rule,,0,0.0,0.0457
+WILLOWTRAVEL RBC76,M029,Willow Travel,20002,unseen_test,char_tfidf,M029,1,0.78605,0.6161
+WILLOWTRAVEL RBC76,M029,Willow Travel,20002,unseen_test,char_tfidf_nozip,M029,1,0.78605,0.635
+SQ * RIVER CAFE ZW0LD,M030,River Cafe,60006,seen_test,rule,M030,1,1.0,0.0149
+SQ * RIVER CAFE ZW0LD,M030,River Cafe,60006,seen_test,char_tfidf,M030,1,0.95954,0.5565
+SQ * RIVER CAFE ZW0LD,M030,River Cafe,60006,seen_test,char_tfidf_nozip,M030,1,0.95954,0.5863
+CARD RI CA 7Q1DD,M030,River Cafe,60006,seen_test,rule,,0,0.0,0.0142
+CARD RI CA 7Q1DD,M030,River Cafe,60006,seen_test,char_tfidf,M030,1,0.29978,0.4816
+CARD RI CA 7Q1DD,M030,River Cafe,60006,seen_test,char_tfidf_nozip,M030,1,0.29978,0.8358
+SQ * RVR CF QTOAM,M030,River Cafe,60006,seen_test,rule,,0,0.0,0.0166
+SQ * RVR CF QTOAM,M030,River Cafe,60006,seen_test,char_tfidf,M030,1,0.2033,0.5826
+SQ * RVR CF QTOAM,M030,River Cafe,60006,seen_test,char_tfidf_nozip,M072,0,0.301,0.6167
+SQ * RIVERCAFE V25AO,M030,River Cafe,60006,seen_test,rule,,0,0.0,0.0209
+SQ * RIVERCAFE V25AO,M030,River Cafe,60006,seen_test,char_tfidf,M030,1,0.73669,0.6174
+SQ * RIVERCAFE V25AO,M030,River Cafe,60006,seen_test,char_tfidf_nozip,M030,1,0.73669,0.6215
+CARD RIVER MARKET 0U9IS,M031,River Market,70007,unseen_test,rule,M031,1,1.0,0.0124
+CARD RIVER MARKET 0U9IS,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.94342,0.5601
+CARD RIVER MARKET 0U9IS,M031,River Market,70007,unseen_test,char_tfidf_nozip,M031,1,0.94342,0.7399
+POS RI MAR GJJFG,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0148
+POS RI MAR GJJFG,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.39273,0.5928
+POS RI MAR GJJFG,M031,River Market,70007,unseen_test,char_tfidf_nozip,M115,0,0.40051,0.5341
+CARD RVR MRKT PRCJI,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0123
+CARD RVR MRKT PRCJI,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.20314,0.6562
+CARD RVR MRKT PRCJI,M031,River Market,70007,unseen_test,char_tfidf_nozip,M037,0,0.21745,0.5865
+POS RIVERMARKET VHDK8,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0153
+POS RIVERMARKET VHDK8,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.76684,0.5484
+POS RIVERMARKET VHDK8,M031,River Market,70007,unseen_test,char_tfidf_nozip,M031,1,0.76684,0.7639
+RIVER MARKET 4N5PP,M031,River Market,70007,unseen_test,rule,M031,1,1.0,0.0128
+RIVER MARKET 4N5PP,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.98222,0.7772
+RIVER MARKET 4N5PP,M031,River Market,70007,unseen_test,char_tfidf_nozip,M031,1,0.98222,0.6323
+CARD RI MAR EL8HL,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0153
+CARD RI MAR EL8HL,M031,River Market,70007,unseen_test,char_tfidf,M117,0,0.29855,0.6609
+CARD RI MAR EL8HL,M031,River Market,70007,unseen_test,char_tfidf_nozip,M117,0,0.29855,0.6775
+TST* RVR MRKT 8KZRU,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0203
+TST* RVR MRKT 8KZRU,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.26531,0.618
+TST* RVR MRKT 8KZRU,M031,River Market,70007,unseen_test,char_tfidf_nozip,M031,1,0.26531,0.855
+TST* RIVERMARKET LK2N7,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0168
+TST* RIVERMARKET LK2N7,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.74183,0.6003
+TST* RIVERMARKET LK2N7,M031,River Market,70007,unseen_test,char_tfidf_nozip,M031,1,0.74183,0.5153
+CARD RIVER MARKET VTYT8,M031,River Market,70007,unseen_test,rule,M031,1,1.0,0.0096
+CARD RIVER MARKET VTYT8,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.94342,1.9988
+CARD RIVER MARKET VTYT8,M031,River Market,70007,unseen_test,char_tfidf_nozip,M031,1,0.94342,4.3235
+CARD RI MAR 7H23C,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0177
+CARD RI MAR 7H23C,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.33952,1.2084
+CARD RI MAR 7H23C,M031,River Market,70007,unseen_test,char_tfidf_nozip,M115,0,0.36436,0.6436
+CARD RVR MRKT YFKJF,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0141
+CARD RVR MRKT YFKJF,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.26748,2.1619
+CARD RVR MRKT YFKJF,M031,River Market,70007,unseen_test,char_tfidf_nozip,M115,0,0.27903,0.7515
+RIVERMARKET 2C9RO,M031,River Market,70007,unseen_test,rule,,0,0.0,0.0172
+RIVERMARKET 2C9RO,M031,River Market,70007,unseen_test,char_tfidf,M031,1,0.74183,0.5977
+RIVERMARKET 2C9RO,M031,River Market,70007,unseen_test,char_tfidf_nozip,M031,1,0.74183,0.6605
+TST* RIVER PHARMACY K3E4X,M032,River Pharmacy,80008,seen_test,rule,M032,1,1.0,0.0119
+TST* RIVER PHARMACY K3E4X,M032,River Pharmacy,80008,seen_test,char_tfidf,M032,1,0.97827,0.5198
+TST* RIVER PHARMACY K3E4X,M032,River Pharmacy,80008,seen_test,char_tfidf_nozip,M032,1,0.97827,0.5643
+CARD RI PHAR 70STL,M032,River Pharmacy,80008,seen_test,rule,,0,0.0,0.0136
+CARD RI PHAR 70STL,M032,River Pharmacy,80008,seen_test,char_tfidf,M032,1,0.38058,0.5703
+CARD RI PHAR 70STL,M032,River Pharmacy,80008,seen_test,char_tfidf_nozip,M116,0,0.39755,0.7161
+CARD RVR PHRMCY 8IOGX,M032,River Pharmacy,80008,seen_test,rule,,0,0.0,0.0165
+CARD RVR PHRMCY 8IOGX,M032,River Pharmacy,80008,seen_test,char_tfidf,M032,1,0.42042,0.6224
+CARD RVR PHRMCY 8IOGX,M032,River Pharmacy,80008,seen_test,char_tfidf_nozip,M116,0,0.42332,0.512
+SQ * RIVERPHARMACY O05QP,M032,River Pharmacy,80008,seen_test,rule,,0,0.0,0.0134
+SQ * RIVERPHARMACY O05QP,M032,River Pharmacy,80008,seen_test,char_tfidf,M032,1,0.84361,0.5417
+SQ * RIVERPHARMACY O05QP,M032,River Pharmacy,80008,seen_test,char_tfidf_nozip,M032,1,0.84361,0.6173
+CARD RIVER EXPRESS 8RHNU,M033,River Express,10001,seen_test,rule,M033,1,1.0,0.0114
+CARD RIVER EXPRESS 8RHNU,M033,River Express,10001,seen_test,char_tfidf,M033,1,0.96165,0.5533
+CARD RIVER EXPRESS 8RHNU,M033,River Express,10001,seen_test,char_tfidf_nozip,M033,1,0.96165,0.5934
+RI EXP ORZPG,M033,River Express,10001,seen_test,rule,,0,0.0,0.0122
+RI EXP ORZPG,M033,River Express,10001,seen_test,char_tfidf,M033,1,0.39266,0.7362
+RI EXP ORZPG,M033,River Express,10001,seen_test,char_tfidf_nozip,M033,1,0.39266,0.5307
+TST* RVR XPRSS B1KJT,M033,River Express,10001,seen_test,rule,,0,0.0,0.0141
+TST* RVR XPRSS B1KJT,M033,River Express,10001,seen_test,char_tfidf,M033,1,0.26006,1.3486
+TST* RVR XPRSS B1KJT,M033,River Express,10001,seen_test,char_tfidf_nozip,M111,0,0.31665,0.7104
+RIVEREXPRESS 2U1RS,M033,River Express,10001,seen_test,rule,,0,0.0,0.017
+RIVEREXPRESS 2U1RS,M033,River Express,10001,seen_test,char_tfidf,M033,1,0.82522,0.5952
+RIVEREXPRESS 2U1RS,M033,River Express,10001,seen_test,char_tfidf_nozip,M033,1,0.82522,0.7656
+CARD RIVER BOOKS ZEFLI,M034,River Books,20002,seen_test,rule,M034,1,1.0,0.0106
+CARD RIVER BOOKS ZEFLI,M034,River Books,20002,seen_test,char_tfidf,M034,1,0.95564,0.6045
+CARD RIVER BOOKS ZEFLI,M034,River Books,20002,seen_test,char_tfidf_nozip,M034,1,0.95564,1.7196
+SQ * RI BO RUJOQ,M034,River Books,20002,seen_test,rule,,0,0.0,0.0165
+SQ * RI BO RUJOQ,M034,River Books,20002,seen_test,char_tfidf,M034,1,0.28427,2.0876
+SQ * RI BO RUJOQ,M034,River Books,20002,seen_test,char_tfidf_nozip,M070,0,0.29327,0.9398
+CARD RVR BKS O0Z5Q,M034,River Books,20002,seen_test,rule,,0,0.0,0.0178
+CARD RVR BKS O0Z5Q,M034,River Books,20002,seen_test,char_tfidf,M034,1,0.27145,0.744
+CARD RVR BKS O0Z5Q,M034,River Books,20002,seen_test,char_tfidf_nozip,M118,0,0.288,0.6568
+CARD RIVERBOOKS LA100,M034,River Books,20002,seen_test,rule,,0,0.0,0.0155
+CARD RIVERBOOKS LA100,M034,River Books,20002,seen_test,char_tfidf,M034,1,0.70909,1.6184
+CARD RIVERBOOKS LA100,M034,River Books,20002,seen_test,char_tfidf_nozip,M034,1,0.70909,1.676
+CARD RIVER TRAVEL WZ42O,M035,River Travel,30003,unseen_test,rule,M035,1,1.0,0.0146
+CARD RIVER TRAVEL WZ42O,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.96004,1.1209
+CARD RIVER TRAVEL WZ42O,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.96004,1.5941
+TST* RI TRA 3RLKT,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.1337
+TST* RI TRA 3RLKT,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.37718,0.6909
+TST* RI TRA 3RLKT,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M113,0,0.39109,0.8854
+SQ * RVR TRVL URMYB,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.3612
+SQ * RVR TRVL URMYB,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.36352,0.734
+SQ * RVR TRVL URMYB,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.36352,0.7059
+CARD RIVERTRAVEL W4A7F,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.017
+CARD RIVERTRAVEL W4A7F,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.75739,0.7174
+CARD RIVERTRAVEL W4A7F,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.75739,1.5538
+POS RIVER TRAVEL A8HYE,M035,River Travel,30003,unseen_test,rule,M035,1,1.0,0.0135
+POS RIVER TRAVEL A8HYE,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,1.0,0.6797
+POS RIVER TRAVEL A8HYE,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,1.0,0.7746
+POS RI TRA F7JXJ,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.0156
+POS RI TRA F7JXJ,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.4252,0.7539
+POS RI TRA F7JXJ,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.4252,0.665
+TST* RVR TRVL XXBW0,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.0209
+TST* RVR TRVL XXBW0,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.38245,0.7623
+TST* RVR TRVL XXBW0,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.38245,0.602
+RIVERTRAVEL PDDHC,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.0136
+RIVERTRAVEL PDDHC,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.78672,0.5069
+RIVERTRAVEL PDDHC,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.78672,1.6355
+CARD RIVER TRAVEL IYAZ3,M035,River Travel,30003,unseen_test,rule,M035,1,1.0,0.0141
+CARD RIVER TRAVEL IYAZ3,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.96004,0.7895
+CARD RIVER TRAVEL IYAZ3,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.96004,0.7505
+SQ * RI TRA YRID3,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.0486
+SQ * RI TRA YRID3,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.37294,0.7005
+SQ * RI TRA YRID3,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.37294,0.6147
+TST* RVR TRVL L5E11,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.0158
+TST* RVR TRVL L5E11,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.38245,2.2041
+TST* RVR TRVL L5E11,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.38245,1.6571
+TST* RIVERTRAVEL XYCUV,M035,River Travel,30003,unseen_test,rule,,0,0.0,0.017
+TST* RIVERTRAVEL XYCUV,M035,River Travel,30003,unseen_test,char_tfidf,M035,1,0.7746,1.909
+TST* RIVERTRAVEL XYCUV,M035,River Travel,30003,unseen_test,char_tfidf_nozip,M035,1,0.7746,0.6194
+ORCHID CAFE CJBC2,M036,Orchid Cafe,70007,seen_test,rule,M036,1,1.0,0.0117
+ORCHID CAFE CJBC2,M036,Orchid Cafe,70007,seen_test,char_tfidf,M036,1,0.9606,0.6185
+ORCHID CAFE CJBC2,M036,Orchid Cafe,70007,seen_test,char_tfidf_nozip,M036,1,0.9606,1.4444
+ORC CA KZ1PO,M036,Orchid Cafe,70007,seen_test,rule,,0,0.0,0.0177
+ORC CA KZ1PO,M036,Orchid Cafe,70007,seen_test,char_tfidf,M036,1,0.40882,1.004
+ORC CA KZ1PO,M036,Orchid Cafe,70007,seen_test,char_tfidf_nozip,M036,1,0.40882,0.9984
+TST* RCHD CF TFDC7,M036,Orchid Cafe,70007,seen_test,rule,,0,0.0,0.0186
+TST* RCHD CF TFDC7,M036,Orchid Cafe,70007,seen_test,char_tfidf,M036,1,0.4548,1.1115
+TST* RCHD CF TFDC7,M036,Orchid Cafe,70007,seen_test,char_tfidf_nozip,M036,1,0.4548,1.0536
+SQ * ORCHIDCAFE TOW4Y,M036,Orchid Cafe,70007,seen_test,rule,,0,0.0,0.018
+SQ * ORCHIDCAFE TOW4Y,M036,Orchid Cafe,70007,seen_test,char_tfidf,M036,1,0.6829,0.6834
+SQ * ORCHIDCAFE TOW4Y,M036,Orchid Cafe,70007,seen_test,char_tfidf_nozip,M036,1,0.6829,1.2136
+SQ * ORCHID MARKET IQNF7,M037,Orchid Market,80008,seen_test,rule,M037,1,1.0,0.0139
+SQ * ORCHID MARKET IQNF7,M037,Orchid Market,80008,seen_test,char_tfidf,M037,1,0.98715,0.7863
+SQ * ORCHID MARKET IQNF7,M037,Orchid Market,80008,seen_test,char_tfidf_nozip,M037,1,0.98715,1.0687
+CARD ORC MAR T60PL,M037,Orchid Market,80008,seen_test,rule,,0,0.0,0.047
+CARD ORC MAR T60PL,M037,Orchid Market,80008,seen_test,char_tfidf,M037,1,0.34704,0.5752
+CARD ORC MAR T60PL,M037,Orchid Market,80008,seen_test,char_tfidf_nozip,M037,1,0.34704,0.5851
+SQ * RCHD MRKT 6L3UE,M037,Orchid Market,80008,seen_test,rule,,0,0.0,0.0153
+SQ * RCHD MRKT 6L3UE,M037,Orchid Market,80008,seen_test,char_tfidf,M037,1,0.44894,0.5405
+SQ * RCHD MRKT 6L3UE,M037,Orchid Market,80008,seen_test,char_tfidf_nozip,M037,1,0.44894,0.8113
+CARD ORCHIDMARKET G298C,M037,Orchid Market,80008,seen_test,rule,,0,0.0,0.0167
+CARD ORCHIDMARKET G298C,M037,Orchid Market,80008,seen_test,char_tfidf,M037,1,0.78997,0.9502
+CARD ORCHIDMARKET G298C,M037,Orchid Market,80008,seen_test,char_tfidf_nozip,M037,1,0.78997,0.9238
+POS ORCHID PHARMACY CUP8I,M038,Orchid Pharmacy,10001,seen_test,rule,M038,1,1.0,0.0133
+POS ORCHID PHARMACY CUP8I,M038,Orchid Pharmacy,10001,seen_test,char_tfidf,M038,1,0.99156,0.5839
+POS ORCHID PHARMACY CUP8I,M038,Orchid Pharmacy,10001,seen_test,char_tfidf_nozip,M038,1,0.99156,0.5239
+CARD ORC PHAR 47O3L,M038,Orchid Pharmacy,10001,seen_test,rule,,0,0.0,0.0138
+CARD ORC PHAR 47O3L,M038,Orchid Pharmacy,10001,seen_test,char_tfidf,M038,1,0.46087,0.6153
+CARD ORC PHAR 47O3L,M038,Orchid Pharmacy,10001,seen_test,char_tfidf_nozip,M038,1,0.46087,0.8379
+TST* RCHD PHRMCY JCH2V,M038,Orchid Pharmacy,10001,seen_test,rule,,0,0.0,0.016
+TST* RCHD PHRMCY JCH2V,M038,Orchid Pharmacy,10001,seen_test,char_tfidf,M038,1,0.53997,0.634
+TST* RCHD PHRMCY JCH2V,M038,Orchid Pharmacy,10001,seen_test,char_tfidf_nozip,M038,1,0.53997,0.6595
+TST* ORCHIDPHARMACY DQLEM,M038,Orchid Pharmacy,10001,seen_test,rule,,0,0.0,0.0149
+TST* ORCHIDPHARMACY DQLEM,M038,Orchid Pharmacy,10001,seen_test,char_tfidf,M038,1,0.78685,0.5136
+TST* ORCHIDPHARMACY DQLEM,M038,Orchid Pharmacy,10001,seen_test,char_tfidf_nozip,M038,1,0.78685,0.6486
+CARD ORCHID EXPRESS B7P0R,M039,Orchid Express,20002,seen_test,rule,M039,1,1.0,0.0123
+CARD ORCHID EXPRESS B7P0R,M039,Orchid Express,20002,seen_test,char_tfidf,M039,1,0.9661,1.0496
+CARD ORCHID EXPRESS B7P0R,M039,Orchid Express,20002,seen_test,char_tfidf_nozip,M039,1,0.9661,0.8633
+TST* ORC EXP YGHGK,M039,Orchid Express,20002,seen_test,rule,,0,0.0,0.0164
+TST* ORC EXP YGHGK,M039,Orchid Express,20002,seen_test,char_tfidf,M039,1,0.37818,0.7508
+TST* ORC EXP YGHGK,M039,Orchid Express,20002,seen_test,char_tfidf_nozip,M039,1,0.37818,0.9126
+RCHD XPRSS BWIKO,M039,Orchid Express,20002,seen_test,rule,,0,0.0,0.0175
+RCHD XPRSS BWIKO,M039,Orchid Express,20002,seen_test,char_tfidf,M039,1,0.40874,0.6202
+RCHD XPRSS BWIKO,M039,Orchid Express,20002,seen_test,char_tfidf_nozip,M039,1,0.40874,0.7916
+ORCHIDEXPRESS RDNPX,M039,Orchid Express,20002,seen_test,rule,,0,0.0,0.0143
+ORCHIDEXPRESS RDNPX,M039,Orchid Express,20002,seen_test,char_tfidf,M039,1,0.79271,0.6496
+ORCHIDEXPRESS RDNPX,M039,Orchid Express,20002,seen_test,char_tfidf_nozip,M039,1,0.79271,0.5498
+SQ * ORCHID BOOKS TGBCV,M040,Orchid Books,30003,seen_test,rule,M040,1,1.0,0.0118
+SQ * ORCHID BOOKS TGBCV,M040,Orchid Books,30003,seen_test,char_tfidf,M040,1,0.99027,0.816
+SQ * ORCHID BOOKS TGBCV,M040,Orchid Books,30003,seen_test,char_tfidf_nozip,M040,1,0.99027,0.614
+TST* ORC BO SA7HE,M040,Orchid Books,30003,seen_test,rule,,0,0.0,0.016
+TST* ORC BO SA7HE,M040,Orchid Books,30003,seen_test,char_tfidf,M040,1,0.32129,0.8083
+TST* ORC BO SA7HE,M040,Orchid Books,30003,seen_test,char_tfidf_nozip,M040,1,0.32129,0.7035
+TST* RCHD BKS 74LAV,M040,Orchid Books,30003,seen_test,rule,,0,0.0,0.0171
+TST* RCHD BKS 74LAV,M040,Orchid Books,30003,seen_test,char_tfidf,M040,1,0.46287,0.7412
+TST* RCHD BKS 74LAV,M040,Orchid Books,30003,seen_test,char_tfidf_nozip,M040,1,0.46287,0.8179
+CARD ORCHIDBOOKS 1448N,M040,Orchid Books,30003,seen_test,rule,,0,0.0,0.0176
+CARD ORCHIDBOOKS 1448N,M040,Orchid Books,30003,seen_test,char_tfidf,M040,1,0.7953,0.6442
+CARD ORCHIDBOOKS 1448N,M040,Orchid Books,30003,seen_test,char_tfidf_nozip,M040,1,0.7953,0.6662
+CARD ORCHID TRAVEL ZBPPF,M041,Orchid Travel,40004,seen_test,rule,M041,1,1.0,0.0116
+CARD ORCHID TRAVEL ZBPPF,M041,Orchid Travel,40004,seen_test,char_tfidf,M041,1,0.97222,0.8245
+CARD ORCHID TRAVEL ZBPPF,M041,Orchid Travel,40004,seen_test,char_tfidf_nozip,M041,1,0.97222,1.1613
+ORC TRA RNTDR,M041,Orchid Travel,40004,seen_test,rule,,0,0.0,0.0149
+ORC TRA RNTDR,M041,Orchid Travel,40004,seen_test,char_tfidf,M041,1,0.4506,0.91
+ORC TRA RNTDR,M041,Orchid Travel,40004,seen_test,char_tfidf_nozip,M041,1,0.4506,0.6265
+POS RCHD TRVL XYFC4,M041,Orchid Travel,40004,seen_test,rule,,0,0.0,0.0164
+POS RCHD TRVL XYFC4,M041,Orchid Travel,40004,seen_test,char_tfidf,M041,1,0.57352,0.5477
+POS RCHD TRVL XYFC4,M041,Orchid Travel,40004,seen_test,char_tfidf_nozip,M041,1,0.57352,0.7409
+TST* ORCHIDTRAVEL AJDM5,M041,Orchid Travel,40004,seen_test,rule,,0,0.0,0.0162
+TST* ORCHIDTRAVEL AJDM5,M041,Orchid Travel,40004,seen_test,char_tfidf,M041,1,0.77836,0.6111
+TST* ORCHIDTRAVEL AJDM5,M041,Orchid Travel,40004,seen_test,char_tfidf_nozip,M041,1,0.77836,0.5137
+SQ * NORTH CAFE JQIJC,M042,North Cafe,80008,seen_test,rule,M042,1,1.0,0.0095
+SQ * NORTH CAFE JQIJC,M042,North Cafe,80008,seen_test,char_tfidf,M042,1,0.9897,0.6495
+SQ * NORTH CAFE JQIJC,M042,North Cafe,80008,seen_test,char_tfidf_nozip,M042,1,0.9897,0.7339
+NO CA DMT8V,M042,North Cafe,80008,seen_test,rule,,0,0.0,0.0162
+NO CA DMT8V,M042,North Cafe,80008,seen_test,char_tfidf,M042,1,0.20614,0.56
+NO CA DMT8V,M042,North Cafe,80008,seen_test,char_tfidf_nozip,M066,0,0.50017,1.2053
+CARD NRTH CF CNS8Y,M042,North Cafe,80008,seen_test,rule,,0,0.0,0.0164
+CARD NRTH CF CNS8Y,M042,North Cafe,80008,seen_test,char_tfidf,M042,1,0.65469,0.5433
+CARD NRTH CF CNS8Y,M042,North Cafe,80008,seen_test,char_tfidf_nozip,M042,1,0.65469,0.6865
+SQ * NORTHCAFE UIKO4,M042,North Cafe,80008,seen_test,rule,,0,0.0,0.0144
+SQ * NORTHCAFE UIKO4,M042,North Cafe,80008,seen_test,char_tfidf,M042,1,0.72259,0.5011
+SQ * NORTHCAFE UIKO4,M042,North Cafe,80008,seen_test,char_tfidf_nozip,M042,1,0.72259,0.5622
+CARD NORTH MARKET URGOW,M043,North Market,10001,seen_test,rule,M043,1,1.0,0.009
+CARD NORTH MARKET URGOW,M043,North Market,10001,seen_test,char_tfidf,M043,1,0.90405,0.5803
+CARD NORTH MARKET URGOW,M043,North Market,10001,seen_test,char_tfidf_nozip,M043,1,0.90405,0.8691
+POS NO MAR B6LI0,M043,North Market,10001,seen_test,rule,,0,0.0,0.0521
+POS NO MAR B6LI0,M043,North Market,10001,seen_test,char_tfidf,M043,1,0.20819,0.7275
+POS NO MAR B6LI0,M043,North Market,10001,seen_test,char_tfidf_nozip,M067,0,0.4135,0.967
+CARD NRTH MRKT 6A3KK,M043,North Market,10001,seen_test,rule,,0,0.0,0.0171
+CARD NRTH MRKT 6A3KK,M043,North Market,10001,seen_test,char_tfidf,M043,1,0.61136,0.784
+CARD NRTH MRKT 6A3KK,M043,North Market,10001,seen_test,char_tfidf_nozip,M043,1,0.61136,0.59
+CARD NORTHMARKET 4Y9IK,M043,North Market,10001,seen_test,rule,,0,0.0,0.0163
+CARD NORTHMARKET 4Y9IK,M043,North Market,10001,seen_test,char_tfidf,M043,1,0.71046,0.6978
+CARD NORTHMARKET 4Y9IK,M043,North Market,10001,seen_test,char_tfidf_nozip,M043,1,0.71046,0.6144
+CARD NORTH PHARMACY 2HHIH,M044,North Pharmacy,20002,seen_test,rule,M044,1,1.0,0.012
+CARD NORTH PHARMACY 2HHIH,M044,North Pharmacy,20002,seen_test,char_tfidf,M044,1,0.95343,0.5525
+CARD NORTH PHARMACY 2HHIH,M044,North Pharmacy,20002,seen_test,char_tfidf_nozip,M044,1,0.95343,0.6362
+TST* NO PHAR S58YR,M044,North Pharmacy,20002,seen_test,rule,,0,0.0,0.0159
+TST* NO PHAR S58YR,M044,North Pharmacy,20002,seen_test,char_tfidf,M044,1,0.29098,0.5617
+TST* NO PHAR S58YR,M044,North Pharmacy,20002,seen_test,char_tfidf_nozip,M068,0,0.4955,0.9491
+POS NRTH PHRMCY XVAJ2,M044,North Pharmacy,20002,seen_test,rule,,0,0.0,0.0202
+POS NRTH PHRMCY XVAJ2,M044,North Pharmacy,20002,seen_test,char_tfidf,M044,1,0.71738,0.8084
+POS NRTH PHRMCY XVAJ2,M044,North Pharmacy,20002,seen_test,char_tfidf_nozip,M044,1,0.71738,0.5715
+CARD NORTHPHARMACY ZZJ64,M044,North Pharmacy,20002,seen_test,rule,,0,0.0,0.0145
+CARD NORTHPHARMACY ZZJ64,M044,North Pharmacy,20002,seen_test,char_tfidf,M044,1,0.7602,0.681
+CARD NORTHPHARMACY ZZJ64,M044,North Pharmacy,20002,seen_test,char_tfidf_nozip,M044,1,0.7602,0.75
+SQ * NORTH EXPRESS S445G,M045,North Express,30003,seen_test,rule,M045,1,1.0,0.0171
+SQ * NORTH EXPRESS S445G,M045,North Express,30003,seen_test,char_tfidf,M045,1,1.0,0.6246
+SQ * NORTH EXPRESS S445G,M045,North Express,30003,seen_test,char_tfidf_nozip,M045,1,1.0,0.6366
+POS NO EXP Q00U6,M045,North Express,30003,seen_test,rule,,0,0.0,0.0149
+POS NO EXP Q00U6,M045,North Express,30003,seen_test,char_tfidf,M045,1,0.27249,0.5025
+POS NO EXP Q00U6,M045,North Express,30003,seen_test,char_tfidf_nozip,M069,0,0.51484,0.5405
+POS NRTH XPRSS XII5P,M045,North Express,30003,seen_test,rule,,0,0.0,0.0133
+POS NRTH XPRSS XII5P,M045,North Express,30003,seen_test,char_tfidf,M045,1,0.55688,0.5568
+POS NRTH XPRSS XII5P,M045,North Express,30003,seen_test,char_tfidf_nozip,M045,1,0.55688,0.5129
+NORTHEXPRESS NVQEB,M045,North Express,30003,seen_test,rule,,0,0.0,0.0112
+NORTHEXPRESS NVQEB,M045,North Express,30003,seen_test,char_tfidf,M045,1,0.7887,0.5125
+NORTHEXPRESS NVQEB,M045,North Express,30003,seen_test,char_tfidf_nozip,M045,1,0.7887,0.5111
+SQ * NORTH BOOKS LDSLC,M046,North Books,40004,seen_test,rule,M046,1,1.0,0.01
+SQ * NORTH BOOKS LDSLC,M046,North Books,40004,seen_test,char_tfidf,M046,1,0.97883,0.5197
+SQ * NORTH BOOKS LDSLC,M046,North Books,40004,seen_test,char_tfidf_nozip,M046,1,0.97883,0.542
+TST* NO BO KK0VM,M046,North Books,40004,seen_test,rule,,0,0.0,0.0135
+TST* NO BO KK0VM,M046,North Books,40004,seen_test,char_tfidf,M046,1,0.15505,0.5373
+TST* NO BO KK0VM,M046,North Books,40004,seen_test,char_tfidf_nozip,M070,0,0.44669,0.4925
+CARD NRTH BKS M6MG8,M046,North Books,40004,seen_test,rule,,0,0.0,0.0133
+CARD NRTH BKS M6MG8,M046,North Books,40004,seen_test,char_tfidf,M046,1,0.61617,0.5555
+CARD NRTH BKS M6MG8,M046,North Books,40004,seen_test,char_tfidf_nozip,M046,1,0.61617,0.5101
+NORTHBOOKS AI9HA,M046,North Books,40004,seen_test,rule,,0,0.0,0.0137
+NORTHBOOKS AI9HA,M046,North Books,40004,seen_test,char_tfidf,M046,1,0.74366,0.526
+NORTHBOOKS AI9HA,M046,North Books,40004,seen_test,char_tfidf_nozip,M046,1,0.74366,0.4797
+NORTH TRAVEL 64YFD,M047,North Travel,50005,seen_test,rule,M047,1,1.0,0.0102
+NORTH TRAVEL 64YFD,M047,North Travel,50005,seen_test,char_tfidf,M047,1,1.0,0.6154
+NORTH TRAVEL 64YFD,M047,North Travel,50005,seen_test,char_tfidf_nozip,M047,1,1.0,0.8049
+POS NO TRA C06XQ,M047,North Travel,50005,seen_test,rule,,0,0.0,0.016
+POS NO TRA C06XQ,M047,North Travel,50005,seen_test,char_tfidf,M047,1,0.26966,0.5447
+POS NO TRA C06XQ,M047,North Travel,50005,seen_test,char_tfidf_nozip,M071,0,0.53453,0.8159
+POS NRTH TRVL JB354,M047,North Travel,50005,seen_test,rule,,0,0.0,0.0161
+POS NRTH TRVL JB354,M047,North Travel,50005,seen_test,char_tfidf,M047,1,0.72414,0.5749
+POS NRTH TRVL JB354,M047,North Travel,50005,seen_test,char_tfidf_nozip,M047,1,0.72414,0.5491
+SQ * NORTHTRAVEL 2L0D1,M047,North Travel,50005,seen_test,rule,,0,0.0,0.0156
+SQ * NORTHTRAVEL 2L0D1,M047,North Travel,50005,seen_test,char_tfidf,M047,1,0.7467,0.9452
+SQ * NORTHTRAVEL 2L0D1,M047,North Travel,50005,seen_test,char_tfidf_nozip,M047,1,0.7467,0.6435
+SQ * BLUE CAFE 9YMSZ,M048,Blue Cafe,10001,seen_test,rule,M048,1,1.0,0.0132
+SQ * BLUE CAFE 9YMSZ,M048,Blue Cafe,10001,seen_test,char_tfidf,M048,1,0.97479,0.5726
+SQ * BLUE CAFE 9YMSZ,M048,Blue Cafe,10001,seen_test,char_tfidf_nozip,M048,1,0.97479,0.6841
+TST* BL CA P0RXX,M048,Blue Cafe,10001,seen_test,rule,,0,0.0,0.016
+TST* BL CA P0RXX,M048,Blue Cafe,10001,seen_test,char_tfidf,M048,1,0.2864,0.5395
+TST* BL CA P0RXX,M048,Blue Cafe,10001,seen_test,char_tfidf_nozip,M048,1,0.2864,0.5337
+TST* BL CF 4U9BX,M048,Blue Cafe,10001,seen_test,rule,,0,0.0,0.0135
+TST* BL CF 4U9BX,M048,Blue Cafe,10001,seen_test,char_tfidf,M048,1,0.20977,0.6019
+TST* BL CF 4U9BX,M048,Blue Cafe,10001,seen_test,char_tfidf_nozip,M048,1,0.20977,0.8116
+POS BLUECAFE SQRF1,M048,Blue Cafe,10001,seen_test,rule,,0,0.0,0.0158
+POS BLUECAFE SQRF1,M048,Blue Cafe,10001,seen_test,char_tfidf,M048,1,0.72519,0.7291
+POS BLUECAFE SQRF1,M048,Blue Cafe,10001,seen_test,char_tfidf_nozip,M048,1,0.72519,0.5846
+CARD BLUE MARKET DVG7O,M049,Blue Market,20002,seen_test,rule,M049,1,1.0,0.0124
+CARD BLUE MARKET DVG7O,M049,Blue Market,20002,seen_test,char_tfidf,M049,1,0.90009,1.1764
+CARD BLUE MARKET DVG7O,M049,Blue Market,20002,seen_test,char_tfidf_nozip,M049,1,0.90009,0.6287
+BL MAR 3GM1B,M049,Blue Market,20002,seen_test,rule,,0,0.0,0.0159
+BL MAR 3GM1B,M049,Blue Market,20002,seen_test,char_tfidf,M049,1,0.37361,0.5702
+BL MAR 3GM1B,M049,Blue Market,20002,seen_test,char_tfidf_nozip,M115,0,0.3873,0.8601
+CARD BL MRKT E6QVS,M049,Blue Market,20002,seen_test,rule,,0,0.0,0.0407
+CARD BL MRKT E6QVS,M049,Blue Market,20002,seen_test,char_tfidf,M087,0,0.17215,0.6336
+CARD BL MRKT E6QVS,M049,Blue Market,20002,seen_test,char_tfidf_nozip,M040,0,0.21744,0.7879
+BLUEMARKET A0TPV,M049,Blue Market,20002,seen_test,rule,,0,0.0,0.0167
+BLUEMARKET A0TPV,M049,Blue Market,20002,seen_test,char_tfidf,M049,1,0.74387,0.6767
+BLUEMARKET A0TPV,M049,Blue Market,20002,seen_test,char_tfidf_nozip,M049,1,0.74387,0.6183
+TST* BLUE PHARMACY K43SA,M050,Blue Pharmacy,30003,seen_test,rule,M050,1,1.0,0.0134
+TST* BLUE PHARMACY K43SA,M050,Blue Pharmacy,30003,seen_test,char_tfidf,M050,1,0.96818,0.548
+TST* BLUE PHARMACY K43SA,M050,Blue Pharmacy,30003,seen_test,char_tfidf_nozip,M050,1,0.96818,0.522
+POS BL PHAR BCJ29,M050,Blue Pharmacy,30003,seen_test,rule,,0,0.0,0.0134
+POS BL PHAR BCJ29,M050,Blue Pharmacy,30003,seen_test,char_tfidf,M050,1,0.33136,0.555
+POS BL PHAR BCJ29,M050,Blue Pharmacy,30003,seen_test,char_tfidf_nozip,M116,0,0.33775,0.4965
+POS BL PHRMCY FC2HT,M050,Blue Pharmacy,30003,seen_test,rule,,0,0.0,0.0119
+POS BL PHRMCY FC2HT,M050,Blue Pharmacy,30003,seen_test,char_tfidf,M050,1,0.33207,0.5474
+POS BL PHRMCY FC2HT,M050,Blue Pharmacy,30003,seen_test,char_tfidf_nozip,M050,1,0.33207,0.6091
+BLUEPHARMACY 3D505,M050,Blue Pharmacy,30003,seen_test,rule,,0,0.0,0.0152
+BLUEPHARMACY 3D505,M050,Blue Pharmacy,30003,seen_test,char_tfidf,M050,1,0.80107,1.0167
+BLUEPHARMACY 3D505,M050,Blue Pharmacy,30003,seen_test,char_tfidf_nozip,M050,1,0.80107,0.5522
+TST* BLUE EXPRESS RUM2L,M051,Blue Express,40004,seen_test,rule,M051,1,1.0,0.0129
+TST* BLUE EXPRESS RUM2L,M051,Blue Express,40004,seen_test,char_tfidf,M051,1,0.9467,0.5527
+TST* BLUE EXPRESS RUM2L,M051,Blue Express,40004,seen_test,char_tfidf_nozip,M051,1,0.9467,0.5152
+CARD BL EXP 8S2FT,M051,Blue Express,40004,seen_test,rule,,0,0.0,0.013
+CARD BL EXP 8S2FT,M051,Blue Express,40004,seen_test,char_tfidf,M051,1,0.30728,0.5638
+CARD BL EXP 8S2FT,M051,Blue Express,40004,seen_test,char_tfidf_nozip,M051,1,0.30728,0.4867
+TST* BL XPRSS DHHLM,M051,Blue Express,40004,seen_test,rule,,0,0.0,0.0183
+TST* BL XPRSS DHHLM,M051,Blue Express,40004,seen_test,char_tfidf,M051,1,0.3062,1.3307
+TST* BL XPRSS DHHLM,M051,Blue Express,40004,seen_test,char_tfidf_nozip,M051,1,0.3062,0.5838
+SQ * BLUEEXPRESS 8WRU1,M051,Blue Express,40004,seen_test,rule,,0,0.0,0.0169
+SQ * BLUEEXPRESS 8WRU1,M051,Blue Express,40004,seen_test,char_tfidf,M051,1,0.75081,0.5794
+SQ * BLUEEXPRESS 8WRU1,M051,Blue Express,40004,seen_test,char_tfidf_nozip,M051,1,0.75081,0.5035
+CARD BLUE BOOKS GJC36,M052,Blue Books,50005,seen_test,rule,M052,1,1.0,0.0107
+CARD BLUE BOOKS GJC36,M052,Blue Books,50005,seen_test,char_tfidf,M052,1,0.91176,1.2069
+CARD BLUE BOOKS GJC36,M052,Blue Books,50005,seen_test,char_tfidf_nozip,M052,1,0.91176,0.9522
+BL BO NWPAY,M052,Blue Books,50005,seen_test,rule,,0,0.0,0.0146
+BL BO NWPAY,M052,Blue Books,50005,seen_test,char_tfidf,M052,1,0.30614,0.6168
+BL BO NWPAY,M052,Blue Books,50005,seen_test,char_tfidf_nozip,M052,1,0.30614,0.5487
+SQ * BL BKS AZC0B,M052,Blue Books,50005,seen_test,rule,,0,0.0,0.0143
+SQ * BL BKS AZC0B,M052,Blue Books,50005,seen_test,char_tfidf,M052,1,0.31127,1.1146
+SQ * BL BKS AZC0B,M052,Blue Books,50005,seen_test,char_tfidf_nozip,M052,1,0.31127,0.6084
+POS BLUEBOOKS MSKYV,M052,Blue Books,50005,seen_test,rule,,0,0.0,0.0142
+POS BLUEBOOKS MSKYV,M052,Blue Books,50005,seen_test,char_tfidf,M052,1,0.75243,0.7704
+POS BLUEBOOKS MSKYV,M052,Blue Books,50005,seen_test,char_tfidf_nozip,M052,1,0.75243,0.6536
+BLUE TRAVEL RLEXD,M053,Blue Travel,60006,seen_test,rule,M053,1,1.0,0.0108
+BLUE TRAVEL RLEXD,M053,Blue Travel,60006,seen_test,char_tfidf,M053,1,0.97097,0.707
+BLUE TRAVEL RLEXD,M053,Blue Travel,60006,seen_test,char_tfidf_nozip,M053,1,0.97097,0.9059
+BL TRA CGRLX,M053,Blue Travel,60006,seen_test,rule,,0,0.0,0.014
+BL TRA CGRLX,M053,Blue Travel,60006,seen_test,char_tfidf,M053,1,0.3801,0.5384
+BL TRA CGRLX,M053,Blue Travel,60006,seen_test,char_tfidf_nozip,M053,1,0.3801,0.7013
+POS BL TRVL FU38G,M053,Blue Travel,60006,seen_test,rule,,0,0.0,0.0155
+POS BL TRVL FU38G,M053,Blue Travel,60006,seen_test,char_tfidf,M053,1,0.31868,0.8058
+POS BL TRVL FU38G,M053,Blue Travel,60006,seen_test,char_tfidf_nozip,M053,1,0.31868,0.5446
+TST* BLUETRAVEL IH0P4,M053,Blue Travel,60006,seen_test,rule,,0,0.0,0.015
+TST* BLUETRAVEL IH0P4,M053,Blue Travel,60006,seen_test,char_tfidf,M053,1,0.6909,0.8292
+TST* BLUETRAVEL IH0P4,M053,Blue Travel,60006,seen_test,char_tfidf_nozip,M053,1,0.6909,0.6212
+CARD SILVER CAFE YLRQ1,M054,Silver Cafe,20002,unseen_test,rule,M054,1,1.0,0.013
+CARD SILVER CAFE YLRQ1,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.95169,0.5193
+CARD SILVER CAFE YLRQ1,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.95169,0.6978
+TST* SIL CA TGV44,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0169
+TST* SIL CA TGV44,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.39697,0.6082
+TST* SIL CA TGV44,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.39697,0.7266
+SQ * SLVR CF 6H0W0,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0502
+SQ * SLVR CF 6H0W0,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.37809,0.6603
+SQ * SLVR CF 6H0W0,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.37809,0.7482
+TST* SILVERCAFE 4W3U1,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0167
+TST* SILVERCAFE 4W3U1,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.75607,0.6506
+TST* SILVERCAFE 4W3U1,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.75607,0.6878
+TST* SILVER CAFE 6TT9Q,M054,Silver Cafe,20002,unseen_test,rule,M054,1,1.0,0.0134
+TST* SILVER CAFE 6TT9Q,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.96535,0.6038
+TST* SILVER CAFE 6TT9Q,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.96535,0.8461
+CARD SIL CA NI10K,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0175
+CARD SIL CA NI10K,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.40325,0.7086
+CARD SIL CA NI10K,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.40325,0.5444
+SLVR CF SDNAI,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0128
+SLVR CF SDNAI,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.37809,0.5192
+SLVR CF SDNAI,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.37809,0.5676
+SILVERCAFE Y1FFU,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0133
+SILVERCAFE Y1FFU,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.78112,0.5179
+SILVERCAFE Y1FFU,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.78112,0.6596
+TST* SILVER CAFE X80RM,M054,Silver Cafe,20002,unseen_test,rule,M054,1,1.0,0.0131
+TST* SILVER CAFE X80RM,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.95396,0.8231
+TST* SILVER CAFE X80RM,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.95396,0.6952
+SIL CA 1IJIY,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0787
+SIL CA 1IJIY,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.46236,0.6955
+SIL CA 1IJIY,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.46236,0.6248
+POS SLVR CF 6NQQB,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0148
+POS SLVR CF 6NQQB,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.37809,0.584
+POS SLVR CF 6NQQB,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.37809,0.8945
+SILVERCAFE D8WJ0,M054,Silver Cafe,20002,unseen_test,rule,,0,0.0,0.0166
+SILVERCAFE D8WJ0,M054,Silver Cafe,20002,unseen_test,char_tfidf,M054,1,0.78112,0.709
+SILVERCAFE D8WJ0,M054,Silver Cafe,20002,unseen_test,char_tfidf_nozip,M054,1,0.78112,0.5327
+TST* SILVER MARKET W5038,M055,Silver Market,30003,seen_test,rule,M055,1,1.0,0.0123
+TST* SILVER MARKET W5038,M055,Silver Market,30003,seen_test,char_tfidf,M055,1,0.96381,0.5945
+TST* SILVER MARKET W5038,M055,Silver Market,30003,seen_test,char_tfidf_nozip,M055,1,0.96381,0.6191
+SIL MAR Q95G3,M055,Silver Market,30003,seen_test,rule,,0,0.0,0.0208
+SIL MAR Q95G3,M055,Silver Market,30003,seen_test,char_tfidf,M055,1,0.47073,0.6446
+SIL MAR Q95G3,M055,Silver Market,30003,seen_test,char_tfidf_nozip,M055,1,0.47073,0.8536
+TST* SLVR MRKT FU1WS,M055,Silver Market,30003,seen_test,rule,,0,0.0,0.0184
+TST* SLVR MRKT FU1WS,M055,Silver Market,30003,seen_test,char_tfidf,M055,1,0.31531,0.5824
+TST* SLVR MRKT FU1WS,M055,Silver Market,30003,seen_test,char_tfidf_nozip,M055,1,0.31531,0.5278
+CARD SILVERMARKET 0MQVI,M055,Silver Market,30003,seen_test,rule,,0,0.0,0.0179
+CARD SILVERMARKET 0MQVI,M055,Silver Market,30003,seen_test,char_tfidf,M055,1,0.76636,0.8319
+CARD SILVERMARKET 0MQVI,M055,Silver Market,30003,seen_test,char_tfidf_nozip,M055,1,0.76636,0.8837
+SQ * SILVER PHARMACY SNH2O,M056,Silver Pharmacy,40004,seen_test,rule,M056,1,1.0,0.0146
+SQ * SILVER PHARMACY SNH2O,M056,Silver Pharmacy,40004,seen_test,char_tfidf,M056,1,1.0,1.5475
+SQ * SILVER PHARMACY SNH2O,M056,Silver Pharmacy,40004,seen_test,char_tfidf_nozip,M056,1,1.0,0.8532
+POS SIL PHAR FXJ4P,M056,Silver Pharmacy,40004,seen_test,rule,,0,0.0,0.0168
+POS SIL PHAR FXJ4P,M056,Silver Pharmacy,40004,seen_test,char_tfidf,M056,1,0.50892,0.8318
+POS SIL PHAR FXJ4P,M056,Silver Pharmacy,40004,seen_test,char_tfidf_nozip,M056,1,0.50892,0.631
+SLVR PHRMCY W9OHT,M056,Silver Pharmacy,40004,seen_test,rule,,0,0.0,0.0159
+SLVR PHRMCY W9OHT,M056,Silver Pharmacy,40004,seen_test,char_tfidf,M056,1,0.44582,0.4846
+SLVR PHRMCY W9OHT,M056,Silver Pharmacy,40004,seen_test,char_tfidf_nozip,M056,1,0.44582,0.5774
+POS SILVERPHARMACY RNTJL,M056,Silver Pharmacy,40004,seen_test,rule,,0,0.0,0.0117
+POS SILVERPHARMACY RNTJL,M056,Silver Pharmacy,40004,seen_test,char_tfidf,M056,1,0.86367,0.6729
+POS SILVERPHARMACY RNTJL,M056,Silver Pharmacy,40004,seen_test,char_tfidf_nozip,M056,1,0.86367,0.5438
+CARD SILVER EXPRESS MX9DJ,M057,Silver Express,50005,seen_test,rule,M057,1,1.0,0.0123
+CARD SILVER EXPRESS MX9DJ,M057,Silver Express,50005,seen_test,char_tfidf,M057,1,0.95682,0.8898
+CARD SILVER EXPRESS MX9DJ,M057,Silver Express,50005,seen_test,char_tfidf_nozip,M057,1,0.95682,0.7453
+SQ * SIL EXP MOVS0,M057,Silver Express,50005,seen_test,rule,,0,0.0,0.0176
+SQ * SIL EXP MOVS0,M057,Silver Express,50005,seen_test,char_tfidf,M057,1,0.46664,0.4946
+SQ * SIL EXP MOVS0,M057,Silver Express,50005,seen_test,char_tfidf_nozip,M057,1,0.46664,0.7222
+POS SLVR XPRSS 7T0UU,M057,Silver Express,50005,seen_test,rule,,0,0.0,0.0186
+POS SLVR XPRSS 7T0UU,M057,Silver Express,50005,seen_test,char_tfidf,M057,1,0.37184,0.7505
+POS SLVR XPRSS 7T0UU,M057,Silver Express,50005,seen_test,char_tfidf_nozip,M057,1,0.37184,0.5657
+SILVEREXPRESS 8JVH7,M057,Silver Express,50005,seen_test,rule,,0,0.0,0.0151
+SILVEREXPRESS 8JVH7,M057,Silver Express,50005,seen_test,char_tfidf,M057,1,0.84853,1.0391
+SILVEREXPRESS 8JVH7,M057,Silver Express,50005,seen_test,char_tfidf_nozip,M057,1,0.84853,0.7407
+TST* SILVER BOOKS RH05H,M058,Silver Books,60006,seen_test,rule,M058,1,1.0,0.0148
+TST* SILVER BOOKS RH05H,M058,Silver Books,60006,seen_test,char_tfidf,M058,1,0.97729,0.654
+TST* SILVER BOOKS RH05H,M058,Silver Books,60006,seen_test,char_tfidf_nozip,M058,1,0.97729,0.5669
+SQ * SIL BO 44M2E,M058,Silver Books,60006,seen_test,rule,,0,0.0,0.0146
+SQ * SIL BO 44M2E,M058,Silver Books,60006,seen_test,char_tfidf,M058,1,0.39707,0.5464
+SQ * SIL BO 44M2E,M058,Silver Books,60006,seen_test,char_tfidf_nozip,M058,1,0.39707,0.4853
+SQ * SLVR BKS YXW1T,M058,Silver Books,60006,seen_test,rule,,0,0.0,0.0454
+SQ * SLVR BKS YXW1T,M058,Silver Books,60006,seen_test,char_tfidf,M058,1,0.39645,0.5472
+SQ * SLVR BKS YXW1T,M058,Silver Books,60006,seen_test,char_tfidf_nozip,M058,1,0.39645,0.538
+SILVERBOOKS 4NL65,M058,Silver Books,60006,seen_test,rule,,0,0.0,0.0137
+SILVERBOOKS 4NL65,M058,Silver Books,60006,seen_test,char_tfidf,M058,1,0.79144,0.5027
+SILVERBOOKS 4NL65,M058,Silver Books,60006,seen_test,char_tfidf_nozip,M058,1,0.79144,0.5326
+CARD SILVER TRAVEL F8F3G,M059,Silver Travel,70007,seen_test,rule,M059,1,1.0,0.0116
+CARD SILVER TRAVEL F8F3G,M059,Silver Travel,70007,seen_test,char_tfidf,M059,1,0.96489,0.4756
+CARD SILVER TRAVEL F8F3G,M059,Silver Travel,70007,seen_test,char_tfidf_nozip,M059,1,0.96489,0.6404
+CARD SIL TRA E6WTL,M059,Silver Travel,70007,seen_test,rule,,0,0.0,0.0153
+CARD SIL TRA E6WTL,M059,Silver Travel,70007,seen_test,char_tfidf,M059,1,0.41744,0.4959
+CARD SIL TRA E6WTL,M059,Silver Travel,70007,seen_test,char_tfidf_nozip,M059,1,0.41744,0.5776
+SQ * SLVR TRVL KUUOY,M059,Silver Travel,70007,seen_test,rule,,0,0.0,0.0133
+SQ * SLVR TRVL KUUOY,M059,Silver Travel,70007,seen_test,char_tfidf,M059,1,0.45165,0.5176
+SQ * SLVR TRVL KUUOY,M059,Silver Travel,70007,seen_test,char_tfidf_nozip,M059,1,0.45165,0.5405
+POS SILVERTRAVEL HJ4D0,M059,Silver Travel,70007,seen_test,rule,,0,0.0,0.0124
+POS SILVERTRAVEL HJ4D0,M059,Silver Travel,70007,seen_test,char_tfidf,M059,1,0.82803,0.5033
+POS SILVERTRAVEL HJ4D0,M059,Silver Travel,70007,seen_test,char_tfidf_nozip,M059,1,0.82803,0.9158
+SQ * PINE CAFE X7ZCG,M060,Pine Cafe,30003,seen_test,rule,M060,1,1.0,0.0156
+SQ * PINE CAFE X7ZCG,M060,Pine Cafe,30003,seen_test,char_tfidf,M060,1,0.9736,0.8484
+SQ * PINE CAFE X7ZCG,M060,Pine Cafe,30003,seen_test,char_tfidf_nozip,M060,1,0.9736,0.6508
+PI CA D7RB1,M060,Pine Cafe,30003,seen_test,rule,,0,0.0,0.1158
+PI CA D7RB1,M060,Pine Cafe,30003,seen_test,char_tfidf,M060,1,0.34856,0.5942
+PI CA D7RB1,M060,Pine Cafe,30003,seen_test,char_tfidf_nozip,M060,1,0.34856,0.5185
+CARD PN CF 1CJFX,M060,Pine Cafe,30003,seen_test,rule,,0,0.0,0.0139
+CARD PN CF 1CJFX,M060,Pine Cafe,30003,seen_test,char_tfidf,M060,1,0.10019,0.6368
+CARD PN CF 1CJFX,M060,Pine Cafe,30003,seen_test,char_tfidf_nozip,M102,0,0.26118,0.7281
+TST* PINECAFE LIKWE,M060,Pine Cafe,30003,seen_test,rule,,0,0.0,0.0166
+TST* PINECAFE LIKWE,M060,Pine Cafe,30003,seen_test,char_tfidf,M060,1,0.69686,1.2369
+TST* PINECAFE LIKWE,M060,Pine Cafe,30003,seen_test,char_tfidf_nozip,M060,1,0.69686,0.8286
+PINE MARKET 3HCWS,M061,Pine Market,40004,seen_test,rule,M061,1,1.0,0.0141
+PINE MARKET 3HCWS,M061,Pine Market,40004,seen_test,char_tfidf,M061,1,0.98175,0.9998
+PINE MARKET 3HCWS,M061,Pine Market,40004,seen_test,char_tfidf_nozip,M061,1,0.98175,1.0085
+CARD PI MAR 3YK03,M061,Pine Market,40004,seen_test,rule,,0,0.0,0.018
+CARD PI MAR 3YK03,M061,Pine Market,40004,seen_test,char_tfidf,M061,1,0.28907,0.5802
+CARD PI MAR 3YK03,M061,Pine Market,40004,seen_test,char_tfidf_nozip,M115,0,0.30823,0.6079
+CARD PN MRKT GCEDQ,M061,Pine Market,40004,seen_test,rule,,0,0.0,0.0126
+CARD PN MRKT GCEDQ,M061,Pine Market,40004,seen_test,char_tfidf,M018,0,0.26808,0.6571
+CARD PN MRKT GCEDQ,M061,Pine Market,40004,seen_test,char_tfidf_nozip,M019,0,0.2981,1.3791
+PINEMARKET JWGAB,M061,Pine Market,40004,seen_test,rule,,0,0.0,0.0152
+PINEMARKET JWGAB,M061,Pine Market,40004,seen_test,char_tfidf,M061,1,0.75032,0.6506
+PINEMARKET JWGAB,M061,Pine Market,40004,seen_test,char_tfidf_nozip,M061,1,0.75032,0.5264
+POS PINE PHARMACY 55HEW,M062,Pine Pharmacy,50005,seen_test,rule,M062,1,1.0,0.0121
+POS PINE PHARMACY 55HEW,M062,Pine Pharmacy,50005,seen_test,char_tfidf,M062,1,0.98923,2.4078
+POS PINE PHARMACY 55HEW,M062,Pine Pharmacy,50005,seen_test,char_tfidf_nozip,M062,1,0.98923,1.3971
+SQ * PI PHAR A2VOI,M062,Pine Pharmacy,50005,seen_test,rule,,0,0.0,0.0186
+SQ * PI PHAR A2VOI,M062,Pine Pharmacy,50005,seen_test,char_tfidf,M062,1,0.43754,1.564
+SQ * PI PHAR A2VOI,M062,Pine Pharmacy,50005,seen_test,char_tfidf_nozip,M062,1,0.43754,3.822
+TST* PN PHRMCY UYYF1,M062,Pine Pharmacy,50005,seen_test,rule,,0,0.0,0.0184
+TST* PN PHRMCY UYYF1,M062,Pine Pharmacy,50005,seen_test,char_tfidf,M110,0,0.28427,0.651
+TST* PN PHRMCY UYYF1,M062,Pine Pharmacy,50005,seen_test,char_tfidf_nozip,M104,0,0.43803,3.6534
+SQ * PINEPHARMACY FDW79,M062,Pine Pharmacy,50005,seen_test,rule,,0,0.0,0.0187
+SQ * PINEPHARMACY FDW79,M062,Pine Pharmacy,50005,seen_test,char_tfidf,M062,1,0.82277,1.124
+SQ * PINEPHARMACY FDW79,M062,Pine Pharmacy,50005,seen_test,char_tfidf_nozip,M062,1,0.82277,1.3975
+SQ * PINE EXPRESS 1FKOL,M063,Pine Express,60006,seen_test,rule,M063,1,1.0,0.0156
+SQ * PINE EXPRESS 1FKOL,M063,Pine Express,60006,seen_test,char_tfidf,M063,1,0.96559,0.8238
+SQ * PINE EXPRESS 1FKOL,M063,Pine Express,60006,seen_test,char_tfidf_nozip,M063,1,0.96559,0.9267
+TST* PI EXP SC4E5,M063,Pine Express,60006,seen_test,rule,,0,0.0,0.0182
+TST* PI EXP SC4E5,M063,Pine Express,60006,seen_test,char_tfidf,M063,1,0.37718,1.0254
+TST* PI EXP SC4E5,M063,Pine Express,60006,seen_test,char_tfidf_nozip,M063,1,0.37718,0.7747
+CARD PN XPRSS DGBXN,M063,Pine Express,60006,seen_test,rule,,0,0.0,0.015
+CARD PN XPRSS DGBXN,M063,Pine Express,60006,seen_test,char_tfidf,M063,1,0.17432,0.5902
+CARD PN XPRSS DGBXN,M063,Pine Express,60006,seen_test,char_tfidf_nozip,M038,0,0.24887,0.7209
+SQ * PINEEXPRESS SZJNV,M063,Pine Express,60006,seen_test,rule,,0,0.0,0.0159
+SQ * PINEEXPRESS SZJNV,M063,Pine Express,60006,seen_test,char_tfidf,M063,1,0.75692,0.6192
+SQ * PINEEXPRESS SZJNV,M063,Pine Express,60006,seen_test,char_tfidf_nozip,M063,1,0.75692,0.5565
+CARD PINE BOOKS A7X73,M064,Pine Books,70007,unseen_test,rule,M064,1,1.0,0.0125
+CARD PINE BOOKS A7X73,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.90337,0.9485
+CARD PINE BOOKS A7X73,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M064,1,0.90337,0.8308
+POS PI BO 2CU7O,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0179
+POS PI BO 2CU7O,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.29259,3.9009
+POS PI BO 2CU7O,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M064,1,0.29259,1.4809
+POS PN BKS 2CWT0,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0169
+POS PN BKS 2CWT0,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.13158,1.476
+POS PN BKS 2CWT0,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M106,0,0.34509,0.6706
+CARD PINEBOOKS CHSDI,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0143
+CARD PINEBOOKS CHSDI,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.61152,0.7618
+CARD PINEBOOKS CHSDI,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M064,1,0.61152,0.7961
+PINE BOOKS GSIWG,M064,Pine Books,70007,unseen_test,rule,M064,1,1.0,0.0121
+PINE BOOKS GSIWG,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.97299,0.5497
+PINE BOOKS GSIWG,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M064,1,0.97299,0.5575
+CARD PI BO ODWMQ,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0117
+CARD PI BO ODWMQ,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.21337,1.2111
+CARD PI BO ODWMQ,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M038,0,0.234,0.5732
+TST* PN BKS 5GGOM,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0155
+TST* PN BKS 5GGOM,M064,Pine Books,70007,unseen_test,char_tfidf,M112,0,0.19104,0.8409
+TST* PN BKS 5GGOM,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M100,0,0.34036,0.619
+POS PINEBOOKS TV76T,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0164
+POS PINEBOOKS TV76T,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.72342,0.651
+POS PINEBOOKS TV76T,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M064,1,0.72342,0.6406
+TST* PINE BOOKS 4OW3L,M064,Pine Books,70007,unseen_test,rule,M064,1,1.0,0.0135
+TST* PINE BOOKS 4OW3L,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.93603,0.5453
+TST* PINE BOOKS 4OW3L,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M064,1,0.93603,0.6843
+CARD PI BO UH17J,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0156
+CARD PI BO UH17J,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.21337,0.9357
+CARD PI BO UH17J,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M038,0,0.234,0.6867
+PN BKS QO09V,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0158
+PN BKS QO09V,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.14276,0.7312
+PN BKS QO09V,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M106,0,0.37442,0.6498
+POS PINEBOOKS E6A9H,M064,Pine Books,70007,unseen_test,rule,,0,0.0,0.0165
+POS PINEBOOKS E6A9H,M064,Pine Books,70007,unseen_test,char_tfidf,M064,1,0.72342,0.664
+POS PINEBOOKS E6A9H,M064,Pine Books,70007,unseen_test,char_tfidf_nozip,M064,1,0.72342,0.8242
+TST* PINE TRAVEL KBTFS,M065,Pine Travel,80008,seen_test,rule,M065,1,1.0,0.015
+TST* PINE TRAVEL KBTFS,M065,Pine Travel,80008,seen_test,char_tfidf,M065,1,0.96276,0.7517
+TST* PINE TRAVEL KBTFS,M065,Pine Travel,80008,seen_test,char_tfidf_nozip,M065,1,0.96276,0.711
+PI TRA FY981,M065,Pine Travel,80008,seen_test,rule,,0,0.0,0.0165
+PI TRA FY981,M065,Pine Travel,80008,seen_test,char_tfidf,M065,1,0.45623,0.6535
+PI TRA FY981,M065,Pine Travel,80008,seen_test,char_tfidf_nozip,M065,1,0.45623,0.5768
+SQ * PN TRVL SHKOE,M065,Pine Travel,80008,seen_test,rule,,0,0.0,0.0137
+SQ * PN TRVL SHKOE,M065,Pine Travel,80008,seen_test,char_tfidf,M065,1,0.14672,0.5584
+SQ * PN TRVL SHKOE,M065,Pine Travel,80008,seen_test,char_tfidf_nozip,M107,0,0.43573,0.6745
+CARD PINETRAVEL R0TJO,M065,Pine Travel,80008,seen_test,rule,,0,0.0,0.0157
+CARD PINETRAVEL R0TJO,M065,Pine Travel,80008,seen_test,char_tfidf,M065,1,0.64284,0.614
+CARD PINETRAVEL R0TJO,M065,Pine Travel,80008,seen_test,char_tfidf_nozip,M065,1,0.64284,0.5265
+TST* METRO CAFE HT1TW,M066,Metro Cafe,40004,seen_test,rule,M066,1,1.0,0.0124
+TST* METRO CAFE HT1TW,M066,Metro Cafe,40004,seen_test,char_tfidf,M066,1,0.93548,0.7496
+TST* METRO CAFE HT1TW,M066,Metro Cafe,40004,seen_test,char_tfidf_nozip,M066,1,0.93548,0.7402
+POS ME CA ZYN6S,M066,Metro Cafe,40004,seen_test,rule,,0,0.0,0.0167
+POS ME CA ZYN6S,M066,Metro Cafe,40004,seen_test,char_tfidf,M066,1,0.22979,0.4989
+POS ME CA ZYN6S,M066,Metro Cafe,40004,seen_test,char_tfidf_nozip,M060,0,0.44465,2.0606
+SQ * MTR CF GK2WB,M066,Metro Cafe,40004,seen_test,rule,,0,0.0,0.0183
+SQ * MTR CF GK2WB,M066,Metro Cafe,40004,seen_test,char_tfidf,M114,0,0.25889,1.07
+SQ * MTR CF GK2WB,M066,Metro Cafe,40004,seen_test,char_tfidf_nozip,M030,0,0.26815,2.3519
+SQ * METROCAFE CXX6M,M066,Metro Cafe,40004,seen_test,rule,,0,0.0,0.0172
+SQ * METROCAFE CXX6M,M066,Metro Cafe,40004,seen_test,char_tfidf,M066,1,0.68185,1.8182
+SQ * METROCAFE CXX6M,M066,Metro Cafe,40004,seen_test,char_tfidf_nozip,M066,1,0.68185,2.1134
+METRO MARKET 6LTHE,M067,Metro Market,50005,seen_test,rule,M067,1,1.0,0.0151
+METRO MARKET 6LTHE,M067,Metro Market,50005,seen_test,char_tfidf,M067,1,0.96636,1.2404
+METRO MARKET 6LTHE,M067,Metro Market,50005,seen_test,char_tfidf_nozip,M067,1,0.96636,1.1238
+TST* ME MAR YHEY6,M067,Metro Market,50005,seen_test,rule,,0,0.0,0.0172
+TST* ME MAR YHEY6,M067,Metro Market,50005,seen_test,char_tfidf,M115,0,0.29826,1.3951
+TST* ME MAR YHEY6,M067,Metro Market,50005,seen_test,char_tfidf_nozip,M109,0,0.46707,1.5482
+TST* MTR MRKT P61XU,M067,Metro Market,50005,seen_test,rule,,0,0.0,0.0177
+TST* MTR MRKT P61XU,M067,Metro Market,50005,seen_test,char_tfidf,M115,0,0.22029,1.2479
+TST* MTR MRKT P61XU,M067,Metro Market,50005,seen_test,char_tfidf_nozip,M031,0,0.22965,1.3655
+TST* METROMARKET LU8EL,M067,Metro Market,50005,seen_test,rule,,0,0.0,0.0214
+TST* METROMARKET LU8EL,M067,Metro Market,50005,seen_test,char_tfidf,M067,1,0.71003,1.5361
+TST* METROMARKET LU8EL,M067,Metro Market,50005,seen_test,char_tfidf_nozip,M067,1,0.71003,0.8421
+CARD METRO PHARMACY 55P1V,M068,Metro Pharmacy,60006,seen_test,rule,M068,1,1.0,0.0161
+CARD METRO PHARMACY 55P1V,M068,Metro Pharmacy,60006,seen_test,char_tfidf,M068,1,0.93241,0.8349
+CARD METRO PHARMACY 55P1V,M068,Metro Pharmacy,60006,seen_test,char_tfidf_nozip,M068,1,0.93241,1.7474
+SQ * ME PHAR ZO7UT,M068,Metro Pharmacy,60006,seen_test,rule,,0,0.0,0.0175
+SQ * ME PHAR ZO7UT,M068,Metro Pharmacy,60006,seen_test,char_tfidf,M116,0,0.35856,0.7518
+SQ * ME PHAR ZO7UT,M068,Metro Pharmacy,60006,seen_test,char_tfidf_nozip,M062,0,0.48472,0.5658
+MTR PHRMCY SQ3B9,M068,Metro Pharmacy,60006,seen_test,rule,,0,0.0,0.0145
+MTR PHRMCY SQ3B9,M068,Metro Pharmacy,60006,seen_test,char_tfidf,M116,0,0.43246,0.7851
+MTR PHRMCY SQ3B9,M068,Metro Pharmacy,60006,seen_test,char_tfidf_nozip,M032,0,0.44842,1.0385
+SQ * METROPHARMACY T9BN1,M068,Metro Pharmacy,60006,seen_test,rule,,0,0.0,0.0181
+SQ * METROPHARMACY T9BN1,M068,Metro Pharmacy,60006,seen_test,char_tfidf,M068,1,0.76739,0.6315
+SQ * METROPHARMACY T9BN1,M068,Metro Pharmacy,60006,seen_test,char_tfidf_nozip,M068,1,0.76739,0.5268
+TST* METRO EXPRESS GP51K,M069,Metro Express,70007,unseen_test,rule,M069,1,1.0,0.012
+TST* METRO EXPRESS GP51K,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.97137,0.5636
+TST* METRO EXPRESS GP51K,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M069,1,0.97137,1.018
+CARD ME EXP PWBSF,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0145
+CARD ME EXP PWBSF,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.23962,0.6536
+CARD ME EXP PWBSF,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M063,0,0.38158,0.5322
+MTR XPRSS DSGV6,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0128
+MTR XPRSS DSGV6,M069,Metro Express,70007,unseen_test,char_tfidf,M117,0,0.29758,0.787
+MTR XPRSS DSGV6,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M033,0,0.306,0.6393
+TST* METROEXPRESS EOQGV,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0149
+TST* METROEXPRESS EOQGV,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.75991,0.9162
+TST* METROEXPRESS EOQGV,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M069,1,0.75991,0.9335
+TST* METRO EXPRESS 5DLXZ,M069,Metro Express,70007,unseen_test,rule,M069,1,1.0,0.0152
+TST* METRO EXPRESS 5DLXZ,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.97137,1.6614
+TST* METRO EXPRESS 5DLXZ,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M069,1,0.97137,1.1813
+ME EXP ZEEQN,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0151
+ME EXP ZEEQN,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.28815,0.8357
+ME EXP ZEEQN,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M063,0,0.45885,1.0203
+MTR XPRSS Z09WF,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0181
+MTR XPRSS Z09WF,M069,Metro Express,70007,unseen_test,char_tfidf,M117,0,0.29758,0.6361
+MTR XPRSS Z09WF,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M033,0,0.306,0.5506
+TST* METROEXPRESS N16UX,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0146
+TST* METROEXPRESS N16UX,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.74659,0.5248
+TST* METROEXPRESS N16UX,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M069,1,0.74659,1.1055
+CARD METRO EXPRESS FF1BL,M069,Metro Express,70007,unseen_test,rule,M069,1,1.0,0.015
+CARD METRO EXPRESS FF1BL,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.9136,0.6531
+CARD METRO EXPRESS FF1BL,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M069,1,0.9136,0.8079
+POS ME EXP KG68A,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0168
+POS ME EXP KG68A,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.29754,0.519
+POS ME EXP KG68A,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M063,0,0.4738,0.5463
+CARD MTR XPRSS ARR3V,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0133
+CARD MTR XPRSS ARR3V,M069,Metro Express,70007,unseen_test,char_tfidf,M117,0,0.21671,0.8868
+CARD MTR XPRSS ARR3V,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M037,0,0.26223,1.1866
+METROEXPRESS IVROC,M069,Metro Express,70007,unseen_test,rule,,0,0.0,0.0146
+METROEXPRESS IVROC,M069,Metro Express,70007,unseen_test,char_tfidf,M069,1,0.7423,0.9295
+METROEXPRESS IVROC,M069,Metro Express,70007,unseen_test,char_tfidf_nozip,M069,1,0.7423,0.8112
+POS METRO BOOKS 9RY79,M070,Metro Books,80008,seen_test,rule,M070,1,1.0,0.0156
+POS METRO BOOKS 9RY79,M070,Metro Books,80008,seen_test,char_tfidf,M070,1,0.98869,0.8417
+POS METRO BOOKS 9RY79,M070,Metro Books,80008,seen_test,char_tfidf_nozip,M070,1,0.98869,0.7107
+TST* ME BO P4JUW,M070,Metro Books,80008,seen_test,rule,,0,0.0,0.0168
+TST* ME BO P4JUW,M070,Metro Books,80008,seen_test,char_tfidf,M070,1,0.23145,0.7721
+TST* ME BO P4JUW,M070,Metro Books,80008,seen_test,char_tfidf_nozip,M112,0,0.3648,0.5904
+MTR BKS WR0R3,M070,Metro Books,80008,seen_test,rule,,0,0.0,0.0162
+MTR BKS WR0R3,M070,Metro Books,80008,seen_test,char_tfidf,M118,0,0.31844,0.6145
+MTR BKS WR0R3,M070,Metro Books,80008,seen_test,char_tfidf_nozip,M034,0,0.32893,0.6175
+SQ * METROBOOKS IKGEQ,M070,Metro Books,80008,seen_test,rule,,0,0.0,0.0152
+SQ * METROBOOKS IKGEQ,M070,Metro Books,80008,seen_test,char_tfidf,M070,1,0.73225,0.5301
+SQ * METROBOOKS IKGEQ,M070,Metro Books,80008,seen_test,char_tfidf_nozip,M070,1,0.73225,0.6971
+METRO TRAVEL CF4MN,M071,Metro Travel,10001,seen_test,rule,M071,1,1.0,0.0144
+METRO TRAVEL CF4MN,M071,Metro Travel,10001,seen_test,char_tfidf,M071,1,0.98972,0.6136
+METRO TRAVEL CF4MN,M071,Metro Travel,10001,seen_test,char_tfidf_nozip,M071,1,0.98972,0.8328
+POS ME TRA 4UOV5,M071,Metro Travel,10001,seen_test,rule,,0,0.0,0.0165
+POS ME TRA 4UOV5,M071,Metro Travel,10001,seen_test,char_tfidf,M071,1,0.33071,0.6137
+POS ME TRA 4UOV5,M071,Metro Travel,10001,seen_test,char_tfidf_nozip,M065,0,0.49011,0.5648
+TST* MTR TRVL ZLBOR,M071,Metro Travel,10001,seen_test,rule,,0,0.0,0.0128
+TST* MTR TRVL ZLBOR,M071,Metro Travel,10001,seen_test,char_tfidf,M119,0,0.31471,0.5798
+TST* MTR TRVL ZLBOR,M071,Metro Travel,10001,seen_test,char_tfidf_nozip,M011,0,0.44793,1.1275
+POS METROTRAVEL N3KSG,M071,Metro Travel,10001,seen_test,rule,,0,0.0,0.0166
+POS METROTRAVEL N3KSG,M071,Metro Travel,10001,seen_test,char_tfidf,M071,1,0.74845,0.5704
+POS METROTRAVEL N3KSG,M071,Metro Travel,10001,seen_test,char_tfidf_nozip,M071,1,0.74845,0.5626
+POS AMBER CAFE HMLFZ,M072,Amber Cafe,50005,seen_test,rule,M072,1,1.0,0.0105
+POS AMBER CAFE HMLFZ,M072,Amber Cafe,50005,seen_test,char_tfidf,M072,1,0.988,0.5941
+POS AMBER CAFE HMLFZ,M072,Amber Cafe,50005,seen_test,char_tfidf_nozip,M072,1,0.988,0.5797
+SQ * AM CA UGL6T,M072,Amber Cafe,50005,seen_test,rule,,0,0.0,0.0153
+SQ * AM CA UGL6T,M072,Amber Cafe,50005,seen_test,char_tfidf,M072,1,0.3717,0.7984
+SQ * AM CA UGL6T,M072,Amber Cafe,50005,seen_test,char_tfidf_nozip,M072,1,0.3717,0.5602
+CARD MBR CF EQYDB,M072,Amber Cafe,50005,seen_test,rule,,0,0.0,0.0145
+CARD MBR CF EQYDB,M072,Amber Cafe,50005,seen_test,char_tfidf,M072,1,0.27033,0.5622
+CARD MBR CF EQYDB,M072,Amber Cafe,50005,seen_test,char_tfidf_nozip,M072,1,0.27033,0.7856
+CARD AMBERCAFE OZ6WY,M072,Amber Cafe,50005,seen_test,rule,,0,0.0,0.0179
+CARD AMBERCAFE OZ6WY,M072,Amber Cafe,50005,seen_test,char_tfidf,M072,1,0.71204,0.6448
+CARD AMBERCAFE OZ6WY,M072,Amber Cafe,50005,seen_test,char_tfidf_nozip,M072,1,0.71204,1.3674
+CARD AMBER MARKET NM3V2,M073,Amber Market,60006,seen_test,rule,M073,1,1.0,0.0162
+CARD AMBER MARKET NM3V2,M073,Amber Market,60006,seen_test,char_tfidf,M073,1,0.94713,0.6667
+CARD AMBER MARKET NM3V2,M073,Amber Market,60006,seen_test,char_tfidf_nozip,M073,1,0.94713,0.5696
+AM MAR UMYGY,M073,Amber Market,60006,seen_test,rule,,0,0.0,0.0122
+AM MAR UMYGY,M073,Amber Market,60006,seen_test,char_tfidf,M073,1,0.35872,0.7791
+AM MAR UMYGY,M073,Amber Market,60006,seen_test,char_tfidf_nozip,M073,1,0.35872,0.7894
+CARD MBR MRKT 4EVLD,M073,Amber Market,60006,seen_test,rule,,0,0.0,0.018
+CARD MBR MRKT 4EVLD,M073,Amber Market,60006,seen_test,char_tfidf,M073,1,0.26888,0.5791
+CARD MBR MRKT 4EVLD,M073,Amber Market,60006,seen_test,char_tfidf_nozip,M073,1,0.26888,0.6287
+CARD AMBERMARKET G8CD3,M073,Amber Market,60006,seen_test,rule,,0,0.0,0.0152
+CARD AMBERMARKET G8CD3,M073,Amber Market,60006,seen_test,char_tfidf,M073,1,0.73946,0.5469
+CARD AMBERMARKET G8CD3,M073,Amber Market,60006,seen_test,char_tfidf_nozip,M073,1,0.73946,0.7224
+TST* AMBER PHARMACY GN74F,M074,Amber Pharmacy,70007,seen_test,rule,M074,1,1.0,0.0154
+TST* AMBER PHARMACY GN74F,M074,Amber Pharmacy,70007,seen_test,char_tfidf,M074,1,0.97961,0.7776
+TST* AMBER PHARMACY GN74F,M074,Amber Pharmacy,70007,seen_test,char_tfidf_nozip,M074,1,0.97961,0.6031
+CARD AM PHAR ECAZR,M074,Amber Pharmacy,70007,seen_test,rule,,0,0.0,0.0146
+CARD AM PHAR ECAZR,M074,Amber Pharmacy,70007,seen_test,char_tfidf,M074,1,0.32576,0.5333
+CARD AM PHAR ECAZR,M074,Amber Pharmacy,70007,seen_test,char_tfidf_nozip,M116,0,0.33341,1.0336
+MBR PHRMCY 9EE34,M074,Amber Pharmacy,70007,seen_test,rule,,0,0.0,0.0159
+MBR PHRMCY 9EE34,M074,Amber Pharmacy,70007,seen_test,char_tfidf,M074,1,0.4294,0.7259
+MBR PHRMCY 9EE34,M074,Amber Pharmacy,70007,seen_test,char_tfidf_nozip,M074,1,0.4294,0.8475
+CARD AMBERPHARMACY 7WQP3,M074,Amber Pharmacy,70007,seen_test,rule,,0,0.0,0.0166
+CARD AMBERPHARMACY 7WQP3,M074,Amber Pharmacy,70007,seen_test,char_tfidf,M074,1,0.80806,0.6403
+CARD AMBERPHARMACY 7WQP3,M074,Amber Pharmacy,70007,seen_test,char_tfidf_nozip,M074,1,0.80806,0.7024
+TST* AMBER EXPRESS MGVU4,M075,Amber Express,80008,unseen_test,rule,M075,1,1.0,0.0139
+TST* AMBER EXPRESS MGVU4,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.96849,0.6448
+TST* AMBER EXPRESS MGVU4,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.96849,0.5389
+SQ * AM EXP ZJ7UB,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0143
+SQ * AM EXP ZJ7UB,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.42176,0.5521
+SQ * AM EXP ZJ7UB,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.42176,0.7442
+TST* MBR XPRSS UZERY,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0159
+TST* MBR XPRSS UZERY,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.32302,1.0005
+TST* MBR XPRSS UZERY,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.32302,0.5405
+AMBEREXPRESS 0S41K,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0146
+AMBEREXPRESS 0S41K,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.83006,0.609
+AMBEREXPRESS 0S41K,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.83006,0.6142
+SQ * AMBER EXPRESS C6DR0,M075,Amber Express,80008,unseen_test,rule,M075,1,1.0,0.0165
+SQ * AMBER EXPRESS C6DR0,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.98901,0.5256
+SQ * AMBER EXPRESS C6DR0,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.98901,0.6788
+AM EXP YTUW6,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0143
+AM EXP YTUW6,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.42176,0.8931
+AM EXP YTUW6,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.42176,0.6336
+CARD MBR XPRSS 2QSQ0,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0159
+CARD MBR XPRSS 2QSQ0,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.24336,0.6392
+CARD MBR XPRSS 2QSQ0,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.24336,0.5461
+AMBEREXPRESS M9KGZ,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0133
+AMBEREXPRESS M9KGZ,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.81816,0.4833
+AMBEREXPRESS M9KGZ,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.81816,1.0535
+TST* AMBER EXPRESS 00UCR,M075,Amber Express,80008,unseen_test,rule,M075,1,1.0,0.0164
+TST* AMBER EXPRESS 00UCR,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.97881,0.6274
+TST* AMBER EXPRESS 00UCR,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.97881,0.5382
+CARD AM EXP UXK0A,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0126
+CARD AM EXP UXK0A,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.35306,0.8649
+CARD AM EXP UXK0A,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.35306,0.5652
+POS MBR XPRSS CS4KE,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0148
+POS MBR XPRSS CS4KE,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.28989,0.727
+POS MBR XPRSS CS4KE,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.28989,0.5611
+TST* AMBEREXPRESS JJ0V6,M075,Amber Express,80008,unseen_test,rule,,0,0.0,0.0159
+TST* AMBEREXPRESS JJ0V6,M075,Amber Express,80008,unseen_test,char_tfidf,M075,1,0.80723,0.8553
+TST* AMBEREXPRESS JJ0V6,M075,Amber Express,80008,unseen_test,char_tfidf_nozip,M075,1,0.80723,0.7139
+TST* AMBER BOOKS MJDXO,M076,Amber Books,10001,seen_test,rule,M076,1,1.0,0.0146
+TST* AMBER BOOKS MJDXO,M076,Amber Books,10001,seen_test,char_tfidf,M076,1,0.96387,0.6952
+TST* AMBER BOOKS MJDXO,M076,Amber Books,10001,seen_test,char_tfidf_nozip,M076,1,0.96387,0.7161
+TST* AM BO 0VHMY,M076,Amber Books,10001,seen_test,rule,,0,0.0,0.0164
+TST* AM BO 0VHMY,M076,Amber Books,10001,seen_test,char_tfidf,M076,1,0.26157,0.9627
+TST* AM BO 0VHMY,M076,Amber Books,10001,seen_test,char_tfidf_nozip,M076,1,0.26157,0.6958
+MBR BKS LAACO,M076,Amber Books,10001,seen_test,rule,,0,0.0,0.0149
+MBR BKS LAACO,M076,Amber Books,10001,seen_test,char_tfidf,M076,1,0.34119,0.7812
+MBR BKS LAACO,M076,Amber Books,10001,seen_test,char_tfidf_nozip,M076,1,0.34119,0.7205
+SQ * AMBERBOOKS DQHKG,M076,Amber Books,10001,seen_test,rule,,0,0.0,0.0164
+SQ * AMBERBOOKS DQHKG,M076,Amber Books,10001,seen_test,char_tfidf,M076,1,0.76445,1.8171
+SQ * AMBERBOOKS DQHKG,M076,Amber Books,10001,seen_test,char_tfidf_nozip,M076,1,0.76445,0.6749
+AMBER TRAVEL WCV6H,M077,Amber Travel,20002,unseen_test,rule,M077,1,1.0,0.015
+AMBER TRAVEL WCV6H,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,1.0,0.7318
+AMBER TRAVEL WCV6H,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,1.0,0.9568
+AM TRA WZE4E,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0157
+AM TRA WZE4E,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.43392,1.022
+AM TRA WZE4E,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.43392,0.5752
+SQ * MBR TRVL 2GDGK,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0165
+SQ * MBR TRVL 2GDGK,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.41399,0.6259
+SQ * MBR TRVL 2GDGK,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.41399,0.7301
+POS AMBERTRAVEL W7JP6,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0195
+POS AMBERTRAVEL W7JP6,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.79927,0.5748
+POS AMBERTRAVEL W7JP6,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.79927,0.585
+SQ * AMBER TRAVEL J2JCN,M077,Amber Travel,20002,unseen_test,rule,M077,1,1.0,0.0126
+SQ * AMBER TRAVEL J2JCN,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,1.0,0.8641
+SQ * AMBER TRAVEL J2JCN,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,1.0,0.5584
+TST* AM TRA J3GC9,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0152
+TST* AM TRA J3GC9,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.38799,0.5167
+TST* AM TRA J3GC9,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.38799,0.5873
+TST* MBR TRVL VGRF1,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0146
+TST* MBR TRVL VGRF1,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.3606,0.5572
+TST* MBR TRVL VGRF1,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.3606,0.5152
+SQ * AMBERTRAVEL WDPJB,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0128
+SQ * AMBERTRAVEL WDPJB,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.79927,0.483
+SQ * AMBERTRAVEL WDPJB,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.79927,0.7106
+SQ * AMBER TRAVEL UJQ6F,M077,Amber Travel,20002,unseen_test,rule,M077,1,1.0,0.0147
+SQ * AMBER TRAVEL UJQ6F,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,1.0,0.7058
+SQ * AMBER TRAVEL UJQ6F,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,1.0,0.8401
+AM TRA 7XJZ6,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.016
+AM TRA 7XJZ6,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.43392,0.9094
+AM TRA 7XJZ6,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.43392,0.6152
+SQ * MBR TRVL AZ1RO,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0157
+SQ * MBR TRVL AZ1RO,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.38454,0.7386
+SQ * MBR TRVL AZ1RO,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.38454,0.5398
+AMBERTRAVEL TA83R,M077,Amber Travel,20002,unseen_test,rule,,0,0.0,0.0141
+AMBERTRAVEL TA83R,M077,Amber Travel,20002,unseen_test,char_tfidf,M077,1,0.81415,0.6572
+AMBERTRAVEL TA83R,M077,Amber Travel,20002,unseen_test,char_tfidf_nozip,M077,1,0.81415,0.8632
+SQ * OAK CAFE BFXQ7,M078,Oak Cafe,60006,seen_test,rule,M078,1,1.0,0.0166
+SQ * OAK CAFE BFXQ7,M078,Oak Cafe,60006,seen_test,char_tfidf,M078,1,0.93867,0.5936
+SQ * OAK CAFE BFXQ7,M078,Oak Cafe,60006,seen_test,char_tfidf_nozip,M078,1,0.93867,0.5748
+SQ * OA CA IXAW6,M078,Oak Cafe,60006,seen_test,rule,,0,0.0,0.0146
+SQ * OA CA IXAW6,M078,Oak Cafe,60006,seen_test,char_tfidf,M078,1,0.39949,0.896
+SQ * OA CA IXAW6,M078,Oak Cafe,60006,seen_test,char_tfidf_nozip,M078,1,0.39949,0.7022
+CARD K CF QGV3D,M078,Oak Cafe,60006,seen_test,rule,,0,0.0,0.0172
+CARD K CF QGV3D,M078,Oak Cafe,60006,seen_test,char_tfidf,M078,1,0.42405,0.7187
+CARD K CF QGV3D,M078,Oak Cafe,60006,seen_test,char_tfidf_nozip,M078,1,0.42405,1.4858
+CARD OAKCAFE VWCHM,M078,Oak Cafe,60006,seen_test,rule,,0,0.0,0.015
+CARD OAKCAFE VWCHM,M078,Oak Cafe,60006,seen_test,char_tfidf,M078,1,0.51509,0.8926
+CARD OAKCAFE VWCHM,M078,Oak Cafe,60006,seen_test,char_tfidf_nozip,M078,1,0.51509,1.3251
+POS OAK MARKET AIETD,M079,Oak Market,70007,seen_test,rule,M079,1,1.0,0.014
+POS OAK MARKET AIETD,M079,Oak Market,70007,seen_test,char_tfidf,M079,1,0.97185,0.8382
+POS OAK MARKET AIETD,M079,Oak Market,70007,seen_test,char_tfidf_nozip,M079,1,0.97185,0.5989
+TST* OA MAR 59SQW,M079,Oak Market,70007,seen_test,rule,,0,0.0,0.0155
+TST* OA MAR 59SQW,M079,Oak Market,70007,seen_test,char_tfidf,M079,1,0.35014,0.4875
+TST* OA MAR 59SQW,M079,Oak Market,70007,seen_test,char_tfidf_nozip,M115,0,0.35076,0.515
+CARD K MRKT JG2Y8,M079,Oak Market,70007,seen_test,rule,,0,0.0,0.0122
+CARD K MRKT JG2Y8,M079,Oak Market,70007,seen_test,char_tfidf,M079,1,0.375,0.6579
+CARD K MRKT JG2Y8,M079,Oak Market,70007,seen_test,char_tfidf_nozip,M079,1,0.375,1.0796
+TST* OAKMARKET RF7BN,M079,Oak Market,70007,seen_test,rule,,0,0.0,0.0178
+TST* OAKMARKET RF7BN,M079,Oak Market,70007,seen_test,char_tfidf,M079,1,0.62256,0.6284
+TST* OAKMARKET RF7BN,M079,Oak Market,70007,seen_test,char_tfidf_nozip,M079,1,0.62256,0.5953
+TST* OAK PHARMACY 5V2WW,M080,Oak Pharmacy,80008,seen_test,rule,M080,1,1.0,0.0144
+TST* OAK PHARMACY 5V2WW,M080,Oak Pharmacy,80008,seen_test,char_tfidf,M080,1,0.97733,0.5043
+TST* OAK PHARMACY 5V2WW,M080,Oak Pharmacy,80008,seen_test,char_tfidf_nozip,M080,1,0.97733,1.0565
+TST* OA PHAR UTIOS,M080,Oak Pharmacy,80008,seen_test,rule,,0,0.0,0.0158
+TST* OA PHAR UTIOS,M080,Oak Pharmacy,80008,seen_test,char_tfidf,M080,1,0.41684,0.947
+TST* OA PHAR UTIOS,M080,Oak Pharmacy,80008,seen_test,char_tfidf_nozip,M080,1,0.41684,0.6316
+TST* K PHRMCY V4K00,M080,Oak Pharmacy,80008,seen_test,rule,,0,0.0,0.0169
+TST* K PHRMCY V4K00,M080,Oak Pharmacy,80008,seen_test,char_tfidf,M080,1,0.53896,0.8411
+TST* K PHRMCY V4K00,M080,Oak Pharmacy,80008,seen_test,char_tfidf_nozip,M080,1,0.53896,0.5299
+OAKPHARMACY IPI78,M080,Oak Pharmacy,80008,seen_test,rule,,0,0.0,0.8821
+OAKPHARMACY IPI78,M080,Oak Pharmacy,80008,seen_test,char_tfidf,M080,1,0.70492,1.2834
+OAKPHARMACY IPI78,M080,Oak Pharmacy,80008,seen_test,char_tfidf_nozip,M080,1,0.70492,0.6444
+OAK EXPRESS 6PB90,M081,Oak Express,10001,unseen_test,rule,M081,1,1.0,0.0155
+OAK EXPRESS 6PB90,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,1.0,0.5503
+OAK EXPRESS 6PB90,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,1.0,0.6566
+CARD OA EXP BTR23,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0592
+CARD OA EXP BTR23,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.34659,0.5644
+CARD OA EXP BTR23,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.34659,0.7184
+TST* K XPRSS RC1YO,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0159
+TST* K XPRSS RC1YO,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.3001,0.5137
+TST* K XPRSS RC1YO,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.3001,0.9413
+POS OAKEXPRESS EKXDR,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0147
+POS OAKEXPRESS EKXDR,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.72131,0.6588
+POS OAKEXPRESS EKXDR,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.72131,0.7351
+CARD OAK EXPRESS FQUV9,M081,Oak Express,10001,unseen_test,rule,M081,1,1.0,0.0154
+CARD OAK EXPRESS FQUV9,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.95997,0.601
+CARD OAK EXPRESS FQUV9,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.95997,0.6303
+CARD OA EXP 15O2N,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0148
+CARD OA EXP 15O2N,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.37377,0.6424
+CARD OA EXP 15O2N,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.37377,0.8044
+K XPRSS ZAWNY,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0163
+K XPRSS ZAWNY,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.38634,0.5616
+K XPRSS ZAWNY,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.38634,0.6971
+TST* OAKEXPRESS BPJ8T,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0158
+TST* OAKEXPRESS BPJ8T,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.66025,0.5338
+TST* OAKEXPRESS BPJ8T,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.66025,0.5773
+POS OAK EXPRESS 2C50B,M081,Oak Express,10001,unseen_test,rule,M081,1,1.0,0.0125
+POS OAK EXPRESS 2C50B,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,1.0,0.5254
+POS OAK EXPRESS 2C50B,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,1.0,0.5512
+TST* OA EXP 5DNWN,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0128
+TST* OA EXP 5DNWN,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.39999,0.5539
+TST* OA EXP 5DNWN,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.39999,0.5128
+POS K XPRSS XZU1E,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.0122
+POS K XPRSS XZU1E,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.38634,0.5976
+POS K XPRSS XZU1E,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.38634,0.6086
+TST* OAKEXPRESS IER7U,M081,Oak Express,10001,unseen_test,rule,,0,0.0,0.015
+TST* OAKEXPRESS IER7U,M081,Oak Express,10001,unseen_test,char_tfidf,M081,1,0.65926,0.5403
+TST* OAKEXPRESS IER7U,M081,Oak Express,10001,unseen_test,char_tfidf_nozip,M081,1,0.65926,0.5258
+OAK BOOKS XOMXL,M082,Oak Books,20002,seen_test,rule,M082,1,1.0,0.0105
+OAK BOOKS XOMXL,M082,Oak Books,20002,seen_test,char_tfidf,M082,1,1.0,0.5945
+OAK BOOKS XOMXL,M082,Oak Books,20002,seen_test,char_tfidf_nozip,M082,1,1.0,0.6803
+POS OA BO XTTQU,M082,Oak Books,20002,seen_test,rule,,0,0.0,0.0135
+POS OA BO XTTQU,M082,Oak Books,20002,seen_test,char_tfidf,M082,1,0.31742,0.7901
+POS OA BO XTTQU,M082,Oak Books,20002,seen_test,char_tfidf_nozip,M082,1,0.31742,0.6415
+SQ * K BKS GJR81,M082,Oak Books,20002,seen_test,rule,,0,0.0,0.0175
+SQ * K BKS GJR81,M082,Oak Books,20002,seen_test,char_tfidf,M082,1,0.46702,0.6149
+SQ * K BKS GJR81,M082,Oak Books,20002,seen_test,char_tfidf_nozip,M082,1,0.46702,0.9486
+OAKBOOKS FK8WF,M082,Oak Books,20002,seen_test,rule,,0,0.0,0.0159
+OAKBOOKS FK8WF,M082,Oak Books,20002,seen_test,char_tfidf,M082,1,0.65889,1.2097
+OAKBOOKS FK8WF,M082,Oak Books,20002,seen_test,char_tfidf_nozip,M082,1,0.65889,0.8744
+TST* OAK TRAVEL WHMLV,M083,Oak Travel,30003,seen_test,rule,M083,1,1.0,0.0193
+TST* OAK TRAVEL WHMLV,M083,Oak Travel,30003,seen_test,char_tfidf,M083,1,0.95051,0.6535
+TST* OAK TRAVEL WHMLV,M083,Oak Travel,30003,seen_test,char_tfidf_nozip,M083,1,0.95051,2.3735
+OA TRA VH7KA,M083,Oak Travel,30003,seen_test,rule,,0,0.0,0.0192
+OA TRA VH7KA,M083,Oak Travel,30003,seen_test,char_tfidf,M083,1,0.46156,2.1016
+OA TRA VH7KA,M083,Oak Travel,30003,seen_test,char_tfidf_nozip,M083,1,0.46156,2.978
+CARD K TRVL 4Y89O,M083,Oak Travel,30003,seen_test,rule,,0,0.0,0.0189
+CARD K TRVL 4Y89O,M083,Oak Travel,30003,seen_test,char_tfidf,M083,1,0.49704,0.8493
+CARD K TRVL 4Y89O,M083,Oak Travel,30003,seen_test,char_tfidf_nozip,M083,1,0.49704,0.7736
+TST* OAKTRAVEL LV76M,M083,Oak Travel,30003,seen_test,rule,,0,0.0,0.0175
+TST* OAKTRAVEL LV76M,M083,Oak Travel,30003,seen_test,char_tfidf,M083,1,0.62379,0.5464
+TST* OAKTRAVEL LV76M,M083,Oak Travel,30003,seen_test,char_tfidf_nozip,M083,1,0.62379,0.741
+POS BRIGHT CAFE FKXWE,M084,Bright Cafe,70007,seen_test,rule,M084,1,1.0,0.0133
+POS BRIGHT CAFE FKXWE,M084,Bright Cafe,70007,seen_test,char_tfidf,M084,1,0.9804,0.6955
+POS BRIGHT CAFE FKXWE,M084,Bright Cafe,70007,seen_test,char_tfidf_nozip,M084,1,0.9804,0.5407
+POS BRI CA PRYIE,M084,Bright Cafe,70007,seen_test,rule,,0,0.0,0.0121
+POS BRI CA PRYIE,M084,Bright Cafe,70007,seen_test,char_tfidf,M084,1,0.36202,0.5826
+POS BRI CA PRYIE,M084,Bright Cafe,70007,seen_test,char_tfidf_nozip,M084,1,0.36202,0.6321
+CARD BRGHT CF R8VNR,M084,Bright Cafe,70007,seen_test,rule,,0,0.0,0.0147
+CARD BRGHT CF R8VNR,M084,Bright Cafe,70007,seen_test,char_tfidf,M084,1,0.59208,0.5689
+CARD BRGHT CF R8VNR,M084,Bright Cafe,70007,seen_test,char_tfidf_nozip,M084,1,0.59208,0.5057
+BRIGHTCAFE 5WRYE,M084,Bright Cafe,70007,seen_test,rule,,0,0.0,0.0147
+BRIGHTCAFE 5WRYE,M084,Bright Cafe,70007,seen_test,char_tfidf,M084,1,0.77705,0.5651
+BRIGHTCAFE 5WRYE,M084,Bright Cafe,70007,seen_test,char_tfidf_nozip,M084,1,0.77705,1.1063
+POS BRIGHT MARKET P6EEA,M085,Bright Market,80008,seen_test,rule,M085,1,1.0,0.0186
+POS BRIGHT MARKET P6EEA,M085,Bright Market,80008,seen_test,char_tfidf,M085,1,0.91744,0.9264
+POS BRIGHT MARKET P6EEA,M085,Bright Market,80008,seen_test,char_tfidf_nozip,M085,1,0.91744,2.7859
+POS BRI MAR LN36V,M085,Bright Market,80008,seen_test,rule,,0,0.0,0.0168
+POS BRI MAR LN36V,M085,Bright Market,80008,seen_test,char_tfidf,M085,1,0.39321,1.7839
+POS BRI MAR LN36V,M085,Bright Market,80008,seen_test,char_tfidf_nozip,M085,1,0.39321,0.6683
+TST* BRGHT MRKT GK0EE,M085,Bright Market,80008,seen_test,rule,,0,0.0,0.0162
+TST* BRGHT MRKT GK0EE,M085,Bright Market,80008,seen_test,char_tfidf,M085,1,0.57763,1.9756
+TST* BRGHT MRKT GK0EE,M085,Bright Market,80008,seen_test,char_tfidf_nozip,M085,1,0.57763,0.8566
+SQ * BRIGHTMARKET YLH9P,M085,Bright Market,80008,seen_test,rule,,0,0.0,0.0164
+SQ * BRIGHTMARKET YLH9P,M085,Bright Market,80008,seen_test,char_tfidf,M085,1,0.81579,0.6169
+SQ * BRIGHTMARKET YLH9P,M085,Bright Market,80008,seen_test,char_tfidf_nozip,M085,1,0.81579,1.5193
+BRIGHT PHARMACY C11BD,M086,Bright Pharmacy,10001,unseen_test,rule,M086,1,1.0,0.0167
+BRIGHT PHARMACY C11BD,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.99136,0.6452
+BRIGHT PHARMACY C11BD,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.99136,0.6248
+SQ * BRI PHAR VQ6BK,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.014
+SQ * BRI PHAR VQ6BK,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.4383,1.9281
+SQ * BRI PHAR VQ6BK,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.4383,2.2194
+TST* BRGHT PHRMCY 127H6,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0207
+TST* BRGHT PHRMCY 127H6,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.65779,0.8187
+TST* BRGHT PHRMCY 127H6,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.65779,0.6335
+BRIGHTPHARMACY YBF0J,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0157
+BRIGHTPHARMACY YBF0J,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.83225,2.8463
+BRIGHTPHARMACY YBF0J,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.83225,0.9694
+BRIGHT PHARMACY MFS0I,M086,Bright Pharmacy,10001,unseen_test,rule,M086,1,1.0,0.0162
+BRIGHT PHARMACY MFS0I,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.99136,0.7559
+BRIGHT PHARMACY MFS0I,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.99136,0.7497
+POS BRI PHAR C31TZ,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0164
+POS BRI PHAR C31TZ,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.37624,1.6502
+POS BRI PHAR C31TZ,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.37624,0.668
+BRGHT PHRMCY G1A07,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0165
+BRGHT PHRMCY G1A07,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.69239,0.8713
+BRGHT PHRMCY G1A07,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.69239,3.6638
+SQ * BRIGHTPHARMACY 4RZGY,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0189
+SQ * BRIGHTPHARMACY 4RZGY,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.82193,0.6267
+SQ * BRIGHTPHARMACY 4RZGY,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.82193,0.8789
+SQ * BRIGHT PHARMACY GMNHI,M086,Bright Pharmacy,10001,unseen_test,rule,M086,1,1.0,0.0168
+SQ * BRIGHT PHARMACY GMNHI,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.97508,0.7094
+SQ * BRIGHT PHARMACY GMNHI,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.97508,0.7426
+POS BRI PHAR 1LQSR,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0156
+POS BRI PHAR 1LQSR,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.4383,0.5303
+POS BRI PHAR 1LQSR,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.4383,3.7538
+POS BRGHT PHRMCY ZUBLE,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0152
+POS BRGHT PHRMCY ZUBLE,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.64334,0.6106
+POS BRGHT PHRMCY ZUBLE,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.64334,0.5422
+CARD BRIGHTPHARMACY Q0Y4I,M086,Bright Pharmacy,10001,unseen_test,rule,,0,0.0,0.0186
+CARD BRIGHTPHARMACY Q0Y4I,M086,Bright Pharmacy,10001,unseen_test,char_tfidf,M086,1,0.76178,1.4002
+CARD BRIGHTPHARMACY Q0Y4I,M086,Bright Pharmacy,10001,unseen_test,char_tfidf_nozip,M086,1,0.76178,1.2235
+TST* BRIGHT EXPRESS B03RA,M087,Bright Express,20002,seen_test,rule,M087,1,1.0,0.018
+TST* BRIGHT EXPRESS B03RA,M087,Bright Express,20002,seen_test,char_tfidf,M087,1,0.9425,1.9691
+TST* BRIGHT EXPRESS B03RA,M087,Bright Express,20002,seen_test,char_tfidf_nozip,M087,1,0.9425,1.6349
+SQ * BRI EXP NYFWD,M087,Bright Express,20002,seen_test,rule,,0,0.0,0.0169
+SQ * BRI EXP NYFWD,M087,Bright Express,20002,seen_test,char_tfidf,M087,1,0.43304,1.1249
+SQ * BRI EXP NYFWD,M087,Bright Express,20002,seen_test,char_tfidf_nozip,M087,1,0.43304,0.9253
+CARD BRGHT XPRSS XSRQK,M087,Bright Express,20002,seen_test,rule,,0,0.0,0.015
+CARD BRGHT XPRSS XSRQK,M087,Bright Express,20002,seen_test,char_tfidf,M087,1,0.46082,1.7888
+CARD BRGHT XPRSS XSRQK,M087,Bright Express,20002,seen_test,char_tfidf_nozip,M087,1,0.46082,0.635
+SQ * BRIGHTEXPRESS RJM4T,M087,Bright Express,20002,seen_test,rule,,0,0.0,0.0161
+SQ * BRIGHTEXPRESS RJM4T,M087,Bright Express,20002,seen_test,char_tfidf,M087,1,0.81545,1.1025
+SQ * BRIGHTEXPRESS RJM4T,M087,Bright Express,20002,seen_test,char_tfidf_nozip,M087,1,0.81545,2.1517
+POS BRIGHT BOOKS 6CKMA,M088,Bright Books,30003,seen_test,rule,M088,1,1.0,0.0167
+POS BRIGHT BOOKS 6CKMA,M088,Bright Books,30003,seen_test,char_tfidf,M088,1,0.98568,2.6928
+POS BRIGHT BOOKS 6CKMA,M088,Bright Books,30003,seen_test,char_tfidf_nozip,M088,1,0.98568,0.9741
+SQ * BRI BO BXPSP,M088,Bright Books,30003,seen_test,rule,,0,0.0,0.0158
+SQ * BRI BO BXPSP,M088,Bright Books,30003,seen_test,char_tfidf,M088,1,0.30424,0.6368
+SQ * BRI BO BXPSP,M088,Bright Books,30003,seen_test,char_tfidf_nozip,M070,0,0.32745,1.9944
+BRGHT BKS ZV9NO,M088,Bright Books,30003,seen_test,rule,,0,0.0,0.0176
+BRGHT BKS ZV9NO,M088,Bright Books,30003,seen_test,char_tfidf,M088,1,0.63172,2.6439
+BRGHT BKS ZV9NO,M088,Bright Books,30003,seen_test,char_tfidf_nozip,M088,1,0.63172,0.6504
+POS BRIGHTBOOKS DRYHR,M088,Bright Books,30003,seen_test,rule,,0,0.0,0.0142
+POS BRIGHTBOOKS DRYHR,M088,Bright Books,30003,seen_test,char_tfidf,M088,1,0.815,0.8537
+POS BRIGHTBOOKS DRYHR,M088,Bright Books,30003,seen_test,char_tfidf_nozip,M088,1,0.815,0.7771
+POS BRIGHT TRAVEL 0CHQI,M089,Bright Travel,40004,seen_test,rule,M089,1,1.0,0.0221
+POS BRIGHT TRAVEL 0CHQI,M089,Bright Travel,40004,seen_test,char_tfidf,M089,1,0.97275,3.9761
+POS BRIGHT TRAVEL 0CHQI,M089,Bright Travel,40004,seen_test,char_tfidf_nozip,M089,1,0.97275,2.0748
+CARD BRI TRA 4O46W,M089,Bright Travel,40004,seen_test,rule,,0,0.0,0.0207
+CARD BRI TRA 4O46W,M089,Bright Travel,40004,seen_test,char_tfidf,M089,1,0.35451,0.8183
+CARD BRI TRA 4O46W,M089,Bright Travel,40004,seen_test,char_tfidf_nozip,M089,1,0.35451,0.5848
+TST* BRGHT TRVL JKFYI,M089,Bright Travel,40004,seen_test,rule,,0,0.0,0.0148
+TST* BRGHT TRVL JKFYI,M089,Bright Travel,40004,seen_test,char_tfidf,M089,1,0.65881,1.0448
+TST* BRGHT TRVL JKFYI,M089,Bright Travel,40004,seen_test,char_tfidf_nozip,M089,1,0.65881,0.9672
+BRIGHTTRAVEL EGI3Q,M089,Bright Travel,40004,seen_test,rule,,0,0.0,0.0722
+BRIGHTTRAVEL EGI3Q,M089,Bright Travel,40004,seen_test,char_tfidf,M089,1,0.8025,1.7825
+BRIGHTTRAVEL EGI3Q,M089,Bright Travel,40004,seen_test,char_tfidf_nozip,M089,1,0.8025,0.9822
+POS URBAN CAFE JVRN8,M090,Urban Cafe,80008,seen_test,rule,M090,1,1.0,0.0164
+POS URBAN CAFE JVRN8,M090,Urban Cafe,80008,seen_test,char_tfidf,M090,1,0.98911,0.818
+POS URBAN CAFE JVRN8,M090,Urban Cafe,80008,seen_test,char_tfidf_nozip,M090,1,0.98911,0.9378
+TST* UR CA TRIJ2,M090,Urban Cafe,80008,seen_test,rule,,0,0.0,0.0168
+TST* UR CA TRIJ2,M090,Urban Cafe,80008,seen_test,char_tfidf,M090,1,0.19886,0.7722
+TST* UR CA TRIJ2,M090,Urban Cafe,80008,seen_test,char_tfidf_nozip,M030,0,0.39266,0.8213
+RBN CF NZ3A8,M090,Urban Cafe,80008,seen_test,rule,,0,0.0,0.1754
+RBN CF NZ3A8,M090,Urban Cafe,80008,seen_test,char_tfidf,M090,1,0.3899,0.7096
+RBN CF NZ3A8,M090,Urban Cafe,80008,seen_test,char_tfidf_nozip,M090,1,0.3899,0.5704
+TST* URBANCAFE B02B7,M090,Urban Cafe,80008,seen_test,rule,,0,0.0,0.0154
+TST* URBANCAFE B02B7,M090,Urban Cafe,80008,seen_test,char_tfidf,M090,1,0.67763,1.0307
+TST* URBANCAFE B02B7,M090,Urban Cafe,80008,seen_test,char_tfidf_nozip,M090,1,0.67763,0.6135
+URBAN MARKET OWLCF,M091,Urban Market,10001,seen_test,rule,M091,1,1.0,0.0124
+URBAN MARKET OWLCF,M091,Urban Market,10001,seen_test,char_tfidf,M091,1,0.96443,0.7271
+URBAN MARKET OWLCF,M091,Urban Market,10001,seen_test,char_tfidf_nozip,M091,1,0.96443,0.8289
+CARD UR MAR Z1XEV,M091,Urban Market,10001,seen_test,rule,,0,0.0,0.0167
+CARD UR MAR Z1XEV,M091,Urban Market,10001,seen_test,char_tfidf,M091,1,0.25326,0.544
+CARD UR MAR Z1XEV,M091,Urban Market,10001,seen_test,char_tfidf_nozip,M115,0,0.45973,0.6659
+RBN MRKT 2LR0J,M091,Urban Market,10001,seen_test,rule,,0,0.0,0.0146
+RBN MRKT 2LR0J,M091,Urban Market,10001,seen_test,char_tfidf,M091,1,0.36348,0.8714
+RBN MRKT 2LR0J,M091,Urban Market,10001,seen_test,char_tfidf_nozip,M091,1,0.36348,0.7066
+CARD URBANMARKET 32HOG,M091,Urban Market,10001,seen_test,rule,,0,0.0,0.0174
+CARD URBANMARKET 32HOG,M091,Urban Market,10001,seen_test,char_tfidf,M091,1,0.73336,1.5085
+CARD URBANMARKET 32HOG,M091,Urban Market,10001,seen_test,char_tfidf_nozip,M091,1,0.73336,0.9676
+CARD URBAN PHARMACY AELYY,M092,Urban Pharmacy,20002,seen_test,rule,M092,1,1.0,0.02
+CARD URBAN PHARMACY AELYY,M092,Urban Pharmacy,20002,seen_test,char_tfidf,M092,1,0.95963,1.2544
+CARD URBAN PHARMACY AELYY,M092,Urban Pharmacy,20002,seen_test,char_tfidf_nozip,M092,1,0.95963,1.0988
+POS UR PHAR Z0JDC,M092,Urban Pharmacy,20002,seen_test,rule,,0,0.0,0.0172
+POS UR PHAR Z0JDC,M092,Urban Pharmacy,20002,seen_test,char_tfidf,M092,1,0.33651,0.5296
+POS UR PHAR Z0JDC,M092,Urban Pharmacy,20002,seen_test,char_tfidf_nozip,M116,0,0.52239,0.8364
+RBN PHRMCY 7QMVY,M092,Urban Pharmacy,20002,seen_test,rule,,0,0.0,0.0157
+RBN PHRMCY 7QMVY,M092,Urban Pharmacy,20002,seen_test,char_tfidf,M092,1,0.50043,0.5573
+RBN PHRMCY 7QMVY,M092,Urban Pharmacy,20002,seen_test,char_tfidf_nozip,M092,1,0.50043,1.0017
+CARD URBANPHARMACY Z3ASN,M092,Urban Pharmacy,20002,seen_test,rule,,0,0.0,0.0187
+CARD URBANPHARMACY Z3ASN,M092,Urban Pharmacy,20002,seen_test,char_tfidf,M092,1,0.7814,1.0733
+CARD URBANPHARMACY Z3ASN,M092,Urban Pharmacy,20002,seen_test,char_tfidf_nozip,M092,1,0.7814,0.5722
+URBAN EXPRESS ED5GG,M093,Urban Express,30003,seen_test,rule,M093,1,1.0,0.0149
+URBAN EXPRESS ED5GG,M093,Urban Express,30003,seen_test,char_tfidf,M093,1,0.97212,0.6769
+URBAN EXPRESS ED5GG,M093,Urban Express,30003,seen_test,char_tfidf_nozip,M093,1,0.97212,0.683
+SQ * UR EXP 3UXH9,M093,Urban Express,30003,seen_test,rule,,0,0.0,0.0172
+SQ * UR EXP 3UXH9,M093,Urban Express,30003,seen_test,char_tfidf,M093,1,0.32327,0.5124
+SQ * UR EXP 3UXH9,M093,Urban Express,30003,seen_test,char_tfidf_nozip,M033,0,0.46143,0.828
+SQ * RBN XPRSS SUOC1,M093,Urban Express,30003,seen_test,rule,,0,0.0,0.0159
+SQ * RBN XPRSS SUOC1,M093,Urban Express,30003,seen_test,char_tfidf,M093,1,0.31962,0.6678
+SQ * RBN XPRSS SUOC1,M093,Urban Express,30003,seen_test,char_tfidf_nozip,M093,1,0.31962,0.7619
+URBANEXPRESS 5AYYO,M093,Urban Express,30003,seen_test,rule,,0,0.0,0.0168
+URBANEXPRESS 5AYYO,M093,Urban Express,30003,seen_test,char_tfidf,M093,1,0.79427,1.1048
+URBANEXPRESS 5AYYO,M093,Urban Express,30003,seen_test,char_tfidf_nozip,M093,1,0.79427,0.5759
+CARD URBAN BOOKS 7DLBQ,M094,Urban Books,40004,unseen_test,rule,M094,1,1.0,0.0153
+CARD URBAN BOOKS 7DLBQ,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.96224,0.9119
+CARD URBAN BOOKS 7DLBQ,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.96224,0.6534
+UR BO Q8VA8,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0163
+UR BO Q8VA8,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.2194,0.8155
+UR BO Q8VA8,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M010,0,0.3755,0.5432
+RBN BKS 8L008,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0145
+RBN BKS 8L008,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.40665,0.6317
+RBN BKS 8L008,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.40665,1.3394
+SQ * URBANBOOKS E52K2,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0184
+SQ * URBANBOOKS E52K2,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.76626,0.6294
+SQ * URBANBOOKS E52K2,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.76626,0.7887
+CARD URBAN BOOKS TVDJI,M094,Urban Books,40004,unseen_test,rule,M094,1,1.0,0.0136
+CARD URBAN BOOKS TVDJI,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.95191,0.7566
+CARD URBAN BOOKS TVDJI,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.95191,0.6022
+TST* UR BO D4F2K,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0177
+TST* UR BO D4F2K,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.20257,0.6051
+TST* UR BO D4F2K,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M010,0,0.34669,0.803
+RBN BKS ERP3L,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0163
+RBN BKS ERP3L,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.35729,0.5511
+RBN BKS ERP3L,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.35729,0.5513
+CARD URBANBOOKS EX3SR,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0132
+CARD URBANBOOKS EX3SR,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.69929,0.4827
+CARD URBANBOOKS EX3SR,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.69929,0.6585
+URBAN BOOKS RUP13,M094,Urban Books,40004,unseen_test,rule,M094,1,1.0,0.015
+URBAN BOOKS RUP13,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,1.0,0.6246
+URBAN BOOKS RUP13,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,1.0,0.7432
+TST* UR BO GWDS9,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0162
+TST* UR BO GWDS9,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.20257,0.5823
+TST* UR BO GWDS9,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M010,0,0.34669,0.5299
+SQ * RBN BKS XZ7SX,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0158
+SQ * RBN BKS XZ7SX,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.40665,0.6481
+SQ * RBN BKS XZ7SX,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.40665,0.6737
+TST* URBANBOOKS KP6RF,M094,Urban Books,40004,unseen_test,rule,,0,0.0,0.0155
+TST* URBANBOOKS KP6RF,M094,Urban Books,40004,unseen_test,char_tfidf,M094,1,0.75297,0.5171
+TST* URBANBOOKS KP6RF,M094,Urban Books,40004,unseen_test,char_tfidf_nozip,M094,1,0.75297,0.713
+CARD URBAN TRAVEL 0K3WY,M095,Urban Travel,50005,seen_test,rule,M095,1,1.0,0.0164
+CARD URBAN TRAVEL 0K3WY,M095,Urban Travel,50005,seen_test,char_tfidf,M095,1,0.9644,0.6319
+CARD URBAN TRAVEL 0K3WY,M095,Urban Travel,50005,seen_test,char_tfidf_nozip,M095,1,0.9644,0.7246
+TST* UR TRA 2DEG3,M095,Urban Travel,50005,seen_test,rule,,0,0.0,0.0183
+TST* UR TRA 2DEG3,M095,Urban Travel,50005,seen_test,char_tfidf,M095,1,0.28794,0.7881
+TST* UR TRA 2DEG3,M095,Urban Travel,50005,seen_test,char_tfidf_nozip,M035,0,0.40761,0.7086
+RBN TRVL 4HXXP,M095,Urban Travel,50005,seen_test,rule,,0,0.0,0.0164
+RBN TRVL 4HXXP,M095,Urban Travel,50005,seen_test,char_tfidf,M095,1,0.45915,0.5968
+RBN TRVL 4HXXP,M095,Urban Travel,50005,seen_test,char_tfidf_nozip,M095,1,0.45915,0.707
+TST* URBANTRAVEL GKQRA,M095,Urban Travel,50005,seen_test,rule,,0,0.0,0.174
+TST* URBANTRAVEL GKQRA,M095,Urban Travel,50005,seen_test,char_tfidf,M095,1,0.76048,0.6656
+TST* URBANTRAVEL GKQRA,M095,Urban Travel,50005,seen_test,char_tfidf_nozip,M095,1,0.76048,0.7868
+CARD GOLDEN CAFE VY74Z,M096,Golden Cafe,10001,seen_test,rule,M096,1,1.0,0.0156
+CARD GOLDEN CAFE VY74Z,M096,Golden Cafe,10001,seen_test,char_tfidf,M096,1,0.9571,0.7899
+CARD GOLDEN CAFE VY74Z,M096,Golden Cafe,10001,seen_test,char_tfidf_nozip,M096,1,0.9571,0.7935
+POS GOL CA EKZ83,M096,Golden Cafe,10001,seen_test,rule,,0,0.0,0.0193
+POS GOL CA EKZ83,M096,Golden Cafe,10001,seen_test,char_tfidf,M096,1,0.42392,0.963
+POS GOL CA EKZ83,M096,Golden Cafe,10001,seen_test,char_tfidf_nozip,M096,1,0.42392,0.7713
+SQ * GLDN CF 224WK,M096,Golden Cafe,10001,seen_test,rule,,0,0.0,0.0172
+SQ * GLDN CF 224WK,M096,Golden Cafe,10001,seen_test,char_tfidf,M096,1,0.38566,0.7919
+SQ * GLDN CF 224WK,M096,Golden Cafe,10001,seen_test,char_tfidf_nozip,M096,1,0.38566,0.7169
+CARD GOLDENCAFE YEHVD,M096,Golden Cafe,10001,seen_test,rule,,0,0.0,0.0139
+CARD GOLDENCAFE YEHVD,M096,Golden Cafe,10001,seen_test,char_tfidf,M096,1,0.75701,0.574
+CARD GOLDENCAFE YEHVD,M096,Golden Cafe,10001,seen_test,char_tfidf_nozip,M096,1,0.75701,0.7162
+POS GOLDEN MARKET Z1R5F,M097,Golden Market,20002,seen_test,rule,M097,1,1.0,0.0168
+POS GOLDEN MARKET Z1R5F,M097,Golden Market,20002,seen_test,char_tfidf,M097,1,0.98627,0.9127
+POS GOLDEN MARKET Z1R5F,M097,Golden Market,20002,seen_test,char_tfidf_nozip,M097,1,0.98627,0.7335
+SQ * GOL MAR ME4PO,M097,Golden Market,20002,seen_test,rule,,0,0.0,0.0168
+SQ * GOL MAR ME4PO,M097,Golden Market,20002,seen_test,char_tfidf,M097,1,0.3544,0.5895
+SQ * GOL MAR ME4PO,M097,Golden Market,20002,seen_test,char_tfidf_nozip,M115,0,0.43561,0.6738
+POS GLDN MRKT I3MSD,M097,Golden Market,20002,seen_test,rule,,0,0.0,0.0151
+POS GLDN MRKT I3MSD,M097,Golden Market,20002,seen_test,char_tfidf,M097,1,0.36163,0.7402
+POS GLDN MRKT I3MSD,M097,Golden Market,20002,seen_test,char_tfidf_nozip,M097,1,0.36163,0.8838
+GOLDENMARKET ZOWI1,M097,Golden Market,20002,seen_test,rule,,0,0.0,0.0172
+GOLDENMARKET ZOWI1,M097,Golden Market,20002,seen_test,char_tfidf,M097,1,0.76983,0.736
+GOLDENMARKET ZOWI1,M097,Golden Market,20002,seen_test,char_tfidf_nozip,M097,1,0.76983,0.5849
+SQ * GOLDEN PHARMACY 52OHK,M098,Golden Pharmacy,30003,seen_test,rule,M098,1,1.0,0.0161
+SQ * GOLDEN PHARMACY 52OHK,M098,Golden Pharmacy,30003,seen_test,char_tfidf,M098,1,1.0,0.5902
+SQ * GOLDEN PHARMACY 52OHK,M098,Golden Pharmacy,30003,seen_test,char_tfidf_nozip,M098,1,1.0,0.5203
+GOL PHAR TOZ5S,M098,Golden Pharmacy,30003,seen_test,rule,,0,0.0,0.0131
+GOL PHAR TOZ5S,M098,Golden Pharmacy,30003,seen_test,char_tfidf,M098,1,0.38678,0.5592
+GOL PHAR TOZ5S,M098,Golden Pharmacy,30003,seen_test,char_tfidf_nozip,M098,1,0.38678,0.6036
+TST* GLDN PHRMCY KDTS1,M098,Golden Pharmacy,30003,seen_test,rule,,0,0.0,0.014
+TST* GLDN PHRMCY KDTS1,M098,Golden Pharmacy,30003,seen_test,char_tfidf,M098,1,0.45638,0.4804
+TST* GLDN PHRMCY KDTS1,M098,Golden Pharmacy,30003,seen_test,char_tfidf_nozip,M098,1,0.45638,0.6063
+POS GOLDENPHARMACY A6TJ3,M098,Golden Pharmacy,30003,seen_test,rule,,0,0.0,0.0145
+POS GOLDENPHARMACY A6TJ3,M098,Golden Pharmacy,30003,seen_test,char_tfidf,M098,1,0.84799,0.5769
+POS GOLDENPHARMACY A6TJ3,M098,Golden Pharmacy,30003,seen_test,char_tfidf_nozip,M098,1,0.84799,0.6928
+CARD GOLDEN EXPRESS RPP7R,M099,Golden Express,40004,seen_test,rule,M099,1,1.0,0.0173
+CARD GOLDEN EXPRESS RPP7R,M099,Golden Express,40004,seen_test,char_tfidf,M099,1,0.96953,0.6013
+CARD GOLDEN EXPRESS RPP7R,M099,Golden Express,40004,seen_test,char_tfidf_nozip,M099,1,0.96953,0.7872
+GOL EXP 3FEZE,M099,Golden Express,40004,seen_test,rule,,0,0.0,0.0155
+GOL EXP 3FEZE,M099,Golden Express,40004,seen_test,char_tfidf,M099,1,0.45358,0.6947
+GOL EXP 3FEZE,M099,Golden Express,40004,seen_test,char_tfidf_nozip,M099,1,0.45358,0.6364
+GLDN XPRSS 5EHR0,M099,Golden Express,40004,seen_test,rule,,0,0.0,0.0154
+GLDN XPRSS 5EHR0,M099,Golden Express,40004,seen_test,char_tfidf,M099,1,0.36346,0.7936
+GLDN XPRSS 5EHR0,M099,Golden Express,40004,seen_test,char_tfidf_nozip,M099,1,0.36346,1.042
+GOLDENEXPRESS N8VOE,M099,Golden Express,40004,seen_test,rule,,0,0.0,0.0485
+GOLDENEXPRESS N8VOE,M099,Golden Express,40004,seen_test,char_tfidf,M099,1,0.82736,0.7281
+GOLDENEXPRESS N8VOE,M099,Golden Express,40004,seen_test,char_tfidf_nozip,M099,1,0.82736,0.7212
+SQ * GOLDEN BOOKS ZU2ZU,M100,Golden Books,50005,seen_test,rule,M100,1,1.0,0.0164
+SQ * GOLDEN BOOKS ZU2ZU,M100,Golden Books,50005,seen_test,char_tfidf,M100,1,1.0,1.1566
+SQ * GOLDEN BOOKS ZU2ZU,M100,Golden Books,50005,seen_test,char_tfidf_nozip,M100,1,1.0,0.9922
+GOL BO XD8T1,M100,Golden Books,50005,seen_test,rule,,0,0.0,0.0174
+GOL BO XD8T1,M100,Golden Books,50005,seen_test,char_tfidf,M100,1,0.38842,0.8046
+GOL BO XD8T1,M100,Golden Books,50005,seen_test,char_tfidf_nozip,M100,1,0.38842,1.5123
+GLDN BKS S1SAX,M100,Golden Books,50005,seen_test,rule,,0,0.0,0.0169
+GLDN BKS S1SAX,M100,Golden Books,50005,seen_test,char_tfidf,M100,1,0.40116,1.1926
+GLDN BKS S1SAX,M100,Golden Books,50005,seen_test,char_tfidf_nozip,M100,1,0.40116,0.6101
+GOLDENBOOKS GA2IZ,M100,Golden Books,50005,seen_test,rule,,0,0.0,0.0161
+GOLDENBOOKS GA2IZ,M100,Golden Books,50005,seen_test,char_tfidf,M100,1,0.82013,0.6777
+GOLDENBOOKS GA2IZ,M100,Golden Books,50005,seen_test,char_tfidf_nozip,M100,1,0.82013,0.5825
+TST* GOLDEN TRAVEL J8YIT,M101,Golden Travel,60006,seen_test,rule,M101,1,1.0,0.0151
+TST* GOLDEN TRAVEL J8YIT,M101,Golden Travel,60006,seen_test,char_tfidf,M101,1,0.96298,0.4869
+TST* GOLDEN TRAVEL J8YIT,M101,Golden Travel,60006,seen_test,char_tfidf_nozip,M101,1,0.96298,0.7658
+TST* GOL TRA KODWH,M101,Golden Travel,60006,seen_test,rule,,0,0.0,0.0165
+TST* GOL TRA KODWH,M101,Golden Travel,60006,seen_test,char_tfidf,M101,1,0.44841,1.276
+TST* GOL TRA KODWH,M101,Golden Travel,60006,seen_test,char_tfidf_nozip,M101,1,0.44841,1.3037
+GLDN TRVL N92TP,M101,Golden Travel,60006,seen_test,rule,,0,0.0,0.0186
+GLDN TRVL N92TP,M101,Golden Travel,60006,seen_test,char_tfidf,M101,1,0.46962,0.9861
+GLDN TRVL N92TP,M101,Golden Travel,60006,seen_test,char_tfidf_nozip,M101,1,0.46962,0.9296
+TST* GOLDENTRAVEL QAQ3K,M101,Golden Travel,60006,seen_test,rule,,0,0.0,0.0179
+TST* GOLDENTRAVEL QAQ3K,M101,Golden Travel,60006,seen_test,char_tfidf,M101,1,0.80837,0.7399
+TST* GOLDENTRAVEL QAQ3K,M101,Golden Travel,60006,seen_test,char_tfidf_nozip,M101,1,0.80837,1.5142
+CARD GREEN CAFE A7RV4,M102,Green Cafe,20002,unseen_test,rule,M102,1,1.0,0.0214
+CARD GREEN CAFE A7RV4,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.95011,1.6694
+CARD GREEN CAFE A7RV4,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.95011,0.845
+TST* GR CA 94H4K,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0177
+TST* GR CA 94H4K,M102,Green Cafe,20002,unseen_test,char_tfidf,M006,0,0.36114,0.7484
+TST* GR CA 94H4K,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M030,0,0.38845,0.7089
+TST* GRN CF 0UKOE,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0168
+TST* GRN CF 0UKOE,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.36894,0.6597
+TST* GRN CF 0UKOE,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.36894,0.8042
+POS GREENCAFE 095HS,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0162
+POS GREENCAFE 095HS,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.75099,0.6617
+POS GREENCAFE 095HS,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.75099,0.6127
+POS GREEN CAFE 58W9Z,M102,Green Cafe,20002,unseen_test,rule,M102,1,1.0,0.0146
+POS GREEN CAFE 58W9Z,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.98847,0.7457
+POS GREEN CAFE 58W9Z,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.98847,0.5527
+SQ * GR CA I9MQV,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0145
+SQ * GR CA I9MQV,M102,Green Cafe,20002,unseen_test,char_tfidf,M006,0,0.39659,0.5618
+SQ * GR CA I9MQV,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M030,0,0.42659,1.4681
+SQ * GRN CF 6E7VA,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0179
+SQ * GRN CF 6E7VA,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.42011,0.7375
+SQ * GRN CF 6E7VA,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.42011,0.8244
+GREENCAFE YO6Z1,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0167
+GREENCAFE YO6Z1,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.75099,0.7902
+GREENCAFE YO6Z1,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.75099,0.7534
+CARD GREEN CAFE C5XT6,M102,Green Cafe,20002,unseen_test,rule,M102,1,1.0,0.0161
+CARD GREEN CAFE C5XT6,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.92045,0.7235
+CARD GREEN CAFE C5XT6,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.92045,0.8256
+TST* GR CA YM33M,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0172
+TST* GR CA YM33M,M102,Green Cafe,20002,unseen_test,char_tfidf,M006,0,0.36114,1.2418
+TST* GR CA YM33M,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M030,0,0.38845,0.751
+TST* GRN CF 439EN,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.0176
+TST* GRN CF 439EN,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.41392,1.1666
+TST* GRN CF 439EN,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.41392,0.6671
+POS GREENCAFE QHAK7,M102,Green Cafe,20002,unseen_test,rule,,0,0.0,0.2707
+POS GREENCAFE QHAK7,M102,Green Cafe,20002,unseen_test,char_tfidf,M102,1,0.70863,0.8455
+POS GREENCAFE QHAK7,M102,Green Cafe,20002,unseen_test,char_tfidf_nozip,M102,1,0.70863,0.6899
+POS GREEN MARKET QN15I,M103,Green Market,30003,seen_test,rule,M103,1,1.0,0.0175
+POS GREEN MARKET QN15I,M103,Green Market,30003,seen_test,char_tfidf,M103,1,0.98406,1.0362
+POS GREEN MARKET QN15I,M103,Green Market,30003,seen_test,char_tfidf_nozip,M103,1,0.98406,0.6123
+GR MAR 7TLOM,M103,Green Market,30003,seen_test,rule,,0,0.0,0.0167
+GR MAR 7TLOM,M103,Green Market,30003,seen_test,char_tfidf,M007,0,0.39129,0.6728
+GR MAR 7TLOM,M103,Green Market,30003,seen_test,char_tfidf_nozip,M115,0,0.45699,1.0425
+TST* GRN MRKT 39IY8,M103,Green Market,30003,seen_test,rule,,0,0.0,0.0433
+TST* GRN MRKT 39IY8,M103,Green Market,30003,seen_test,char_tfidf,M103,1,0.35373,0.5972
+TST* GRN MRKT 39IY8,M103,Green Market,30003,seen_test,char_tfidf_nozip,M103,1,0.35373,0.5119
+CARD GREENMARKET HLCWB,M103,Green Market,30003,seen_test,rule,,0,0.0,0.012
+CARD GREENMARKET HLCWB,M103,Green Market,30003,seen_test,char_tfidf,M103,1,0.73513,1.2164
+CARD GREENMARKET HLCWB,M103,Green Market,30003,seen_test,char_tfidf_nozip,M103,1,0.73513,1.0541
+SQ * GREEN PHARMACY QLGDV,M104,Green Pharmacy,40004,seen_test,rule,M104,1,1.0,0.0171
+SQ * GREEN PHARMACY QLGDV,M104,Green Pharmacy,40004,seen_test,char_tfidf,M104,1,1.0,0.6392
+SQ * GREEN PHARMACY QLGDV,M104,Green Pharmacy,40004,seen_test,char_tfidf_nozip,M104,1,1.0,1.6212
+POS GR PHAR V46ES,M104,Green Pharmacy,40004,seen_test,rule,,0,0.0,0.0174
+POS GR PHAR V46ES,M104,Green Pharmacy,40004,seen_test,char_tfidf,M008,0,0.48807,0.6412
+POS GR PHAR V46ES,M104,Green Pharmacy,40004,seen_test,char_tfidf_nozip,M116,0,0.5084,0.5929
+SQ * GRN PHRMCY P0QI2,M104,Green Pharmacy,40004,seen_test,rule,,0,0.0,0.0152
+SQ * GRN PHRMCY P0QI2,M104,Green Pharmacy,40004,seen_test,char_tfidf,M104,1,0.50827,1.2981
+SQ * GRN PHRMCY P0QI2,M104,Green Pharmacy,40004,seen_test,char_tfidf_nozip,M104,1,0.50827,0.8119
+GREENPHARMACY EVSXM,M104,Green Pharmacy,40004,seen_test,rule,,0,0.0,0.0145
+GREENPHARMACY EVSXM,M104,Green Pharmacy,40004,seen_test,char_tfidf,M104,1,0.81123,0.5876
+GREENPHARMACY EVSXM,M104,Green Pharmacy,40004,seen_test,char_tfidf_nozip,M104,1,0.81123,0.8964
+GREEN EXPRESS CBEKG,M105,Green Express,50005,seen_test,rule,M105,1,1.0,0.016
+GREEN EXPRESS CBEKG,M105,Green Express,50005,seen_test,char_tfidf,M105,1,0.97051,0.7293
+GREEN EXPRESS CBEKG,M105,Green Express,50005,seen_test,char_tfidf_nozip,M105,1,0.97051,0.6667
+TST* GR EXP 6M9HK,M105,Green Express,50005,seen_test,rule,,0,0.0,0.0164
+TST* GR EXP 6M9HK,M105,Green Express,50005,seen_test,char_tfidf,M009,0,0.40475,1.2727
+TST* GR EXP 6M9HK,M105,Green Express,50005,seen_test,char_tfidf_nozip,M033,0,0.42906,0.7304
+SQ * GRN XPRSS 5ZMTG,M105,Green Express,50005,seen_test,rule,,0,0.0,0.0168
+SQ * GRN XPRSS 5ZMTG,M105,Green Express,50005,seen_test,char_tfidf,M105,1,0.38295,0.7973
+SQ * GRN XPRSS 5ZMTG,M105,Green Express,50005,seen_test,char_tfidf_nozip,M105,1,0.38295,2.0534
+SQ * GREENEXPRESS GJD3E,M105,Green Express,50005,seen_test,rule,,0,0.0,0.1024
+SQ * GREENEXPRESS GJD3E,M105,Green Express,50005,seen_test,char_tfidf,M105,1,0.80619,0.8436
+SQ * GREENEXPRESS GJD3E,M105,Green Express,50005,seen_test,char_tfidf_nozip,M105,1,0.80619,0.7054
+TST* GREEN BOOKS MHQNN,M106,Green Books,60006,unseen_test,rule,M106,1,1.0,0.0161
+TST* GREEN BOOKS MHQNN,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,0.96516,0.6242
+TST* GREEN BOOKS MHQNN,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,0.96516,0.5562
+SQ * GR BO 79955,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.0136
+SQ * GR BO 79955,M106,Green Books,60006,unseen_test,char_tfidf,M010,0,0.3755,0.6142
+SQ * GR BO 79955,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M010,0,0.3755,0.8043
+POS GRN BKS E5EGT,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.0167
+POS GRN BKS E5EGT,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,0.40851,0.571
+POS GRN BKS E5EGT,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,0.40851,0.5811
+GREENBOOKS LPW71,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.0994
+GREENBOOKS LPW71,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,0.78474,0.5747
+GREENBOOKS LPW71,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,0.78474,0.5343
+POS GREEN BOOKS GT2LB,M106,Green Books,60006,unseen_test,rule,M106,1,1.0,0.0122
+POS GREEN BOOKS GT2LB,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,1.0,0.471
+POS GREEN BOOKS GT2LB,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,1.0,0.8784
+SQ * GR BO 5485H,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.016
+SQ * GR BO 5485H,M106,Green Books,60006,unseen_test,char_tfidf,M010,0,0.3755,0.559
+SQ * GR BO 5485H,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M010,0,0.3755,0.5221
+GRN BKS 22WGN,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.0436
+GRN BKS 22WGN,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,0.43456,0.5438
+GRN BKS 22WGN,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,0.43456,0.5626
+CARD GREENBOOKS NSGZS,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.0121
+CARD GREENBOOKS NSGZS,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,0.73592,0.6606
+CARD GREENBOOKS NSGZS,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,0.73592,1.0293
+GREEN BOOKS ZRJO7,M106,Green Books,60006,unseen_test,rule,M106,1,1.0,0.0155
+GREEN BOOKS ZRJO7,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,1.0,0.5969
+GREEN BOOKS ZRJO7,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,1.0,0.5917
+TST* GR BO XH6QI,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.0143
+TST* GR BO XH6QI,M106,Green Books,60006,unseen_test,char_tfidf,M010,0,0.34669,0.6541
+TST* GR BO XH6QI,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M010,0,0.34669,0.5684
+GRN BKS L5U7N,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.014
+GRN BKS L5U7N,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,0.43456,0.7497
+GRN BKS L5U7N,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,0.43456,0.6031
+SQ * GREENBOOKS D1KSI,M106,Green Books,60006,unseen_test,rule,,0,0.0,0.0166
+SQ * GREENBOOKS D1KSI,M106,Green Books,60006,unseen_test,char_tfidf,M106,1,0.74526,1.3407
+SQ * GREENBOOKS D1KSI,M106,Green Books,60006,unseen_test,char_tfidf_nozip,M106,1,0.74526,1.3074
+GREEN TRAVEL 5I0HI,M107,Green Travel,70007,seen_test,rule,M107,1,1.0,0.0169
+GREEN TRAVEL 5I0HI,M107,Green Travel,70007,seen_test,char_tfidf,M107,1,0.97797,0.9559
+GREEN TRAVEL 5I0HI,M107,Green Travel,70007,seen_test,char_tfidf_nozip,M107,1,0.97797,0.751
+POS GR TRA 210Q2,M107,Green Travel,70007,seen_test,rule,,0,0.0,0.017
+POS GR TRA 210Q2,M107,Green Travel,70007,seen_test,char_tfidf,M011,0,0.44754,1.1879
+POS GR TRA 210Q2,M107,Green Travel,70007,seen_test,char_tfidf_nozip,M035,0,0.46776,0.8042
+GRN TRVL 4P7PP,M107,Green Travel,70007,seen_test,rule,,0,0.0,0.0166
+GRN TRVL 4P7PP,M107,Green Travel,70007,seen_test,char_tfidf,M107,1,0.50632,2.6332
+GRN TRVL 4P7PP,M107,Green Travel,70007,seen_test,char_tfidf_nozip,M107,1,0.50632,2.5219
+CARD GREENTRAVEL BF5L0,M107,Green Travel,70007,seen_test,rule,,0,0.0,0.0171
+CARD GREENTRAVEL BF5L0,M107,Green Travel,70007,seen_test,char_tfidf,M107,1,0.74301,0.9485
+CARD GREENTRAVEL BF5L0,M107,Green Travel,70007,seen_test,char_tfidf_nozip,M107,1,0.74301,0.6015
+CARD STONE CAFE O9EP0,M108,Stone Cafe,30003,seen_test,rule,M108,1,1.0,0.015
+CARD STONE CAFE O9EP0,M108,Stone Cafe,30003,seen_test,char_tfidf,M108,1,0.95328,0.7697
+CARD STONE CAFE O9EP0,M108,Stone Cafe,30003,seen_test,char_tfidf_nozip,M108,1,0.95328,0.641
+CARD ST CA 85EHP,M108,Stone Cafe,30003,seen_test,rule,,0,0.0,0.0168
+CARD ST CA 85EHP,M108,Stone Cafe,30003,seen_test,char_tfidf,M012,0,0.38985,0.5422
+CARD ST CA 85EHP,M108,Stone Cafe,30003,seen_test,char_tfidf_nozip,M084,0,0.39227,0.6936
+CARD STN CF FULHZ,M108,Stone Cafe,30003,seen_test,rule,,0,0.0,0.013
+CARD STN CF FULHZ,M108,Stone Cafe,30003,seen_test,char_tfidf,M108,1,0.20358,0.5423
+CARD STN CF FULHZ,M108,Stone Cafe,30003,seen_test,char_tfidf_nozip,M102,0,0.29179,0.5067
+TST* STONECAFE JAFCO,M108,Stone Cafe,30003,seen_test,rule,,0,0.0,0.0126
+TST* STONECAFE JAFCO,M108,Stone Cafe,30003,seen_test,char_tfidf,M108,1,0.76338,0.609
+TST* STONECAFE JAFCO,M108,Stone Cafe,30003,seen_test,char_tfidf_nozip,M108,1,0.76338,1.2272
+CARD STONE MARKET AWYQM,M109,Stone Market,40004,seen_test,rule,M109,1,1.0,0.0152
+CARD STONE MARKET AWYQM,M109,Stone Market,40004,seen_test,char_tfidf,M109,1,0.94928,0.6855
+CARD STONE MARKET AWYQM,M109,Stone Market,40004,seen_test,char_tfidf_nozip,M109,1,0.94928,0.7209
+POS ST MAR 4OAE7,M109,Stone Market,40004,seen_test,rule,,0,0.0,0.0166
+POS ST MAR 4OAE7,M109,Stone Market,40004,seen_test,char_tfidf,M013,0,0.39725,0.6196
+POS ST MAR 4OAE7,M109,Stone Market,40004,seen_test,char_tfidf_nozip,M085,0,0.39948,0.6893
+CARD STN MRKT YQQCX,M109,Stone Market,40004,seen_test,rule,,0,0.0,0.0149
+CARD STN MRKT YQQCX,M109,Stone Market,40004,seen_test,char_tfidf,M109,1,0.1915,0.8786
+CARD STN MRKT YQQCX,M109,Stone Market,40004,seen_test,char_tfidf_nozip,M103,0,0.26611,0.6501
+SQ * STONEMARKET F34GA,M109,Stone Market,40004,seen_test,rule,,0,0.0,0.0169
+SQ * STONEMARKET F34GA,M109,Stone Market,40004,seen_test,char_tfidf,M109,1,0.7892,0.8323
+SQ * STONEMARKET F34GA,M109,Stone Market,40004,seen_test,char_tfidf_nozip,M109,1,0.7892,0.7059
+CARD STONE PHARMACY MGOLO,M110,Stone Pharmacy,50005,seen_test,rule,M110,1,1.0,0.0142
+CARD STONE PHARMACY MGOLO,M110,Stone Pharmacy,50005,seen_test,char_tfidf,M110,1,0.89524,0.7338
+CARD STONE PHARMACY MGOLO,M110,Stone Pharmacy,50005,seen_test,char_tfidf_nozip,M110,1,0.89524,0.8733
+TST* ST PHAR HXKWB,M110,Stone Pharmacy,50005,seen_test,rule,,0,0.0,0.0164
+TST* ST PHAR HXKWB,M110,Stone Pharmacy,50005,seen_test,char_tfidf,M014,0,0.40253,2.4848
+TST* ST PHAR HXKWB,M110,Stone Pharmacy,50005,seen_test,char_tfidf_nozip,M086,0,0.40457,1.8231
+STN PHRMCY O1R9Z,M110,Stone Pharmacy,50005,seen_test,rule,,0,0.0,0.0175
+STN PHRMCY O1R9Z,M110,Stone Pharmacy,50005,seen_test,char_tfidf,M110,1,0.27541,0.83
+STN PHRMCY O1R9Z,M110,Stone Pharmacy,50005,seen_test,char_tfidf_nozip,M104,0,0.44562,0.7708
+TST* STONEPHARMACY G8V9Z,M110,Stone Pharmacy,50005,seen_test,rule,,0,0.0,0.0187
+TST* STONEPHARMACY G8V9Z,M110,Stone Pharmacy,50005,seen_test,char_tfidf,M110,1,0.81429,0.7111
+TST* STONEPHARMACY G8V9Z,M110,Stone Pharmacy,50005,seen_test,char_tfidf_nozip,M110,1,0.81429,1.2584
+CARD STONE EXPRESS LW5L4,M111,Stone Express,60006,unseen_test,rule,M111,1,1.0,0.0175
+CARD STONE EXPRESS LW5L4,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.96546,0.9681
+CARD STONE EXPRESS LW5L4,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.96546,1.0388
+TST* ST EXP CA6QS,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0167
+TST* ST EXP CA6QS,M111,Stone Express,60006,unseen_test,char_tfidf,M015,0,0.36027,0.971
+TST* ST EXP CA6QS,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M087,0,0.36215,0.8835
+SQ * STN XPRSS SZAA1,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0178
+SQ * STN XPRSS SZAA1,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.32894,0.6243
+SQ * STN XPRSS SZAA1,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.32894,1.0413
+POS STONEEXPRESS L01WC,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0177
+POS STONEEXPRESS L01WC,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.80255,0.9028
+POS STONEEXPRESS L01WC,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.80255,0.6589
+STONE EXPRESS RHNXI,M111,Stone Express,60006,unseen_test,rule,M111,1,1.0,0.0143
+STONE EXPRESS RHNXI,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,1.0,0.7991
+STONE EXPRESS RHNXI,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,1.0,1.5081
+SQ * ST EXP 9P5EL,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0182
+SQ * ST EXP 9P5EL,M111,Stone Express,60006,unseen_test,char_tfidf,M015,0,0.43933,0.6275
+SQ * ST EXP 9P5EL,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M087,0,0.44163,0.7392
+POS STN XPRSS S9XKA,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0166
+POS STN XPRSS S9XKA,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.32894,2.7311
+POS STN XPRSS S9XKA,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.32894,1.3003
+TST* STONEEXPRESS MHB79,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0181
+TST* STONEEXPRESS MHB79,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.77661,2.0322
+TST* STONEEXPRESS MHB79,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.77661,0.6613
+CARD STONE EXPRESS VNLPA,M111,Stone Express,60006,unseen_test,rule,M111,1,1.0,0.0145
+CARD STONE EXPRESS VNLPA,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.96546,0.5832
+CARD STONE EXPRESS VNLPA,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.96546,0.8123
+SQ * ST EXP CGWFH,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0167
+SQ * ST EXP CGWFH,M111,Stone Express,60006,unseen_test,char_tfidf,M015,0,0.43933,0.9614
+SQ * ST EXP CGWFH,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M087,0,0.44163,0.8554
+CARD STN XPRSS GT2HS,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0182
+CARD STN XPRSS GT2HS,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.27009,1.1628
+CARD STN XPRSS GT2HS,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.27009,1.4134
+TST* STONEEXPRESS 0LZIG,M111,Stone Express,60006,unseen_test,rule,,0,0.0,0.0176
+TST* STONEEXPRESS 0LZIG,M111,Stone Express,60006,unseen_test,char_tfidf,M111,1,0.76764,0.6852
+TST* STONEEXPRESS 0LZIG,M111,Stone Express,60006,unseen_test,char_tfidf_nozip,M111,1,0.76764,1.0936
+CARD STONE BOOKS 59E7F,M112,Stone Books,70007,seen_test,rule,M112,1,1.0,0.018
+CARD STONE BOOKS 59E7F,M112,Stone Books,70007,seen_test,char_tfidf,M112,1,0.96065,0.6756
+CARD STONE BOOKS 59E7F,M112,Stone Books,70007,seen_test,char_tfidf_nozip,M112,1,0.96065,0.5593
+POS ST BO 811MZ,M112,Stone Books,70007,seen_test,rule,,0,0.0,0.0152
+POS ST BO 811MZ,M112,Stone Books,70007,seen_test,char_tfidf,M016,0,0.38088,1.022
+POS ST BO 811MZ,M112,Stone Books,70007,seen_test,char_tfidf_nozip,M088,0,0.38311,0.6633
+SQ * STN BKS ZX70I,M112,Stone Books,70007,seen_test,rule,,0,0.0,0.0158
+SQ * STN BKS ZX70I,M112,Stone Books,70007,seen_test,char_tfidf,M112,1,0.22516,0.6612
+SQ * STN BKS ZX70I,M112,Stone Books,70007,seen_test,char_tfidf_nozip,M106,0,0.32261,0.7363
+TST* STONEBOOKS 7NZBX,M112,Stone Books,70007,seen_test,rule,,0,0.0,0.0884
+TST* STONEBOOKS 7NZBX,M112,Stone Books,70007,seen_test,char_tfidf,M112,1,0.77502,0.7161
+TST* STONEBOOKS 7NZBX,M112,Stone Books,70007,seen_test,char_tfidf_nozip,M112,1,0.77502,0.8363
+TST* STONE TRAVEL HG8Q3,M113,Stone Travel,80008,seen_test,rule,M113,1,1.0,0.017
+TST* STONE TRAVEL HG8Q3,M113,Stone Travel,80008,seen_test,char_tfidf,M113,1,0.98084,1.1128
+TST* STONE TRAVEL HG8Q3,M113,Stone Travel,80008,seen_test,char_tfidf_nozip,M113,1,0.98084,0.7309
+CARD ST TRA H03G9,M113,Stone Travel,80008,seen_test,rule,,0,0.0,0.0168
+CARD ST TRA H03G9,M113,Stone Travel,80008,seen_test,char_tfidf,M017,0,0.4194,0.7967
+CARD ST TRA H03G9,M113,Stone Travel,80008,seen_test,char_tfidf_nozip,M089,0,0.42173,0.6093
+SQ * STN TRVL P6DWC,M113,Stone Travel,80008,seen_test,rule,,0,0.0,0.0163
+SQ * STN TRVL P6DWC,M113,Stone Travel,80008,seen_test,char_tfidf,M113,1,0.21056,1.0216
+SQ * STN TRVL P6DWC,M113,Stone Travel,80008,seen_test,char_tfidf_nozip,M107,0,0.39866,0.5739
+SQ * STONETRAVEL NJMVR,M113,Stone Travel,80008,seen_test,rule,,0,0.0,0.0158
+SQ * STONETRAVEL NJMVR,M113,Stone Travel,80008,seen_test,char_tfidf,M113,1,0.77517,0.7182
+SQ * STONETRAVEL NJMVR,M113,Stone Travel,80008,seen_test,char_tfidf_nozip,M113,1,0.77517,0.8658
+CARD CLEAR CAFE AMB3L,M114,Clear Cafe,40004,seen_test,rule,M114,1,1.0,0.0164
+CARD CLEAR CAFE AMB3L,M114,Clear Cafe,40004,seen_test,char_tfidf,M114,1,0.85838,0.5817
+CARD CLEAR CAFE AMB3L,M114,Clear Cafe,40004,seen_test,char_tfidf_nozip,M114,1,0.85838,0.7697
+CARD CL CA IR02M,M114,Clear Cafe,40004,seen_test,rule,,0,0.0,0.0175
+CARD CL CA IR02M,M114,Clear Cafe,40004,seen_test,char_tfidf,M114,1,0.30373,0.6104
+CARD CL CA IR02M,M114,Clear Cafe,40004,seen_test,char_tfidf_nozip,M036,0,0.36694,0.5019
+TST* CLR CF 9460K,M114,Clear Cafe,40004,seen_test,rule,,0,0.0,0.0133
+TST* CLR CF 9460K,M114,Clear Cafe,40004,seen_test,char_tfidf,M114,1,0.33986,0.5241
+TST* CLR CF 9460K,M114,Clear Cafe,40004,seen_test,char_tfidf_nozip,M114,1,0.33986,0.4905
+SQ * CLEARCAFE Z552Z,M114,Clear Cafe,40004,seen_test,rule,,0,0.0,0.0131
+SQ * CLEARCAFE Z552Z,M114,Clear Cafe,40004,seen_test,char_tfidf,M114,1,0.75259,0.6318
+SQ * CLEARCAFE Z552Z,M114,Clear Cafe,40004,seen_test,char_tfidf_nozip,M114,1,0.75259,0.6952
+POS CLEAR MARKET D070E,M115,Clear Market,50005,seen_test,rule,M115,1,1.0,0.0168
+POS CLEAR MARKET D070E,M115,Clear Market,50005,seen_test,char_tfidf,M115,1,0.9722,0.6838
+POS CLEAR MARKET D070E,M115,Clear Market,50005,seen_test,char_tfidf_nozip,M115,1,0.9722,0.6386
+CL MAR ELN0L,M115,Clear Market,50005,seen_test,rule,,0,0.0,0.0168
+CL MAR ELN0L,M115,Clear Market,50005,seen_test,char_tfidf,M115,1,0.36806,0.5477
+CL MAR ELN0L,M115,Clear Market,50005,seen_test,char_tfidf_nozip,M117,0,0.3891,0.5116
+TST* CLR MRKT T49LN,M115,Clear Market,50005,seen_test,rule,,0,0.0,0.0135
+TST* CLR MRKT T49LN,M115,Clear Market,50005,seen_test,char_tfidf,M115,1,0.26572,0.6405
+TST* CLR MRKT T49LN,M115,Clear Market,50005,seen_test,char_tfidf_nozip,M115,1,0.26572,0.5183
+CARD CLEARMARKET SVHOT,M115,Clear Market,50005,seen_test,rule,,0,0.0,0.0119
+CARD CLEARMARKET SVHOT,M115,Clear Market,50005,seen_test,char_tfidf,M115,1,0.67542,0.745
+CARD CLEARMARKET SVHOT,M115,Clear Market,50005,seen_test,char_tfidf_nozip,M115,1,0.67542,0.9837
+TST* CLEAR PHARMACY L3KHY,M116,Clear Pharmacy,60006,unseen_test,rule,M116,1,1.0,0.0171
+TST* CLEAR PHARMACY L3KHY,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.96986,0.6824
+TST* CLEAR PHARMACY L3KHY,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.96986,0.5797
+CL PHAR VFX2Z,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0144
+CL PHAR VFX2Z,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.52678,0.6607
+CL PHAR VFX2Z,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.52678,0.5716
+CLR PHRMCY LSYJ4,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0502
+CLR PHRMCY LSYJ4,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.49545,0.6334
+CLR PHRMCY LSYJ4,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.49545,0.5983
+POS CLEARPHARMACY R3RZN,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0146
+POS CLEARPHARMACY R3RZN,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.82758,0.5309
+POS CLEARPHARMACY R3RZN,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.82758,0.5118
+SQ * CLEAR PHARMACY FZ47I,M116,Clear Pharmacy,60006,unseen_test,rule,M116,1,1.0,0.0131
+SQ * CLEAR PHARMACY FZ47I,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.9895,0.5614
+SQ * CLEAR PHARMACY FZ47I,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.9895,0.5853
+TST* CL PHAR 7140K,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0147
+TST* CL PHAR 7140K,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.47225,0.558
+TST* CL PHAR 7140K,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.47225,0.6487
+CARD CLR PHRMCY 9TMY9,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0161
+CARD CLR PHRMCY 9TMY9,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.41134,0.5567
+CARD CLR PHRMCY 9TMY9,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.41134,0.5357
+CLEARPHARMACY OTKZH,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0118
+CLEARPHARMACY OTKZH,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.84,0.5341
+CLEARPHARMACY OTKZH,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.84,0.5603
+POS CLEAR PHARMACY OE1U2,M116,Clear Pharmacy,60006,unseen_test,rule,M116,1,1.0,0.013
+POS CLEAR PHARMACY OE1U2,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.9895,0.5119
+POS CLEAR PHARMACY OE1U2,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.9895,0.5478
+TST* CL PHAR QFEZK,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0127
+TST* CL PHAR QFEZK,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.45731,0.7451
+TST* CL PHAR QFEZK,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.45731,0.5729
+CLR PHRMCY H2HXN,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.0149
+CLR PHRMCY H2HXN,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.49545,0.8359
+CLR PHRMCY H2HXN,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.49545,0.6672
+TST* CLEARPHARMACY D24N9,M116,Clear Pharmacy,60006,unseen_test,rule,,0,0.0,0.017
+TST* CLEARPHARMACY D24N9,M116,Clear Pharmacy,60006,unseen_test,char_tfidf,M116,1,0.80477,1.3995
+TST* CLEARPHARMACY D24N9,M116,Clear Pharmacy,60006,unseen_test,char_tfidf_nozip,M116,1,0.80477,0.7728
+CLEAR EXPRESS 7D9GB,M117,Clear Express,70007,unseen_test,rule,M117,1,1.0,0.0171
+CLEAR EXPRESS 7D9GB,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,1.0,0.5139
+CLEAR EXPRESS 7D9GB,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,1.0,0.7109
+SQ * CL EXP XV8WO,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0154
+SQ * CL EXP XV8WO,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.40005,0.5573
+SQ * CL EXP XV8WO,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.40005,0.5571
+CARD CLR XPRSS EOKVG,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0139
+CARD CLR XPRSS EOKVG,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.29805,0.5991
+CARD CLR XPRSS EOKVG,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.29805,0.8366
+CARD CLEAREXPRESS 19YDQ,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0172
+CARD CLEAREXPRESS 19YDQ,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.7383,1.2516
+CARD CLEAREXPRESS 19YDQ,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.7383,0.6894
+CARD CLEAR EXPRESS JXNEC,M117,Clear Express,70007,unseen_test,rule,M117,1,1.0,0.0139
+CARD CLEAR EXPRESS JXNEC,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.91118,0.5248
+CARD CLEAR EXPRESS JXNEC,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.91118,0.7755
+CARD CL EXP X6IV9,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0153
+CARD CL EXP X6IV9,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.29988,0.5825
+CARD CL EXP X6IV9,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.29988,0.6691
+CARD CLR XPRSS J02GR,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.017
+CARD CLR XPRSS J02GR,M117,Clear Express,70007,unseen_test,char_tfidf,M036,0,0.26433,0.7272
+CARD CLR XPRSS J02GR,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M036,0,0.26433,0.7771
+CLEAREXPRESS KELZ5,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0168
+CLEAREXPRESS KELZ5,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.79497,0.5512
+CLEAREXPRESS KELZ5,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.79497,1.3338
+CLEAR EXPRESS G3AUT,M117,Clear Express,70007,unseen_test,rule,M117,1,1.0,0.0176
+CLEAR EXPRESS G3AUT,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,1.0,0.5852
+CLEAR EXPRESS G3AUT,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,1.0,0.984
+SQ * CL EXP RSVZ2,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0165
+SQ * CL EXP RSVZ2,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.40005,0.6993
+SQ * CL EXP RSVZ2,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.40005,0.6063
+TST* CLR XPRSS 1HXE5,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0166
+TST* CLR XPRSS 1HXE5,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.32084,0.7051
+TST* CLR XPRSS 1HXE5,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.32084,0.5715
+TST* CLEAREXPRESS AQLBU,M117,Clear Express,70007,unseen_test,rule,,0,0.0,0.0139
+TST* CLEAREXPRESS AQLBU,M117,Clear Express,70007,unseen_test,char_tfidf,M117,1,0.78429,0.9323
+TST* CLEAREXPRESS AQLBU,M117,Clear Express,70007,unseen_test,char_tfidf_nozip,M117,1,0.78429,1.1591
+POS CLEAR BOOKS HWJWX,M118,Clear Books,80008,seen_test,rule,M118,1,1.0,0.0149
+POS CLEAR BOOKS HWJWX,M118,Clear Books,80008,seen_test,char_tfidf,M118,1,0.98715,0.6929
+POS CLEAR BOOKS HWJWX,M118,Clear Books,80008,seen_test,char_tfidf_nozip,M118,1,0.98715,0.5512
+POS CL BO UXSF3,M118,Clear Books,80008,seen_test,rule,,0,0.0,0.013
+POS CL BO UXSF3,M118,Clear Books,80008,seen_test,char_tfidf,M118,1,0.27927,0.5375
+POS CL BO UXSF3,M118,Clear Books,80008,seen_test,char_tfidf_nozip,M118,1,0.27927,1.1331
+SQ * CLR BKS 9PAVC,M118,Clear Books,80008,seen_test,rule,,0,0.0,0.0164
+SQ * CLR BKS 9PAVC,M118,Clear Books,80008,seen_test,char_tfidf,M118,1,0.36244,0.5784
+SQ * CLR BKS 9PAVC,M118,Clear Books,80008,seen_test,char_tfidf_nozip,M118,1,0.36244,0.6763
+POS CLEARBOOKS TYOLD,M118,Clear Books,80008,seen_test,rule,,0,0.0,0.0133
+POS CLEARBOOKS TYOLD,M118,Clear Books,80008,seen_test,char_tfidf,M118,1,0.62771,0.6326
+POS CLEARBOOKS TYOLD,M118,Clear Books,80008,seen_test,char_tfidf_nozip,M118,1,0.62771,0.571
+TST* CLEAR TRAVEL 2SJP7,M119,Clear Travel,10001,seen_test,rule,M119,1,1.0,0.0145
+TST* CLEAR TRAVEL 2SJP7,M119,Clear Travel,10001,seen_test,char_tfidf,M119,1,0.9657,0.5203
+TST* CLEAR TRAVEL 2SJP7,M119,Clear Travel,10001,seen_test,char_tfidf_nozip,M119,1,0.9657,0.94
+SQ * CL TRA K48OL,M119,Clear Travel,10001,seen_test,rule,,0,0.0,0.0174
+SQ * CL TRA K48OL,M119,Clear Travel,10001,seen_test,char_tfidf,M119,1,0.37206,1.0011
+SQ * CL TRA K48OL,M119,Clear Travel,10001,seen_test,char_tfidf_nozip,M119,1,0.37206,0.6723
+SQ * CLR TRVL WCIDU,M119,Clear Travel,10001,seen_test,rule,,0,0.0,0.0161
+SQ * CLR TRVL WCIDU,M119,Clear Travel,10001,seen_test,char_tfidf,M119,1,0.41682,0.5437
+SQ * CLR TRVL WCIDU,M119,Clear Travel,10001,seen_test,char_tfidf_nozip,M119,1,0.41682,0.5781
+CARD CLEARTRAVEL 0TR58,M119,Clear Travel,10001,seen_test,rule,,0,0.0,0.0141
+CARD CLEARTRAVEL 0TR58,M119,Clear Travel,10001,seen_test,char_tfidf,M119,1,0.69917,0.675
+CARD CLEARTRAVEL 0TR58,M119,Clear Travel,10001,seen_test,char_tfidf_nozip,M119,1,0.69917,0.8085

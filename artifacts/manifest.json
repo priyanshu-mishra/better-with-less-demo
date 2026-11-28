@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-27T11:36:05.800734+00:00",
+  "mode": "lecture",
+  "difficulty": "realistic",
+  "device": "mps",
+  "seed": 42,
+  "catalog_size": 5000,
+  "unique_zips": 764,
+  "train_rows": 12950,
+  "param_counts": {
+    "prop_decoder": 1722624,
+    "prop_encdec": 1525760,
+    "prop_encoder": 11070464,
+    "cross_encoder": 1460609
+  },
+  "train_seconds": {
+    "prop_decoder": 53.99,
+    "prop_encdec": 55.39,
+    "prop_encoder": 126.32,
+    "cross_encoder": 197.4
+  },
+  "index_seconds": {
+    "bm25": 0.112,
+    "vector": 0.958
+  }
+}

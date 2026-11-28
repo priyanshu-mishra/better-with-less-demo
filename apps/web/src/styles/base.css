@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background: rgb(var(--paper));
+    color: rgb(var(--ink));
+    -webkit-text-size-adjust: 100%;
+    font-family: 'Archivo Variable', Archivo, Arial, sans-serif;
+  }
+  body {
+    margin: 0;
+    background: rgb(var(--paper));
+    color: rgb(var(--ink));
+    font-size: var(--t-body);
+    line-height: var(--lh-body);
+    font-variant-numeric: tabular-nums;
+    caret-color: rgb(var(--theme-caret));
+    text-rendering: optimizeLegibility;
+    overflow-wrap: break-word;
+  }
+  h1, h2, h3, h4, p { margin: 0; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+  :where(a, code) { overflow-wrap: anywhere; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  input, textarea, select { font: inherit; color: inherit; border-radius: 0; }
+  table { border-collapse: collapse; }
+  table.sr-only { display: block; }
+  img, svg { display: block; }
+
+  /* browser surfaces */
+  ::selection { background: rgb(var(--writer)); color: rgb(var(--navy)); }
+  :focus { outline: none; }
+  :focus-visible {
+    outline: 3px solid rgb(var(--ink));
+    outline-offset: 3px;
+  }
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  a:hover { text-decoration-color: rgb(var(--writer-ink)); }
+  * { scrollbar-width: thin; scrollbar-color: rgb(var(--ink-muted)) transparent; }
+  *::-webkit-scrollbar { width: 8px; height: 8px; }
+  *::-webkit-scrollbar-track { background: transparent; }
+  *::-webkit-scrollbar-thumb { background: rgb(var(--ink-muted)); border-radius: 0; }
+
+  /* numerals are tabular everywhere; mono sits at wdth 87.5 */
+  .font-mono { font-variation-settings: 'wdth' 87.5; font-variant-numeric: tabular-nums slashed-zero; }
+}
+
+@layer components {
+  .wdth-75 { font-variation-settings: 'wdth' 75; }
+  .wdth-100 { font-variation-settings: 'wdth' 100; }
+  .wdth-875 { font-variation-settings: 'wdth' 87.5; }
+
+  /* label type: narrow caps */
+  .label {
+    font-size: var(--t-label);
+    line-height: var(--lh-label);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-variation-settings: 'wdth' 75;
+  }
+  .figure-lg { font-size: var(--t-figure-lg); line-height: 1; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+  .figure {
+    font-size: var(--t-figure);
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+  .lowercase-sentence { text-transform: lowercase; }
+  .hatch { background-image: var(--hatch); }
+  .hatch-muted { background-image: var(--hatch-muted); }
+  .rule-b { border-bottom: var(--rule) solid rgb(var(--ink)); }
+  .rule-t { border-top: var(--rule) solid rgb(var(--ink)); }
+  .sr-only-live { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* big square slider */
+  .slider { -webkit-appearance: none; appearance: none; width: 100%; height: 32px; background: transparent; cursor: pointer; }
+  .slider::-webkit-slider-runnable-track { height: 8px; background: rgb(var(--ink)); border-radius: 0; }
+  .slider::-moz-range-track { height: 8px; background: rgb(var(--ink)); border-radius: 0; }
+  .slider::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none; width: 32px; height: 32px; margin-top: -12px;
+    background: rgb(var(--ink)); border: 3px solid rgb(var(--paper)); border-radius: 0;
+    outline: 2px solid rgb(var(--ink));
+  }
+  .slider::-moz-range-thumb {
+    width: 26px; height: 26px; background: rgb(var(--ink)); border: 3px solid rgb(var(--paper)); border-radius: 0;
+    outline: 2px solid rgb(var(--ink));
+  }
+  .slider:disabled { cursor: not-allowed; opacity: 0.4; }
+
+  /* stage wipe: a field reveal, 480 ms, skipped under reduced motion via --dwipe */
+  @keyframes wipe-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  .wipe-in { animation: wipe-in var(--dwipe) var(--ease) both; }
+  @keyframes slide-in-right { from { transform: translateX(100%); } to { transform: translateX(0); } }
+  .slide-in-right { animation: slide-in-right var(--d2) var(--ease) both; }
+
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes camera-glide {
+    from {
+      transform: translate3d(0, 14px, 0) scale(0.992);
+      opacity: 0;
+    }
+    to {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 1;
+    }
+  }
+  .camera-enter {
+    animation: camera-glide 320ms cubic-bezier(.2, 0, 0, 1) both;
+    will-change: transform, opacity;
+  }
+}
+
+/* KaTeX scripts render at 0.7x: keep them at or above the 14 px floor (outside @layer so Tailwind never purges it) */
+html .katex { font-size: max(1.21em, 28px); }
+
+@media (pointer: coarse) {
+  :where(button, [role="button"], input, select) {
+    min-block-size: 44px;
+    min-inline-size: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0ms !important; transition-duration: 0ms !important; scroll-behavior: auto !important; }
+}
