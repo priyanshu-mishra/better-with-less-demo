@@ -12,7 +12,7 @@ Read the three companion documents in this folder **before** making any architec
 ## 1. Project Context & Presentation Flow
 
 - **Workspace Root**: `/Users/priyanshum/Desktop/FSFM/NLP/course_files_export/Presentation/better_with_less_studio`
-- **Course & Presenters**: *Neural Networks (November 2026)* — **Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar**
+- **Course & Presenters**: *NLP (November 2026)* — **Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar**
 - **Attached Presentation**: `./Better-with-Less_combined.pptx` (33 slides, already drafted by the group).
 - **In-Class Order of Events**:
   1. First, the group presents their 33-slide PPTX (`Better-with-Less_combined.pptx`) to the class.

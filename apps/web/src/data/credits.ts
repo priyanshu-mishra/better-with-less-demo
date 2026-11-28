@@ -1,5 +1,5 @@
 /** Brand commitments from PRODUCT.md. Verbatim; do not paraphrase. */
-export const CREDITS_LINE = 'Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · Neural Networks Nov 2026';
+export const CREDITS_LINE = 'Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · NLP Nov 2026';
 export const PAPER_CITATION = 'Ding et al. 2025 · arXiv:2509.25803v1';
 export const PAPER_AUTHORS = [
   'Wanying Ding',

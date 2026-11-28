@@ -1,6 +1,6 @@
 # Better with Less Studio: Presenter's Guide to the Live Demo
 
-**Neural Networks (November 2026)**
+**NLP (November 2026)**
 Presenters: Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar
 
 This guide is for the live demo that follows the 33-slide PPTX. It explains what the demo shows, what each model does, how to run it, and what to say. It replicates Ding et al. (2025), *Better with Less: Small Proprietary Models Surpass Large Language Models in Financial Transaction Understanding* (JPMorgan Chase, arXiv:2509.25803v1).

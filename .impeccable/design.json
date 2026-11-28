@@ -1,0 +1,715 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T09:08:39.327189+00:00",
+  "title": "Design System: Better with Less Studio — The Programme",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "primary",
+        "displayName": "Paper",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ],
+        "cssVar": "--paper (live; rewritten by [data-field] and theatre)"
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Programme Navy",
+        "canonical": "oklch(28.5% 0.069 242.7)",
+        "tonalRamp": [
+          "#000C1A",
+          "#0D273A",
+          "#26455D",
+          "#3F6683",
+          "#6087A6",
+          "#87AAC6",
+          "#AFCEE6",
+          "#E0F1FF"
+        ],
+        "cssVar": "--ink (live; rewritten by [data-field] and theatre)"
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "canonical": "oklch(47.0% 0.023 236.2)",
+        "tonalRamp": [
+          "#060C10",
+          "#1E262C",
+          "#39444B",
+          "#56636C",
+          "#77858E",
+          "#9BA7AF",
+          "#C0CBD2",
+          "#E7F0F6"
+        ]
+      },
+      "field-sage": {
+        "role": "tertiary",
+        "displayName": "Sage",
+        "canonical": "oklch(90.6% 0.023 141.2)",
+        "tonalRamp": [
+          "#080D08",
+          "#212720",
+          "#3D453B",
+          "#5B6459",
+          "#7C867A",
+          "#9FA89D",
+          "#C4CCC2",
+          "#EAF1E9"
+        ]
+      },
+      "field-cyan": {
+        "role": "tertiary",
+        "displayName": "Cyan",
+        "canonical": "oklch(94.1% 0.090 195.7)",
+        "tonalRamp": [
+          "#000F10",
+          "#002C2C",
+          "#044C4D",
+          "#007071",
+          "#379293",
+          "#6BB4B4",
+          "#99D6D6",
+          "#C8FAF9"
+        ]
+      },
+      "field-blue": {
+        "role": "tertiary",
+        "displayName": "Drenched Blue",
+        "canonical": "oklch(47.9% 0.295 264.2)",
+        "tonalRamp": [
+          "#000038",
+          "#00007B",
+          "#001ABE",
+          "#063EFA",
+          "#4178FA",
+          "#77A2FF",
+          "#AFC9FF",
+          "#E7EFFF"
+        ]
+      },
+      "on-blue": {
+        "role": "tertiary",
+        "displayName": "White on Blue",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "on-blue-muted": {
+        "role": "tertiary",
+        "displayName": "Sage on Blue",
+        "canonical": "oklch(90.6% 0.023 141.2)",
+        "tonalRamp": [
+          "#080D08",
+          "#212720",
+          "#3D453B",
+          "#5B6459",
+          "#7C867A",
+          "#9FA89D",
+          "#C4CCC2",
+          "#EAF1E9"
+        ]
+      },
+      "writer": {
+        "role": "secondary",
+        "displayName": "Writer Orange",
+        "canonical": "oklch(72.7% 0.175 44.0)",
+        "tonalRamp": [
+          "#1F0000",
+          "#431400",
+          "#6F2900",
+          "#9F3F05",
+          "#CF5A1B",
+          "#EE8556",
+          "#FDB698",
+          "#FFE9E1"
+        ]
+      },
+      "writer-ink": {
+        "role": "secondary",
+        "displayName": "Writer Ink",
+        "canonical": "oklch(46.7% 0.132 42.7)",
+        "tonalRamp": [
+          "#200000",
+          "#441300",
+          "#6F2905",
+          "#99451E",
+          "#BF6742",
+          "#DE8E6E",
+          "#FDB69A",
+          "#FEE9E1"
+        ]
+      },
+      "translator": {
+        "role": "secondary",
+        "displayName": "Translator Lavender",
+        "canonical": "oklch(69.3% 0.150 300.6)",
+        "tonalRamp": [
+          "#120028",
+          "#2E134E",
+          "#4E2E77",
+          "#6F4AA3",
+          "#916CC9",
+          "#B293E6",
+          "#D3BCFD",
+          "#F1EBFF"
+        ]
+      },
+      "translator-ink": {
+        "role": "secondary",
+        "displayName": "Translator Ink",
+        "canonical": "oklch(44.1% 0.175 293.3)",
+        "tonalRamp": [
+          "#10002E",
+          "#2B0F58",
+          "#482B85",
+          "#6847B4",
+          "#886ADA",
+          "#A992F5",
+          "#CBBFFE",
+          "#EFECFF"
+        ]
+      },
+      "matcher": {
+        "role": "secondary",
+        "displayName": "Matcher Olive",
+        "canonical": "oklch(80.6% 0.142 113.2)",
+        "tonalRamp": [
+          "#0C0D00",
+          "#252800",
+          "#424600",
+          "#626703",
+          "#838A08",
+          "#A5AD52",
+          "#C9D085",
+          "#EEF5B7"
+        ]
+      },
+      "matcher-ink": {
+        "role": "secondary",
+        "displayName": "Matcher Ink",
+        "canonical": "oklch(46.6% 0.099 113.3)",
+        "tonalRamp": [
+          "#0C0D00",
+          "#252800",
+          "#424606",
+          "#616720",
+          "#828843",
+          "#A5AB6F",
+          "#C9CF9C",
+          "#EEF3C9"
+        ]
+      },
+      "llm": {
+        "role": "secondary",
+        "displayName": "Electric Blue",
+        "canonical": "oklch(47.9% 0.295 264.2)",
+        "tonalRamp": [
+          "#000038",
+          "#00007B",
+          "#001ABE",
+          "#063EFA",
+          "#4178FA",
+          "#77A2FF",
+          "#AFC9FF",
+          "#E7EFFF"
+        ]
+      },
+      "llm-ink": {
+        "role": "secondary",
+        "displayName": "LLM Ink",
+        "canonical": "oklch(47.9% 0.295 264.2)",
+        "tonalRamp": [
+          "#000038",
+          "#00007B",
+          "#001ABE",
+          "#063EFA",
+          "#4178FA",
+          "#77A2FF",
+          "#AFC9FF",
+          "#E7EFFF"
+        ]
+      },
+      "extension": {
+        "role": "secondary",
+        "displayName": "Extension Cyan",
+        "canonical": "oklch(94.1% 0.090 195.7)",
+        "tonalRamp": [
+          "#000F10",
+          "#002C2C",
+          "#044C4D",
+          "#007071",
+          "#379293",
+          "#6BB4B4",
+          "#99D6D6",
+          "#C8FAF9"
+        ]
+      },
+      "baseline": {
+        "role": "secondary",
+        "displayName": "Baseline Silver",
+        "canonical": "oklch(81.4% 0.015 231.3)",
+        "tonalRamp": [
+          "#080C0E",
+          "#202629",
+          "#3C4347",
+          "#5A6368",
+          "#7A8489",
+          "#9EA7AB",
+          "#C3CACF",
+          "#E9F0F3"
+        ]
+      },
+      "baseline-ink": {
+        "role": "secondary",
+        "displayName": "Baseline Ink",
+        "canonical": "oklch(47.0% 0.023 236.2)",
+        "tonalRamp": [
+          "#060C10",
+          "#1E262C",
+          "#39444B",
+          "#56636C",
+          "#77858E",
+          "#9BA7AF",
+          "#C0CBD2",
+          "#E7F0F6"
+        ]
+      },
+      "fail": {
+        "role": "tertiary",
+        "displayName": "Fail Coral",
+        "canonical": "oklch(65.1% 0.195 15.1)",
+        "tonalRamp": [
+          "#220003",
+          "#4D0013",
+          "#7F0127",
+          "#B1193E",
+          "#D9465E",
+          "#F87684",
+          "#FEB2B6",
+          "#FFE8E9"
+        ]
+      },
+      "fail-ink": {
+        "role": "tertiary",
+        "displayName": "Fail Ink",
+        "canonical": "oklch(47.2% 0.162 21.9)",
+        "tonalRamp": [
+          "#220001",
+          "#4C000B",
+          "#791720",
+          "#A63238",
+          "#CE5658",
+          "#EC817F",
+          "#FDB3B0",
+          "#FFE9E7"
+        ]
+      },
+      "theatre-paper": {
+        "role": "neutral",
+        "displayName": "Theatre Ground",
+        "canonical": "oklch(28.5% 0.069 242.7)",
+        "tonalRamp": [
+          "#000C1A",
+          "#0D273A",
+          "#26455D",
+          "#3F6683",
+          "#6087A6",
+          "#87AAC6",
+          "#AFCEE6",
+          "#E0F1FF"
+        ]
+      },
+      "theatre-ink": {
+        "role": "neutral",
+        "displayName": "Theatre Ink",
+        "canonical": "oklch(97.3% 0.004 157.2)",
+        "tonalRamp": [
+          "#0A0B0B",
+          "#242524",
+          "#414241",
+          "#5F6260",
+          "#808381",
+          "#A3A6A4",
+          "#C8CAC8",
+          "#EDEFEE"
+        ]
+      },
+      "theatre-ink-muted": {
+        "role": "neutral",
+        "displayName": "Theatre Muted",
+        "canonical": "oklch(82.1% 0.022 235.1)",
+        "tonalRamp": [
+          "#060C10",
+          "#1E262C",
+          "#39444A",
+          "#56636C",
+          "#77858D",
+          "#9BA7AF",
+          "#C0CBD2",
+          "#E7F0F6"
+        ]
+      },
+      "theatre-llm-ink": {
+        "role": "neutral",
+        "displayName": "Theatre LLM Ink",
+        "canonical": "oklch(73.8% 0.135 271.6)",
+        "tonalRamp": [
+          "#04052A",
+          "#161E51",
+          "#2E3B7B",
+          "#485AA8",
+          "#687CCE",
+          "#8CA1EA",
+          "#B6C7FE",
+          "#E9EEFF"
+        ]
+      },
+      "theatre-fail-ink": {
+        "role": "neutral",
+        "displayName": "Theatre Fail Ink",
+        "canonical": "oklch(73.9% 0.162 12.5)",
+        "tonalRamp": [
+          "#220004",
+          "#4C0016",
+          "#78152E",
+          "#A53049",
+          "#CC5569",
+          "#EB808E",
+          "#FEB1B9",
+          "#FEE8EA"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Open scene title only, lowercase."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Every scene title, lowercase, the scene's one idea."
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Overlay titles and figure headings."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The one-sentence takeaway under the title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, max 65ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Narrow caps for axes, legends, tags, key caps, band titles and buttons."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Metrics."
+      },
+      "figure-lg": {
+        "displayName": "Figure Lg",
+        "purpose": "Hero metrics."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Descriptors, tokens, code, ZIPs and IDs only."
+      },
+      "mono-cell": {
+        "displayName": "Mono Cell",
+        "purpose": "Descriptor field hero cells (64/40/24 px)."
+      },
+      "reader-scale": {
+        "displayName": "Reader values",
+        "purpose": "display clamp(48px,6vw,96px); title clamp(36px,4.2vw,64px); heading clamp(28px,2.8vw,40px); lead clamp(22px,1.8vw,26px); body 19px/1.58; label 14px/1.43; mono 18px/1.45; figure clamp(40px,5vw,72px); figure-lg clamp(56px,7vw,96px)"
+      }
+    },
+    "fieldTokens": [
+      {
+        "name": "--paper / --ink / --ink-muted",
+        "purpose": "Live semantic values every component reads; rewritten by [data-field] (paper, sage, cyan, blue) and by [data-theme=theatre]."
+      },
+      {
+        "name": "--llm-fill",
+        "value": "--llm (#002EFF); --on-blue (#FFFFFF) inside [data-field=blue]",
+        "purpose": "LLM bar and hatch fill, so LoRA and few-shot stay visible on the blue act."
+      },
+      {
+        "name": "--act-0..--act-5",
+        "value": "paper, paper, sage, blue, cyan, paper",
+        "purpose": "Act grounds; used for the 16 px theatre band under the act strip."
+      },
+      {
+        "name": "--theme-caret",
+        "value": "#943A0B (light), #FE7C3E (theatre), #FFFFFF (blue)",
+        "purpose": "Text caret colour."
+      },
+      {
+        "name": "--hatch / --hatch-muted",
+        "value": "repeating-linear-gradient(45deg, rgb(var(--ink)) 0 1.5px, transparent 1.5px 8px)",
+        "purpose": "The only pattern; declared per element so it follows the local ink."
+      },
+      {
+        "name": "--rule / --rule-strong",
+        "value": "2px / 2px (3px in presenter mode)",
+        "purpose": "Edge and primary divider weights."
+      }
+    ],
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2, 0, 0, 1)",
+        "purpose": "The one house easing."
+      },
+      {
+        "name": "d1",
+        "value": "160ms",
+        "purpose": "Hover and state colour changes."
+      },
+      {
+        "name": "d2",
+        "value": "240ms",
+        "purpose": "Overlay and PhD slide-in from the right."
+      },
+      {
+        "name": "d3",
+        "value": "420ms",
+        "purpose": "Larger moves."
+      },
+      {
+        "name": "dwipe",
+        "value": "480ms",
+        "purpose": "Field wipe reveal (clip-path)."
+      },
+      {
+        "name": "camera-glide",
+        "value": "320ms, translateY 14px + scale .992 to rest",
+        "purpose": "Scene change on the stage."
+      },
+      {
+        "name": "pictogram-draw",
+        "value": "120ms per path, 160ms step",
+        "purpose": "Pictogram assembly draw-on."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all durations 0ms",
+        "purpose": "prefers-reduced-motion: reduce jumps to final state."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "descriptor-stack",
+        "value": "560px",
+        "purpose": "Descriptor field wraps 2x11, ZIP on its own row, leader lines become intensity bars."
+      },
+      {
+        "name": "act-strip-fixed",
+        "value": "640px"
+      },
+      {
+        "name": "act-name",
+        "value": "900px"
+      },
+      {
+        "name": "reader-rail (lg)",
+        "value": "1024px"
+      },
+      {
+        "name": "container q-s",
+        "value": "480px"
+      },
+      {
+        "name": "container q-m",
+        "value": "720px"
+      },
+      {
+        "name": "container q-l",
+        "value": "1024px"
+      },
+      {
+        "name": "container q-xl",
+        "value": "1280px"
+      },
+      {
+        "name": "stage",
+        "value": "1600x900 fixed, scaled; min scale 0.8"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink field, paper label text, 56 px square. The main action, e.g. begin.",
+      "html": "<button class=\"ds-btn-primary\">begin</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:56px;padding:0 24px;border:2px solid rgb(var(--ink,0 45 73));background:rgb(var(--ink,0 45 73));color:rgb(var(--paper,255 255 255));font-family:'Archivo Variable',Archivo,Arial,sans-serif;font-size:18px;line-height:1.33;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-variation-settings:'wdth' 75;border-radius:0;cursor:pointer;transition:background-color 160ms cubic-bezier(.2,0,0,1),border-color 160ms cubic-bezier(.2,0,0,1)}.ds-btn-primary:hover{background:rgb(var(--writer-ink,148 58 11));border-color:rgb(var(--writer-ink,148 58 11))}.ds-btn-primary:focus-visible{outline:3px solid rgb(var(--ink,0 45 73));outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Paper field with a 2 px ink edge; hover fills sage. Close, secondary actions.",
+      "html": "<button class=\"ds-btn-secondary\">close</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:56px;padding:0 22px;border:2px solid rgb(var(--ink,0 45 73));background:rgb(var(--paper,255 255 255));color:rgb(var(--ink,0 45 73));font-family:'Archivo Variable',Archivo,Arial,sans-serif;font-size:18px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-variation-settings:'wdth' 75;border-radius:0;cursor:pointer;transition:background-color 160ms cubic-bezier(.2,0,0,1)}.ds-btn-secondary:hover{background:rgb(216 228 214);color:rgb(0 45 73)}.ds-btn-secondary:focus-visible{outline:3px solid rgb(var(--ink,0 45 73));outline-offset:3px}.ds-btn-secondary:disabled{border-style:dashed;border-color:rgb(79 93 102);color:rgb(79 93 102);cursor:not-allowed;background:rgb(var(--paper,255 255 255))}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "segmented-option-active",
+      "description": "Square modules sharing edges; active is ink-filled. Depth toggle, preset pickers.",
+      "html": "<div class=\"ds-seg\" role=\"radiogroup\" aria-label=\"depth\"><button class=\"ds-seg-opt\" role=\"radio\" aria-checked=\"true\">plain</button><button class=\"ds-seg-opt\" role=\"radio\" aria-checked=\"false\">phd</button></div>",
+      "css": ".ds-seg{display:inline-flex}.ds-seg-opt{min-height:48px;padding:12px 20px;border:2px solid rgb(var(--ink,0 45 73));background:rgb(var(--paper,255 255 255));color:rgb(var(--ink,0 45 73));font-family:'Archivo Variable',Archivo,Arial,sans-serif;font-size:18px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-variation-settings:'wdth' 75;border-radius:0;cursor:pointer;transition:background-color 160ms cubic-bezier(.2,0,0,1)}.ds-seg-opt+.ds-seg-opt{margin-left:-2px}.ds-seg-opt[aria-checked=true]{position:relative;z-index:1;background:rgb(var(--ink,0 45 73));color:rgb(var(--paper,255 255 255))}.ds-seg-opt[aria-checked=false]:hover{background:rgb(216 228 214);color:rgb(0 45 73)}.ds-seg-opt:focus-visible{outline:3px solid rgb(var(--ink,0 45 73));outline-offset:3px}"
+    },
+    {
+      "name": "Provenance Tags",
+      "kind": "chip",
+      "refersTo": "provenance-paper",
+      "description": "Shape encodes provenance: outlined paper, solid live, cyan extension, hatch synthetic, dashed pending.",
+      "html": "<div class=\"ds-provs\"><span class=\"ds-prov ds-prov-paper\">paper</span><span class=\"ds-prov ds-prov-live\">live demo</span><span class=\"ds-prov ds-prov-ext\">extension</span><span class=\"ds-prov ds-prov-paper\"><i class=\"ds-hatch\"></i>synthetic</span><span class=\"ds-prov ds-prov-pending\">pending</span></div>",
+      "css": ".ds-provs{display:flex;flex-wrap:wrap;gap:8px}.ds-prov{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;line-height:1;border:2px solid rgb(0 45 73);font-family:'Archivo Variable',Archivo,Arial,sans-serif;font-size:18px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-variation-settings:'wdth' 75;border-radius:0}.ds-prov-paper{background:#fff;color:rgb(0 45 73)}.ds-prov-live{background:rgb(0 45 73);color:#fff}.ds-prov-ext{background:rgb(160 255 255);color:rgb(0 45 73)}.ds-prov-pending{border-style:dashed;border-color:rgb(79 93 102);color:rgb(79 93 102);background:#fff}.ds-hatch{display:inline-block;width:16px;height:16px;border:2px solid rgb(0 45 73);background-image:repeating-linear-gradient(45deg,rgb(0 45 73) 0 1.5px,transparent 1.5px 8px)}"
+    },
+    {
+      "name": "Act Strip",
+      "kind": "nav",
+      "refersTo": "act-module-current",
+      "description": "Six numbered act modules; current is ink-filled, done outlined, upcoming dashed.",
+      "html": "<nav class=\"ds-acts\" aria-label=\"acts\"><button class=\"ds-act ds-act-done\">0</button><button class=\"ds-act ds-act-done\">1</button><button class=\"ds-act ds-act-cur\" aria-current=\"step\">2</button><button class=\"ds-act ds-act-up\">3</button><button class=\"ds-act ds-act-up\">4</button><button class=\"ds-act ds-act-up\">5</button></nav>",
+      "css": ".ds-acts{display:flex;height:56px;border-bottom:2px solid rgb(0 45 73);background:#fff}.ds-act{width:96px;display:flex;align-items:center;justify-content:center;border:2px solid rgb(0 45 73);background:#fff;color:rgb(0 45 73);font-family:'Archivo Variable',Archivo,Arial,sans-serif;font-size:18px;font-weight:600;letter-spacing:.04em;font-variation-settings:'wdth' 75;font-variant-numeric:tabular-nums;border-radius:0;cursor:pointer;transition:background-color 160ms cubic-bezier(.2,0,0,1)}.ds-act+.ds-act{margin-left:-2px}.ds-act-cur{background:rgb(0 45 73);color:#fff;position:relative;z-index:1}.ds-act-done:hover{background:rgb(216 228 214)}.ds-act-up{border-style:dashed;border-color:rgb(79 93 102);color:rgb(79 93 102)}.ds-act-up:hover{border-color:rgb(0 45 73);color:rgb(0 45 73)}.ds-act:focus-visible{outline:3px solid rgb(0 45 73);outline-offset:3px}"
+    },
+    {
+      "name": "Descriptor Field",
+      "kind": "custom",
+      "refersTo": "descriptor-cell",
+      "description": "Signature: one cell per character, 2 px ink rules, noise hatched, stem filled with the model colour, intensity bar on the one ramp.",
+      "html": "<div class=\"ds-desc\"><span class=\"ds-cell ds-stem\">G<i style=\"opacity:1\"></i></span><span class=\"ds-cell ds-stem\">O<i style=\"opacity:.62\"></i></span><span class=\"ds-cell ds-stem\">O<i style=\"opacity:.37\"></i></span><span class=\"ds-cell\"><b class=\"ds-space\"></b></span><span class=\"ds-cell ds-noise\">*</span><span class=\"ds-cell\"><b class=\"ds-space\"></b></span><span class=\"ds-cell\">B</span><span class=\"ds-cell\">L</span><span class=\"ds-cell ds-hash\">7</span><span class=\"ds-cell ds-hash\">1</span></div>",
+      "css": ".ds-desc{display:inline-flex;border:2px solid rgb(0 45 73);background:#fff}.ds-cell{position:relative;width:42px;height:80px;display:grid;place-items:center;border-right:2px solid rgb(0 45 73);font-family:'Martian Mono Variable','Martian Mono',ui-monospace,monospace;font-variation-settings:'wdth' 87.5;font-weight:500;font-size:40px;line-height:1;color:rgb(0 45 73)}.ds-cell:last-child{border-right:0}.ds-stem{background:rgb(254 124 62)}.ds-noise{color:rgb(79 93 102);background:repeating-linear-gradient(45deg,rgb(185 196 202) 0 2px,transparent 2px 7px)}.ds-hash{text-decoration:underline dotted;text-decoration-thickness:4px;text-underline-offset:8px}.ds-space{width:8px;height:8px;border-radius:50%;background:rgb(79 93 102)}.ds-cell i{position:absolute;left:0;right:0;bottom:0;height:8px;background:rgb(0 45 73)}"
+    },
+    {
+      "name": "Pass and Fail Marks",
+      "kind": "custom",
+      "refersTo": "mark-pass",
+      "description": "Pass is an ink module with a check; fail is a coral module with a cross. Shape and colour both differ.",
+      "html": "<div class=\"ds-marks\"><span class=\"ds-mark ds-pass\" role=\"img\" aria-label=\"correct\"><svg viewBox=\"0 0 96 96\" width=\"48\" height=\"48\"><path d=\"M16 48 L40 72 L80 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span class=\"ds-mark ds-fail\" role=\"img\" aria-label=\"wrong\"><svg viewBox=\"0 0 96 96\" width=\"48\" height=\"48\"><path d=\"M24 24 L72 72 M72 24 L24 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg></span></div>",
+      "css": ".ds-marks{display:flex;gap:16px}.ds-mark{width:64px;height:64px;display:grid;place-items:center;border:2px solid rgb(0 45 73);border-radius:0}.ds-pass{background:rgb(0 45 73);color:#fff}.ds-fail{background:rgb(238 78 104);color:rgb(0 45 73)}"
+    },
+    {
+      "name": "Empty Module",
+      "kind": "card",
+      "refersTo": "empty-module",
+      "description": "Absent data holds its slot as a dashed module saying what is missing and why.",
+      "html": "<div class=\"ds-empty\" role=\"group\"><span class=\"ds-empty-l\">LoRA run pending</span><span class=\"ds-empty-r\">the fine-tuned small LLM has not been evaluated yet</span></div>",
+      "css": ".ds-empty{min-height:96px;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:16px;border:2px dashed rgb(79 93 102);color:rgb(79 93 102);font-family:'Archivo Variable',Archivo,Arial,sans-serif;border-radius:0}.ds-empty-l{font-size:18px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-variation-settings:'wdth' 75}.ds-empty-r{font-size:19px;line-height:1.58}"
+    },
+    {
+      "name": "Key Hint",
+      "kind": "custom",
+      "refersTo": "key-hint-cap",
+      "description": "A square key cap and its action word, in the footer band.",
+      "html": "<span class=\"ds-kh\"><kbd>→</kbd><span>next</span></span>",
+      "css": ".ds-kh{display:inline-flex;align-items:center;gap:8px;font-family:'Archivo Variable',Archivo,Arial,sans-serif;color:rgb(0 45 73)}.ds-kh kbd{display:inline-grid;place-items:center;min-width:32px;min-height:32px;padding:0 8px;border:2px solid rgb(0 45 73);font:inherit;font-size:18px;font-weight:600;line-height:1;border-radius:0}.ds-kh span{font-size:18px;font-weight:600;font-variation-settings:'wdth' 75}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Programme",
+    "overview": "The app is one identity programme in the tradition of Otl Aicher's systems for Munich '72 and Lufthansa: one 8 px module, flat colour fields, navy ink, lowercase grotesque type, and a set of authored pictograms on a 12×12 grid. The method matches the product's mechanism. A city reduces a thousand shops to a handful of signs; three tiny models reduce `GOOGLE * BLMGRB 71X` to \"Bloomberg Terminal\". Every surface shows mess being resolved into canonical form on a grid.\n\nThe palette is the group deck's own colours, used only as fields, with the deck's navy as the ink. The same scenes run in two layouts that share every token: a presenter stage (a fixed 1600×900 box scaled to the projector) and a reader scroll page (fluid type, container queries, down to a 390 px phone). A presenter-chosen theatre theme inverts paper and ink for a dark room; it is never inferred from the OS.\n\nColour is governed by local context rather than by component. Any region can declare itself a field (paper, sage, cyan, blue), and inside it the live `--paper`, `--ink` and `--ink-muted` values rewrite themselves, so the same component inks correctly on white, on sage, and on the drenched blue act.",
+    "keyCharacteristics": [
+      "One 8 px module. Corners are square everywhere. No shadows, no blur, no gradients except the 45° hatch.",
+      "Deck colours are only ever fields. Navy is the ink.",
+      "Each model owns one colour and one pictogram, everywhere.",
+      "Fill means active, outline means idle, dashed means pending or upcoming.",
+      "One navy intensity ramp carries every continuous quantity.",
+      "Absent data holds its slot as an empty dashed module, never a spinner.",
+      "Every number carries its provenance: paper, live demo, extension, synthetic, or pending."
+    ],
+    "rules": [
+      {
+        "name": "The Field Rule",
+        "body": "Deck colours appear only as flat fields (bars, modules, act grounds, cell fills), never as text on paper and never as thin lines. Text in a model's colour uses that model's ink variant.",
+        "section": "colors"
+      },
+      {
+        "name": "The Local Ink Rule",
+        "body": "Colour is resolved from the nearest field, never hard-coded per component. Every `[data-field]` element re-resolves `color` from its own `--ink`, so a sage highlight nested inside the blue act reads navy, not the act's white.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ramp Rule",
+        "body": "Every continuous quantity (attention, token probability, confidence, gate thresholds, cell intensity) is drawn on one ramp of the local ink: 8 steps of fill density from 12% to 100%, or stroke weight from 1 to 8 px. No rainbow, no second hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Eyebrow Rule",
+        "body": "Nothing sits above a scene title: no act label, no kicker, no number. The act strip and the field colour say where you are.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lowercase Rule",
+        "body": "Titles and display text are lowercase sentences. Proper nouns keep their capitals (Walmart, Qwen2.5, The Writer). Descriptors stay exactly as printed.",
+        "section": "typography"
+      },
+      {
+        "name": "The 14 px Floor",
+        "body": "Nothing renders below 14 px. The stage never scales below 0.8, and KaTeX scripts are clamped to at least 28 px base so subscripts clear the floor.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Card Rule",
+        "body": "Separation comes from fields, 2 px ink rules and whitespace. On the blue act and in the headline's honest note, data and notes sit as ruled bands directly on the field (a 2 px rule above, a label title, then content), never as boxed panels. Panels never nest.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Rule",
+        "body": "If something needs to look raised, give it a field colour or a heavier edge instead.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Shape Carries Meaning Rule",
+        "body": "Pass and fail, provenance and model variants always differ in shape or pattern as well as colour.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do read every colour through the field-local `--paper` / `--ink` / `--ink-muted` and mark coloured regions with `data-field`, so components ink correctly on paper, sage, cyan and blue.",
+      "Do use the ink variant (writer-ink, translator-ink, matcher-ink, llm-ink, baseline-ink, fail-ink) whenever text takes a model's colour.",
+      "Do draw LLM bars with `--llm-fill` so they turn white on the blue act.",
+      "Do give every number a provenance tag, and reserve the slot for missing data with an empty dashed module.",
+      "Do keep spacing on whole 8 px modules and every edge at 2 px (3 px for stage dividers and overlay edges).",
+      "Do set titles lowercase in Archivo 600 and labels as narrow caps at wdth 75.",
+      "Do place data on the blue act as ruled bands directly on the field.",
+      "Do show comparisons as editions: the same frame repeated for each model or noise level."
+    ],
+    "donts": [
+      "Don't use rounded corners, shadows, glass, glow, blur or gradients; the 45° hatch is the only pattern.",
+      "Don't put any label, number or kicker above a scene title.",
+      "Don't use colour as the only signal; pass/fail, provenance and model variants differ in shape or pattern too.",
+      "Don't set text in the raw deck colours on paper.",
+      "Don't box data in paper panels on the blue act, and don't nest panels.",
+      "Don't use card grids, metric-hero templates or icon-plus-heading-plus-text tiles.",
+      "Don't use emoji or Unicode symbols as icons; every glyph is an authored pictogram. Arrows appear only as key-cap legends or as inline \"maps to\" text.",
+      "Don't use monospace for anything except descriptors, tokens, code and IDs.",
+      "Don't render anything below 14 px."
+    ]
+  }
+}

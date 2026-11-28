@@ -1,7 +1,7 @@
 # 02 — Comprehensive PRD & Visual Design Overhaul Specification
 
 **Project**: Better with Less Studio (v2.0 — Classroom-Ready PhD Edition)  
-**Target Audience**: Mixed graduate cohort (*Neural Networks, Nov 2026*) — 70% have **not** read the paper; 30% are advanced ML/NLP students & the professor.  
+**Target Audience**: Mixed graduate cohort (*NLP, Nov 2026*) — 70% have **not** read the paper; 30% are advanced ML/NLP students & the professor.  
 **Context**: Presented immediately *after* `Better-with-Less_combined.pptx` (33 slides) by Saurabh Patil, Priyanshu Mishra, Devesh Thavalam, and Anshit Kumar.
 
 ---
@@ -71,7 +71,7 @@ To make this project stand out dramatically above a standard paper replication, 
 - Wire `artifacts/results/gate_curve.json` directly into the **Dual Safety Gate (`τ_conf`, `τ_sim`)** UI so dragging the sliders sweeps real measured Precision, Coverage, and False Enrichment Rate from the trained PyTorch model!
 
 ### Differentiator 3 — Original Empirical Critique: The Missing `BM25 + Cross-Encoder` Baseline (`ml/models/`)
-- **Why this wows a Neural Networks professor**: Ding et al. (2025) concluded Encoder-Only fails (`60.06%`, `80h` re-indexing) because they only tested a *Bi-Encoder*. They never tested a **2-stage `ZIP-BM25 (Top-5) → Tiny Cross-Encoder Reranker (~1.5M)`**, which requires **zero vector re-indexing** (6.5 mins BM25) and full cross-attention between raw POS text and candidate merchant names!
+- **Why this wows a NLP professor**: Ding et al. (2025) concluded Encoder-Only fails (`60.06%`, `80h` re-indexing) because they only tested a *Bi-Encoder*. They never tested a **2-stage `ZIP-BM25 (Top-5) → Tiny Cross-Encoder Reranker (~1.5M)`**, which requires **zero vector re-indexing** (6.5 mins BM25) and full cross-attention between raw POS text and candidate merchant names!
 - Implement a lightweight PyTorch `TinyCrossEncoder` (~1.5M params) that reranks the top-5 ZIP-BM25 candidates, benchmark its accuracy and p50 latency alongside the 3 paper models, and showcase the empirical verdict in Chapter 4 (`PhD Extensions`)!
 
 ### Differentiator 4 — Interactive 2D Embedding Geometry Visualizer (`ml/export_traces.py` + UI)

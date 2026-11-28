@@ -14,9 +14,9 @@ This repository trains small versions of those models for real, measures them on
 them head to head with a small general LLM, and presents all of it as a 17-scene web programme built to be driven
 live from a classroom projector and explored afterwards on a laptop or phone.
 
-**Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · Neural Networks Nov 2026**
+**Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · NLP Nov 2026**
 
-**Live demo:** `https://<your-github-username>.github.io/<repo-name>/`
+**Live demo:** https://priyanshu-mishra.github.io/better-with-less-demo/
 
 The site is fully static. It runs from `shared/precomputed_traces.json` (real model outputs recorded ahead of time),
 so it works offline and on GitHub Pages. If you also run the API locally (below), the live panel can read receipts you

@@ -7,7 +7,7 @@
 web
 
 ## Users
-- **Primary:** one of the four presenters (Saurabh Patil, Priyanshu Mishra, Devesh Thavalam, Anshit Kumar) driving the demo on a classroom projector, immediately after the group's 33-slide deck `Better-with-Less_combined.pptx`, in the *Neural Networks (November 2026)* course.
+- **Primary:** one of the four presenters (Saurabh Patil, Priyanshu Mishra, Devesh Thavalam, Anshit Kumar) driving the demo on a classroom projector, immediately after the group's 33-slide deck `Better-with-Less_combined.pptx`, in the *NLP (November 2026)* course.
 - **Audience:** classmates who mostly have never read the paper. They watch from up to ~10 m away; every idea must land in seconds, in plain English.
 - **Secondary:** the same classmates (and the lecturer) opening the public GitHub Pages link afterwards to explore on their own laptops.
 
@@ -30,7 +30,7 @@ Not a slideshow of the paper's numbers: the models are actually trained (Apple M
 - Plain English by default with a "PhD Math & Systems" depth toggle.
 
 ## Brand Commitments
-- Credits line: "Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · Neural Networks Nov 2026".
+- Credits line: "Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · NLP Nov 2026".
 - Paper authors exactly: Wanying Ding, Savinay Narendra, Xiran Shi, Adwait Ratnaparkhi, Chengrui Yang, Nikoo Sabzevar, Ziyan Yin.
 - The demo follows the deck, so it should feel like the same talk continuing (deck palette: navy 002D49, orange FE7C3E, olive C0C952, lavender AC84EA, rose EE4E68, sage D8E4D6, electric blue 002EFF, cyan A0FFFF; Arial).
 

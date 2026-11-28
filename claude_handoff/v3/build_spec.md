@@ -299,7 +299,7 @@ Run two workers in parallel. F1 must land first for typecheck; F2 codes against 
 >    - Zero radius, zero shadow, 2 px ink edges, label type caps wdth 75.
 >    - **Never a kicker above a heading.**
 > 10. **Scenes.** Write every `scenes/<dir>/meta.ts` with the §1.3 rows, plus one stub component per scene. The stub renders SceneFrame with its title, a dashed EmptyModule reading "scene in progress", and its step index. Wire `registry.ts`.
-> 11. **`App.tsx`:** BundleProvider → PresenterProvider → (Stage | ReaderLayout), plus overlays. The reader footer carries the credits line verbatim ("Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · Neural Networks Nov 2026"), the paper citation with all seven authors, and the provenance legend.
+> 11. **`App.tsx`:** BundleProvider → PresenterProvider → (Stage | ReaderLayout), plus overlays. The reader footer carries the credits line verbatim ("Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · NLP Nov 2026"), the paper citation with all seven authors, and the provenance legend.
 >
 > **Acceptance:**
 > - `npm run typecheck` and `npm run build` pass, with the traces JSON in its own chunk.

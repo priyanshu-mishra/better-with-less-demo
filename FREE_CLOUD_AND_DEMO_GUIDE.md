@@ -1,5 +1,5 @@
 # Free Cloud, Colab & In-Class Demo Playbook
-**Better with Less Studio** — Companion Live Demo for *Neural Networks (Nov 2026)*  
+**Better with Less Studio** — Companion Live Demo for *NLP (Nov 2026)*  
 *Presenters: Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar*
 
 ---

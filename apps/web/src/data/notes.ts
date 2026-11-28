@@ -16,11 +16,11 @@ export const NOTES: Record<string, string> = {
   scoreboard:
     'Our measured results next to the paper, never blended. Left: our six models plus the three Qwen variants on our synthetic benchmark. Right: the paper numbers on JPMorgan data. Step 2 flags our honest deviation: on the hard Rawcleansed split our Translator beats our Writer, the opposite of the paper.',
   showdown:
-    'The comparison the paper never ran on small hardware: a general model with about 290 times the parameters, Qwen2.5-0.5B, zero-shot, few-shot and LoRA-fine-tuned against our 1.72M Writer. Untuned, it loses clearly. LoRA edges ahead on accuracy, mirroring the paper Llama-3 result, but at roughly 290 times the size and far higher latency. End on the per-receipt view of the four quiz questions.',
+    'The comparison the paper never ran on small hardware: a general model with about 290 times the parameters, Qwen2.5-0.5B, zero-shot, few-shot and LoRA-fine-tuned against our 1.72M Writer. Untuned, it loses clearly. LoRA edges ahead on accuracy, mirroring the paper Llama-3 result, but at roughly 290 times the size. Be honest about latency: on our laptop the gap is small (about 56 ms against 44 ms), unlike the paper (735 against 95 ms), because ours is a 0.5B model, batch of one, no production load. End on the per-receipt view of the four quiz questions.',
   quiz:
     'Rematch. Run the four warm-up receipts again, this time with the room voting 1 to 4 before each reveal. After each answer show how the Writer three decoding paths and every other model scored, misses included. The summary shows the room against the models. Four receipts are a demo, not an evaluation.',
   attention:
-    'Where the writer looks. Highlight which input characters the Writer attends to while generating each output token. It learns to lean on the abbreviation and ignore random suffixes, but treat this as evidence, not proof: attention is a view into the model, not an explanation of it.',
+    'Where the writer looks. Highlight which input characters the Writer attends to while generating each output token. Read the share the scene computes rather than claiming the model ignores noise: on Q2 only about half of its attention lands on BLMGRB, and it is visibly pulled towards GOOGLE, which is why it writes "google boomb". Treat attention as evidence, not proof: it is a view into the model, not an explanation of it.',
   trie:
     'The Writer can invent a plausible merchant that does not exist. A ZIP-trie restricts decoding to names that actually exist in that ZIP code. Compare greedy decoding with trie-constrained decoding on the same receipts; note the latency cost and where the constraint helps or hurts.',
   rerank:

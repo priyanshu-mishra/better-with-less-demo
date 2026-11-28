@@ -35,7 +35,7 @@ Then: integration (§4 of `build_spec.md`), the finish/polish pass, final verifi
 - **Numbers:** every number on screen comes from `shared/paper_data.json`, `shared/precomputed_traces.json` or `paper_extracted.txt`. Never invent one. Tag each with `[PAPER]`, `[LIVE DEMO]` or `[EXTENSION]`.
 - **Correctness:** compute it only with `isCorrect` / `tally` from `@/data`.
 - **Names:** The Writer (Decoder-Only), The Translator (Encoder-Decoder), The Matcher (Encoder-Only).
-- **Credits:** "Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · Neural Networks Nov 2026". Paper authors exactly: Wanying Ding, Savinay Narendra, Xiran Shi, Adwait Ratnaparkhi, Chengrui Yang, Nikoo Sabzevar, Ziyan Yin.
+- **Credits:** "Saurabh Patil · Priyanshu Mishra · Devesh Thavalam · Anshit Kumar · NLP Nov 2026". Paper authors exactly: Wanying Ding, Savinay Narendra, Xiran Shi, Adwait Ratnaparkhi, Chengrui Yang, Nikoo Sabzevar, Ziyan Yin.
 - **Showdown framing (honest):**
   - Untuned LLMs lose (Raw .510 / .583 vs the Writer's .780).
   - LoRA edges ahead (Raw .857, WA .958) at about 290× the parameters, and only 24% of its outputs match exactly before the snap. This mirrors the paper: Llama-3-8B scored 72.89% vs the Writer's 72.07%.

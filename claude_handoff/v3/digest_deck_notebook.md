@@ -15,7 +15,7 @@ Source paper: Ding et al. (2025), JPMorgan Chase, "Better with Less", arXiv:2509
 
 ## Per-slide content
 
-1. **Cover.** "GROUP RESEARCH PAPER PRESENTATION / BETTER WITH LESS". Subtitle: "Small Proprietary Models Surpass Large Language Models in Financial Transaction Understanding." Original authors Ding, Narendra, Shi, Ratnaparkhi, Yang, Sabzevar, Yin, JPMorgan Chase & Co., 2025. Presented by Saurabh Patil, Priyanshu Mishra, Devesh Thavalam, Anshit Kumar. Course: Neural Networks. Date: November 2026.
+1. **Cover.** "GROUP RESEARCH PAPER PRESENTATION / BETTER WITH LESS". Subtitle: "Small Proprietary Models Surpass Large Language Models in Financial Transaction Understanding." Original authors Ding, Narendra, Shi, Ratnaparkhi, Yang, Sabzevar, Yin, JPMorgan Chase & Co., 2025. Presented by Saurabh Patil, Priyanshu Mishra, Devesh Thavalam, Anshit Kumar. Course: NLP. Date: November 2026.
 2. **What this paper is about.** Three Transformer families x three variants, on 773K+ transactions. Stats: +14% matched after deployment; $13M+ annual savings; 1.7M params (winner) vs 8B (Llama-3); 7.8M merchants; 773K training transactions; 9 configurations; 95ms vs 735ms inference.
 3. **Warm-up quiz.** Q1 WMT * NBR3341 AR (abbreviation); Q2 GOOGLE * BLMGRB 71X (aggregator trap); Q3 AUTO DBT NFLX * 8Q7N (buried ticker); Q4 SWVC EXP 991 TX (lookalike brands). Prompt: "Drop your guesses in the chat."
 4. **Quiz answers.** Correct: Q1 Walmart; Q2 Bloomberg Terminal; Q3 Netflix; Q4 Southwest Vacations.
